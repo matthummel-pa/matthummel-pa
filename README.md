@@ -231,8 +231,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fb1ef179cfab4189084a355fa2d130239cb9ce4d) — feat: even spacing and light/dark toggle on the Cobble & Candle… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/953f8f4190a8f3aab19ce7b8c728619c9487d1d8) — feat: rebuild Cobble & Candle landing page from core blocks wit… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6cedf3e0d48648b9dbdc8d789b2e487d51592995) — Cobble & Candle landing: Google Ads consent switch (off) and fo… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
-| | ✅ [Merged PR #529](https://github.com/matthummel-pa/matthummel-theme/pull/529) — fix(escaping): product names with & no longer double-escaped (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 5d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/236a1379a45c0176657b5709a54e977860038ac0) — fix(escaping): product names with & no longer double-escaped (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 5d |
+| | ✅ [Merged PR #529](https://github.com/matthummel-pa/matthummel-theme/pull/529) — fix(escaping): product names with & no longer double-escaped (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 6d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/236a1379a45c0176657b5709a54e977860038ac0) — fix(escaping): product names with & no longer double-escaped (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 6d |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
