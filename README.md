@@ -210,11 +210,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1286 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1287 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,286 contributions in 90 days · 1,862 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,287 contributions in 90 days · 1,863 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -222,8 +222,9 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #530](https://github.com/matthummel-pa/matthummel-theme/pull/530) — fix(legal): add Freemius Merchant of Record wording to privacy … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 7h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/d7b1733b5b041c439d930a2e3dca710966d60890) — fix(legal): add Freemius Merchant of Record wording to privacy … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 7h |
+| | 🔀 [Opened PR #1](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/1) — Theme build: blocks, settings, content import and site chrome | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 4m |
+| | ✅ [Merged PR #530](https://github.com/matthummel-pa/matthummel-theme/pull/530) — fix(legal): add Freemius Merchant of Record wording to privacy … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 8h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/d7b1733b5b041c439d930a2e3dca710966d60890) — fix(legal): add Freemius Merchant of Record wording to privacy … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 8h |
 | | ✅ [Merged PR #534](https://github.com/matthummel-pa/matthummel-theme/pull/534) — Cobble & Candle landing: screenshot viewer popup (3.63.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | ✅ [Merged PR #533](https://github.com/matthummel-pa/matthummel-theme/pull/533) — Cobble & Candle landing: even spacing and a light/dark toggle | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | ✅ [Merged PR #532](https://github.com/matthummel-pa/matthummel-theme/pull/532) — Cobble & Candle landing: core blocks, current copy, settings an… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
@@ -232,7 +233,6 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fb1ef179cfab4189084a355fa2d130239cb9ce4d) — feat: even spacing and light/dark toggle on the Cobble & Candle… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/953f8f4190a8f3aab19ce7b8c728619c9487d1d8) — feat: rebuild Cobble & Candle landing page from core blocks wit… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6cedf3e0d48648b9dbdc8d789b2e487d51592995) — Cobble & Candle landing: Google Ads consent switch (off) and fo… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
-| | ✅ [Merged PR #529](https://github.com/matthummel-pa/matthummel-theme/pull/529) — fix(escaping): product names with & no longer double-escaped (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 7d |
 | | 🌍 [Published](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) — matthummel-pa/wp-bradleygoldsmithlaw | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 2w |
 <!--END_SECTION:activity-->
 
@@ -241,10 +241,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 7h |
+| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | Code · ★0 | 5m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 8h |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 7d |
-| **[wp-theme-desk](https://github.com/matthummel-pa/wp-theme-desk)** — Support desk for WordPress themes. Tickets, a saved reference, a changelog, and a suppo… | CSS · ★0 | 11d |
-| **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Documentation and support guides for the Acreline WordPress theme | Code · ★0 | 12d |
+| **[wp-theme-desk](https://github.com/matthummel-pa/wp-theme-desk)** — Support desk for WordPress themes. Tickets, a saved reference, a changelog, and a suppo… | CSS · ★0 | 12d |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
