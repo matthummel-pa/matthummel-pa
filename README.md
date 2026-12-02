@@ -222,16 +222,16 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #6](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/6) — fix: deploy cleanup of theme.zip is not fatal | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 18h |
-| | ✅ [Merged PR #5](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/5) — fix: deploy skips host key check (Hostinger has several host ke… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 18h |
-| | ✅ [Merged PR #4](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/4) — ci: run build and wp-review checks on pull requests | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 18h |
-| | ✅ [Merged PR #3](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/3) — fix: deploy pins the server's host keys | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 18h |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/1) — Theme build: blocks, settings, content import and site chrome | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 19h |
-| | ✅ [Merged PR #2](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/2) — feat: mockup pages, imagery, funnel tracking and AI abilities | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 19h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/c79d1d51843f2593a56fc91b43c92a8b165afd45) — fix: deploy does not check the host key while the server addres… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 18h |
+| | 🔀 [Opened PR #6](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/6) — fix: deploy cleanup of theme.zip is not fatal | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 19h |
+| | ✅ [Merged PR #5](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/5) — fix: deploy skips host key check (Hostinger has several host ke… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 19h |
+| | ✅ [Merged PR #4](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/4) — ci: run build and wp-review checks on pull requests | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 19h |
+| | ✅ [Merged PR #3](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/3) — fix: deploy pins the server's host keys | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 19h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/1) — Theme build: blocks, settings, content import and site chrome | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 20h |
+| | ✅ [Merged PR #2](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/2) — feat: mockup pages, imagery, funnel tracking and AI abilities | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 20h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/c79d1d51843f2593a56fc91b43c92a8b165afd45) — fix: deploy does not check the host key while the server addres… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 19h |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/d7b1733b5b041c439d930a2e3dca710966d60890) — fix(legal): add Freemius Merchant of Record wording to privacy … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/0d033bdebb759c648dad2464f3e0924faee603da) — feat: screenshot viewer popup on the Cobble & Candle landing pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fb1ef179cfab4189084a355fa2d130239cb9ce4d) — feat: even spacing and light/dark toggle on the Cobble & Candle… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/0d033bdebb759c648dad2464f3e0924faee603da) — feat: screenshot viewer popup on the Cobble & Candle landing pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 5d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fb1ef179cfab4189084a355fa2d130239cb9ce4d) — feat: even spacing and light/dark toggle on the Cobble & Candle… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 5d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/953f8f4190a8f3aab19ce7b8c728619c9487d1d8) — feat: rebuild Cobble & Candle landing page from core blocks wit… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 5d |
 | | 🌍 [Published](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) — matthummel-pa/wp-bradleygoldsmithlaw | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 2w |
 <!--END_SECTION:activity-->
@@ -241,7 +241,7 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | PHP · ★0 | 18h |
+| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | PHP · ★0 | 19h |
 | **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 1d |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 9d |
 | **[wp-theme-desk](https://github.com/matthummel-pa/wp-theme-desk)** — Support desk for WordPress themes. Tickets, a saved reference, a changelog, and a suppo… | CSS · ★0 | 13d |
