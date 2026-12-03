@@ -115,6 +115,24 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
 <!--START_SECTION:posts-->
 <table>
   <tr>
+    <td width="240" valign="top"><a href="https://matthummel.com/can-chatgpt-find-my-business/"><img src="https://matthummel.com/wp-content/uploads/2026/12/can-chatgpt-find-your-business-featured-768x403.webp" alt="Illustration of a customer asking an AI tool who to call near their town, with an answer list and a highlighted row that reads “Your business?”" width="220" /></a></td>
+    <td valign="top">
+      <strong><a href="https://matthummel.com/can-chatgpt-find-my-business/">Can ChatGPT Find Your Business? A 20-Minute AI Search Check</a></strong><br />
+      <sub>Dec 3, 2026</sub><br />
+      A 20-minute check to see if ChatGPT and Google’s AI answers can find your business, what to fix first, and what you can skip.<br />
+      <a href="https://matthummel.com/can-chatgpt-find-my-business/">Read the post →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="240" valign="top"><a href="https://matthummel.com/ai-search-audit/"><img src="https://matthummel.com/wp-content/uploads/2026/12/ai-search-audit-15-checks-featured-768x403.webp" alt="Illustration for an AI search audit: a grid of 15 checks with 12 passed, 2 waiting on Google, and 1 open." width="220" /></a></td>
+    <td valign="top">
+      <strong><a href="https://matthummel.com/ai-search-audit/">AI Search Audit: I Ran 15 Checks on My Own Site</a></strong><br />
+      <sub>Dec 3, 2026</sub><br />
+      I ran an AI search audit on my own site with 15 checks. Six passed. Here is what failed, what I fixed that night, and the checklist to run on yours.<br />
+      <a href="https://matthummel.com/ai-search-audit/">Read the post →</a>
+    </td>
+  </tr>
+  <tr>
     <td width="240" valign="top"><a href="https://matthummel.com/website-handoff-checklist/"><img src="https://matthummel.com/wp-content/uploads/2026/11/Website-handoff-checklist-768x403.webp" alt="Website handoff checklist, 12 checks before launch, with access, everyday edits, and backups checked off." width="220" /></a></td>
     <td valign="top">
       <strong><a href="https://matthummel.com/website-handoff-checklist/">Website Handoff Checklist: 12 Checks Before Launch</a></strong><br />
@@ -139,24 +157,6 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
       <sub>Nov 20, 2026</sub><br />
       Compare WordPress block themes and page builders, then test the edits your team will make after launch.<br />
       <a href="https://matthummel.com/wordpress-block-themes-vs-page-builders-which-fits-your-business/">Read the post →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240" valign="top"><a href="https://matthummel.com/why-is-my-wordpress-site-slow-seven-problems-to-check-first/"><img src="https://matthummel.com/wp-content/uploads/2026/11/wordpress-speed-checks-153c7e29-768x403.png" alt="Find the slowdown. Seven checks for a slow WordPress site." width="220" /></a></td>
-    <td valign="top">
-      <strong><a href="https://matthummel.com/why-is-my-wordpress-site-slow-seven-problems-to-check-first/">Why Is My WordPress Site Slow? Seven Problems to Check First</a></strong><br />
-      <sub>Nov 19, 2026</sub><br />
-      Find what’s slowing down your WordPress site with seven checks and a repeatable mobile test.<br />
-      <a href="https://matthummel.com/why-is-my-wordpress-site-slow-seven-problems-to-check-first/">Read the post →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240" valign="top"><a href="https://matthummel.com/restaurant-website-seo-10-fixes-to-make-before-buying-ads/"><img src="https://matthummel.com/wp-content/uploads/2026/11/illustration-of-a-restaurant-website-showing-a-readable-menu-768x512.jpg" alt="Illustration of a restaurant website showing a readable menu, opening hours and reservation button beside the words Restaurant Website SEO" width="220" /></a></td>
-    <td valign="top">
-      <strong><a href="https://matthummel.com/restaurant-website-seo-10-fixes-to-make-before-buying-ads/">Restaurant Website SEO: 10 Fixes to Make Before Buying Ads</a></strong><br />
-      <sub>Nov 17, 2026</sub><br />
-      Before paying for restaurant ads, fix these ten website SEO basics: menus, locations, mobile usability, structured data and booking links.<br />
-      <a href="https://matthummel.com/restaurant-website-seo-10-fixes-to-make-before-buying-ads/">Read the post →</a>
     </td>
   </tr>
 </table>
@@ -210,11 +210,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1285 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1287 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,285 contributions in 90 days · 1,878 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,287 contributions in 90 days · 1,880 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -222,17 +222,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #537](https://github.com/matthummel-pa/matthummel-theme/pull/537) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19m |
-| | ✅ [Merged PR #536](https://github.com/matthummel-pa/matthummel-theme/pull/536) — Footer: link the AI search checklist page | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | ✅ [Merged PR #535](https://github.com/matthummel-pa/matthummel-theme/pull/535) — Show all project features by default | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6de9db9f185f141d53fabdc8f1577269ff2b0dbe) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19m |
-| | 🔀 [Opened PR #6](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/6) — fix: deploy cleanup of theme.zip is not fatal | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 32h |
-| | ✅ [Merged PR #5](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/5) — fix: deploy skips host key check (Hostinger has several host ke… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 32h |
-| | ✅ [Merged PR #4](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/4) — ci: run build and wp-review checks on pull requests | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 32h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/c79d1d51843f2593a56fc91b43c92a8b165afd45) — fix: deploy does not check the host key while the server addres… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 32h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/f3d025295744d4da5fcfae6df1e12d73b9afa860) — fix: deploy pins the server's host keys from a repository varia… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 32h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/1e323c4a05d315d2f32f5c8cd117c175062a4550) — Theme build: blocks, settings, content import and site chrome (… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/d7b1733b5b041c439d930a2e3dca710966d60890) — fix(legal): add Freemius Merchant of Record wording to privacy … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
+| | ✅ [Merged PR #538](https://github.com/matthummel-pa/matthummel-theme/pull/538) — feat(code): brand-colour code blocks, inline code and Markdown … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
+| | ✅ [Merged PR #537](https://github.com/matthummel-pa/matthummel-theme/pull/537) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #536](https://github.com/matthummel-pa/matthummel-theme/pull/536) — Footer: link the AI search checklist page | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | ✅ [Merged PR #535](https://github.com/matthummel-pa/matthummel-theme/pull/535) — Show all project features by default | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/9292207f096d1d1d97ed891fc9456df0b223a545) — feat(code): brand-colour code windows, inline code and block-pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6de9db9f185f141d53fabdc8f1577269ff2b0dbe) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🔀 [Opened PR #6](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/6) — fix: deploy cleanup of theme.zip is not fatal | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
+| | ✅ [Merged PR #5](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/5) — fix: deploy skips host key check (Hostinger has several host ke… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/c79d1d51843f2593a56fc91b43c92a8b165afd45) — fix: deploy does not check the host key while the server addres… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/610471ac0e4365129590c1f85ba2781472957296) — ci: run build and wp-review checks on pull requests (#4) | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/f3d025295744d4da5fcfae6df1e12d73b9afa860) — fix: deploy pins the server's host keys from a repository varia… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
 | | 🌍 [Published](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) — matthummel-pa/wp-bradleygoldsmithlaw | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 2w |
 <!--END_SECTION:activity-->
 
@@ -241,8 +241,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 19m |
-| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | PHP · ★0 | 32h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 27m |
+| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | PHP · ★0 | 33h |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 10d |
 | **[wp-theme-desk](https://github.com/matthummel-pa/wp-theme-desk)** — Support desk for WordPress themes. Tickets, a saved reference, a changelog, and a suppo… | CSS · ★0 | 2w |
 <!--END_SECTION:pushed-->
