@@ -222,17 +222,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #538](https://github.com/matthummel-pa/matthummel-theme/pull/538) — feat(code): brand-colour code blocks, inline code and Markdown … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
-| | ✅ [Merged PR #537](https://github.com/matthummel-pa/matthummel-theme/pull/537) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | ✅ [Merged PR #536](https://github.com/matthummel-pa/matthummel-theme/pull/536) — Footer: link the AI search checklist page | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
-| | ✅ [Merged PR #535](https://github.com/matthummel-pa/matthummel-theme/pull/535) — Show all project features by default | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/9292207f096d1d1d97ed891fc9456df0b223a545) — feat(code): brand-colour code windows, inline code and block-pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6de9db9f185f141d53fabdc8f1577269ff2b0dbe) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | 🔀 [Opened PR #6](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/6) — fix: deploy cleanup of theme.zip is not fatal | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
-| | ✅ [Merged PR #5](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/5) — fix: deploy skips host key check (Hostinger has several host ke… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/c79d1d51843f2593a56fc91b43c92a8b165afd45) — fix: deploy does not check the host key while the server addres… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/610471ac0e4365129590c1f85ba2781472957296) — ci: run build and wp-review checks on pull requests (#4) | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/f3d025295744d4da5fcfae6df1e12d73b9afa860) — fix: deploy pins the server's host keys from a repository varia… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
+| | ✅ [Merged PR #538](https://github.com/matthummel-pa/matthummel-theme/pull/538) — feat(code): brand-colour code blocks, inline code and Markdown … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #537](https://github.com/matthummel-pa/matthummel-theme/pull/537) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | ✅ [Merged PR #536](https://github.com/matthummel-pa/matthummel-theme/pull/536) — Footer: link the AI search checklist page | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
+| | ✅ [Merged PR #535](https://github.com/matthummel-pa/matthummel-theme/pull/535) — Show all project features by default | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/9292207f096d1d1d97ed891fc9456df0b223a545) — feat(code): brand-colour code windows, inline code and block-pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6de9db9f185f141d53fabdc8f1577269ff2b0dbe) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | 🔀 [Opened PR #6](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/6) — fix: deploy cleanup of theme.zip is not fatal | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 34h |
+| | ✅ [Merged PR #5](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/5) — fix: deploy skips host key check (Hostinger has several host ke… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 34h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/c79d1d51843f2593a56fc91b43c92a8b165afd45) — fix: deploy does not check the host key while the server addres… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 34h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/610471ac0e4365129590c1f85ba2781472957296) — ci: run build and wp-review checks on pull requests (#4) | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 34h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/f3d025295744d4da5fcfae6df1e12d73b9afa860) — fix: deploy pins the server's host keys from a repository varia… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 34h |
 | | 🌍 [Published](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) — matthummel-pa/wp-bradleygoldsmithlaw | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 2w |
 <!--END_SECTION:activity-->
 
@@ -241,8 +241,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 27m |
-| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | PHP · ★0 | 33h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 1h |
+| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | PHP · ★0 | 34h |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 10d |
 | **[wp-theme-desk](https://github.com/matthummel-pa/wp-theme-desk)** — Support desk for WordPress themes. Tickets, a saved reference, a changelog, and a suppo… | CSS · ★0 | 2w |
 <!--END_SECTION:pushed-->
