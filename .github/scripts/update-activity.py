@@ -2,12 +2,15 @@
 """Refresh custom GitHub activity blocks in the profile README.
 
 Mirrors the Code page on matthummel.com: a 90-day navy heatmap (newest week
-first), a public activity feed, and recently pushed repos.
+first), a public activity feed, and recently pushed repos. Also writes the
+"Top 5 recent updates" block: one row per repo (plus the newest journal post),
+so one busy repo cannot fill the whole list.
 """
 
 from __future__ import annotations
 
 import datetime as dt
+import html as html_lib
 import json
 import os
 import re
@@ -33,6 +36,20 @@ HEATMAP_START = "<!--START_SECTION:heatmap-->"
 HEATMAP_END = "<!--END_SECTION:heatmap-->"
 PUSHED_START = "<!--START_SECTION:pushed-->"
 PUSHED_END = "<!--END_SECTION:pushed-->"
+UPDATES_START = "<!--START_SECTION:updates-->"
+UPDATES_END = "<!--END_SECTION:updates-->"
+
+# Top updates: how many rows, how far back to look, and which repos to leave out.
+UPDATES_LIMIT = int(os.environ.get("UPDATES_MAX", "5"))
+UPDATES_DAYS = int(os.environ.get("UPDATES_DAYS", "45"))
+# The profile repo is always skipped (its commits are this script's own refreshes).
+# UPDATES_SKIP_REPOS is a comma-separated list of repo names to keep out of the list.
+UPDATES_SKIP = {USERNAME.lower()} | {
+    name.strip().lower()
+    for name in os.environ.get("UPDATES_SKIP_REPOS", "").split(",")
+    if name.strip()
+}
+JOURNAL_API = "https://matthummel.com/wp-json/wp/v2/posts?per_page=1&_fields=link,title,date_gmt"
 
 
 Json = dict[str, Any] | list[Any]
@@ -50,13 +67,16 @@ def _headers() -> dict[str, str]:
 
 
 def default_fetch(url: str) -> Json | str:
-    req = urllib.request.Request(url, headers=_headers())
-    if "github.com/users/" in url and "/contributions" in url:
+    if url.startswith("https://api.github.com/"):
+        req = urllib.request.Request(url, headers=_headers())
+    else:
+        # Never send the GitHub token to another host (github.com HTML, matthummel.com).
+        accept = "application/json" if "/wp-json/" in url else "text/html"
         req = urllib.request.Request(
             url,
             headers={
-                "User-Agent": f"{USERNAME}-readme-activity",
-                "Accept": "text/html",
+                "User-Agent": f"{USERNAME}-readme-activity (+https://github.com/{USERNAME})",
+                "Accept": accept,
             },
         )
     with urllib.request.urlopen(req, timeout=30) as resp:
@@ -459,6 +479,195 @@ def render_pushed(repos: list[dict[str, Any]], now: dt.datetime | None = None) -
     return "\n".join(lines)
 
 
+# Only real conventional-commit types count as a prefix, so a plain title such as
+# "Footer: link the checklist page" keeps its first word.
+_CONVENTIONAL = re.compile(
+    r"^(?P<type>feat|fix|perf|refactor|docs|chore|ci|build|test|style|revert)"
+    r"(?:\([^)]*\))?!?:\s*(?P<rest>.+)$",
+    re.I,
+)
+# Lower rank wins the headline: features first, upkeep last.
+_TYPE_RANK = {"feat": 0, "fix": 1, "perf": 1, "refactor": 1, "docs": 2}
+_UPKEEP_RANK = 3  # chore, ci, build, test, style, revert
+
+
+def headline_rank(title: str) -> int:
+    """Rank a PR or commit title so the row leads with the change a visitor cares about."""
+    m = _CONVENTIONAL.match((title or "").strip())
+    if not m:
+        return 1  # plain-English titles sit with fixes
+    return _TYPE_RANK.get(m.group("type").lower(), _UPKEEP_RANK)
+
+
+def clean_headline(title: str) -> str:
+    """Drop the conventional prefix, the squash-merge "(#12)" and a trailing "(1.2.3)"."""
+    text = (title or "").strip()
+    m = _CONVENTIONAL.match(text)
+    if m:
+        text = m.group("rest").strip()
+    text = re.sub(r"\s*\(#\d+\)\s*$", "", text)
+    text = re.sub(r"\s*\(v?\d+\.\d+(?:\.\d+)?\)\s*$", "", text)
+    return text[:1].upper() + text[1:] if text else text
+
+
+def _parse_iso(iso: str) -> dt.datetime:
+    stamp = dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    return stamp if stamp.tzinfo else stamp.replace(tzinfo=dt.timezone.utc)
+
+
+def fetch_journal_update(fetch: Fetcher) -> dict[str, Any] | None:
+    """Newest journal post as one update row. Fails soft: no post, no row."""
+    try:
+        payload = fetch(JOURNAL_API)
+        posts = json.loads(payload) if isinstance(payload, str) else payload
+        post = posts[0]
+        title = re.sub(r"<[^>]+>", "", html_lib.unescape(post["title"]["rendered"])).strip()
+        link = str(post["link"])
+        date = str(post["date_gmt"])
+        if not link.startswith("https://matthummel.com/") or not title:
+            return None
+        return {
+            "date": date if date.endswith("Z") or "+" in date else date + "Z",
+            "icon": "✍️",
+            "title": title,
+            "url": link,
+            "where": "Journal",
+            "where_url": "https://matthummel.com/blog/",
+            "more": 0,
+        }
+    except Exception as exc:  # noqa: BLE001 — any failure here must leave the README alone
+        print(f"Journal update skipped: {exc}")
+        return None
+
+
+def collect_updates(fetch: Fetcher, now: dt.datetime | None = None) -> list[dict[str, Any]]:
+    """Top updates across all public work: one row per repo, plus the newest journal post.
+
+    Each repo's row leads with its most recent feature (then fix, then docs, then
+    upkeep) from the week before its last change, and counts what else shipped.
+    """
+    now = now or dt.datetime.now(dt.timezone.utc)
+    cutoff = now - dt.timedelta(days=UPDATES_DAYS)
+    owner_prefix = f"{USERNAME.lower()}/"
+    by_repo: dict[str, list[dict[str, Any]]] = {}
+    merged_prs: set[tuple[str, int]] = set()
+
+    def add(repo: str, item: dict[str, Any]) -> None:
+        low = repo.lower()
+        if not low.startswith(owner_prefix) or low.split("/", 1)[1] in UPDATES_SKIP:
+            return
+        if _parse_iso(item["date"]) < cutoff:
+            return
+        by_repo.setdefault(repo, []).append(item)
+
+    prs = api(
+        "search/issues?"
+        + urllib.parse.urlencode(
+            {
+                "q": f"author:{USERNAME} type:pr is:merged",
+                "sort": "updated",
+                "order": "desc",
+                "per_page": "50",
+            }
+        ),
+        fetch,
+    )
+    for p in (prs or {}).get("items", []) if isinstance(prs, dict) else []:
+        merged_at = (p.get("pull_request") or {}).get("merged_at")
+        if not merged_at:
+            continue
+        parts = p["repository_url"].rstrip("/").split("/")
+        repo = f"{parts[-2]}/{parts[-1]}"
+        merged_prs.add((repo, int(p.get("number") or 0)))
+        add(repo, {"date": merged_at, "icon": "✅", "title": p.get("title") or "", "url": p.get("html_url")})
+
+    commits = api(
+        "search/commits?"
+        + urllib.parse.urlencode(
+            {"q": f"author:{USERNAME}", "sort": "author-date", "order": "desc", "per_page": "30"}
+        ),
+        fetch,
+    )
+    for c in (commits or {}).get("items", []) if isinstance(commits, dict) else []:
+        msg = (c.get("commit", {}).get("message") or "").split("\n")[0].strip()
+        repo = c["repository"]["full_name"]
+        num = _pr_num(msg)
+        if not msg or (num is not None and (repo, num) in merged_prs):
+            continue  # the merged PR already speaks for this squash commit
+        add(repo, {"date": c["commit"]["author"]["date"], "icon": "🚀", "title": msg, "url": c.get("html_url")})
+
+    # Repos that take direct pushes (docs, small tools) can fall outside the two
+    # searches above. Check the most recently pushed repos and read their commits.
+    try:
+        repos = api(f"users/{USERNAME}/repos?per_page=12&sort=pushed&type=owner", fetch)
+    except Exception as exc:  # noqa: BLE001 — optional extra source
+        print(f"Recently pushed repos skipped for top updates: {exc}")
+        repos = []
+    for r in repos if isinstance(repos, list) else []:
+        full = r.get("full_name") or f"{USERNAME}/{r.get('name')}"
+        pushed = r.get("pushed_at") or ""
+        if r.get("fork") or full in by_repo or not pushed or _parse_iso(pushed) < cutoff:
+            continue
+        if full.lower().split("/", 1)[1] in UPDATES_SKIP:
+            continue
+        try:
+            recent_commits = api(f"repos/{full}/commits?per_page=5", fetch)
+        except Exception as exc:  # noqa: BLE001 — one repo failing must not drop the list
+            print(f"Commits for {full} skipped: {exc}")
+            continue
+        for c in recent_commits if isinstance(recent_commits, list) else []:
+            commit = c.get("commit") or {}
+            author = commit.get("author") or {}
+            msg = (commit.get("message") or "").split("\n")[0].strip()
+            if not msg or "[bot]" in (author.get("name") or ""):
+                continue
+            add(full, {"date": author.get("date") or pushed, "icon": "🚀", "title": msg, "url": c.get("html_url")})
+
+    rows: list[dict[str, Any]] = []
+    for repo, items in by_repo.items():
+        items.sort(key=lambda x: x["date"], reverse=True)
+        newest = _parse_iso(items[0]["date"])
+        recent = [i for i in items if newest - _parse_iso(i["date"]) <= dt.timedelta(days=7)]
+        lead = min(recent, key=lambda i: headline_rank(i["title"]))  # min keeps the newest on ties
+        rows.append(
+            {
+                "date": items[0]["date"],
+                "icon": lead["icon"],
+                "title": clean_headline(lead["title"]),
+                "url": lead["url"],
+                "where": repo.split("/")[-1],
+                "where_url": f"https://github.com/{repo}",
+                "more": len(items) - 1,
+            }
+        )
+
+    journal = fetch_journal_update(fetch)
+    if journal and _parse_iso(journal["date"]) >= cutoff:
+        rows.append(journal)
+
+    rows.sort(key=lambda x: _parse_iso(x["date"]), reverse=True)
+    return rows[:UPDATES_LIMIT]
+
+
+def _cell(text: str) -> str:
+    """Make text safe inside a Markdown table cell."""
+    return (text or "").replace("|", "\\|").replace("\n", " ").replace("[", "(").replace("]", ")")
+
+
+def render_updates(rows: list[dict[str, Any]], now: dt.datetime | None = None) -> str:
+    if not rows:
+        return "_No public updates in the last few weeks — check back soon._"
+    lines = ["| Update | Where | When |", "| --- | --- | --- |"]
+    for r in rows:
+        more = int(r.get("more") or 0)
+        extra = f" <sub>+{more} more in {UPDATES_DAYS} days</sub>" if more else ""
+        where = f"[`{r['where']}`]({r['where_url']})" if r["where"] != "Journal" else f"[Journal]({r['where_url']})"
+        lines.append(
+            f"| {r['icon']} **[{_cell(trunc(r['title'], 78))}]({r['url']})**{extra} | {where} | {relative_time(r['date'], now)} |"
+        )
+    return "\n".join(lines)
+
+
 def render_heatmap_block(cal: dict[str, Any]) -> str:
     total = int(cal.get("window_total") or 0)
     return (
@@ -481,13 +690,23 @@ def replace_section(text: str, start: str, end: str, body: str) -> str:
 
 
 def update(fetch: Fetcher = default_fetch) -> dict[str, Any]:
-    cal = fetch_contributions(fetch)
+    # The feed and the top updates ask for the same commit search; fetch each URL once.
+    cache: dict[str, Json | str] = {}
+
+    def cached(url: str) -> Json | str:
+        if url not in cache:
+            cache[url] = fetch(url)
+        return cache[url]
+
+    cal = fetch_contributions(cached)
     HEATMAP.parent.mkdir(parents=True, exist_ok=True)
     HEATMAP.write_text(heatmap_svg(cal["weeks"], cal["window_total"], cal["year_total"]), encoding="utf-8")
 
-    activity = collect_activity(fetch)
-    pushed = collect_pushed(fetch)
+    activity = collect_activity(cached)
+    pushed = collect_pushed(cached)
+    updates = collect_updates(cached)
     text = README.read_text(encoding="utf-8")
+    text = replace_section(text, UPDATES_START, UPDATES_END, render_updates(updates))
     text = replace_section(text, HEATMAP_START, HEATMAP_END, render_heatmap_block(cal))
     text = replace_section(text, ACTIVITY_START, ACTIVITY_END, render_activity_table(activity))
     text = replace_section(text, PUSHED_START, PUSHED_END, render_pushed(pushed))
@@ -495,6 +714,7 @@ def update(fetch: Fetcher = default_fetch) -> dict[str, Any]:
     return {
         "activity": len(activity),
         "pushed": len(pushed),
+        "updates": len(updates),
         "window_total": cal["window_total"],
         "year_total": cal["year_total"],
     }
@@ -504,7 +724,7 @@ def main() -> None:
     result = update()
     print(
         "Updated README activity: "
-        f"{result['activity']} rows, {result['pushed']} repos, "
+        f"{result['activity']} rows, {result['updates']} top updates, {result['pushed']} repos, "
         f"{result['window_total']} contribs / {CAL_DAYS}d."
     )
 

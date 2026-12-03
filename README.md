@@ -6,7 +6,7 @@
 <a href="https://matthummel.com/code/"><img src="./assets/ui/btn-code.svg?v=2026-10-26b" height="38" alt="Code and repos" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/matt-hummel-pa"><img src="./assets/ui/btn-linkedin.svg?v=2026-10-26b" height="38" alt="LinkedIn" /></a>
 
-<sub><a href="#build">What I build</a> · <a href="#stack">Stack</a> · <a href="#projects">Latest projects</a> · <a href="#writing">Journal</a> · <a href="#oss">Open source</a> · <a href="#play">Branchborne</a> · <a href="#activity">Activity</a> · <a href="#devs">How I work</a> · <a href="#hire">Hire</a> · <a href="#connect">Connect</a> &nbsp;·&nbsp; <img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%230a1a33&right_color=%231d6fe0" alt="Profile views" align="absmiddle" /></sub>
+<sub><a href="#build">What I build</a> · <a href="#stack">Stack</a> · <a href="#updates">Recent updates</a> · <a href="#projects">Latest projects</a> · <a href="#writing">Journal</a> · <a href="#oss">Open source</a> · <a href="#play">Branchborne</a> · <a href="#activity">Activity</a> · <a href="#devs">How I work</a> · <a href="#hire">Hire</a> · <a href="#connect">Connect</a> &nbsp;·&nbsp; <img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%230a1a33&right_color=%231d6fe0" alt="Profile views" align="absmiddle" /></sub>
 
 ---
 
@@ -55,10 +55,27 @@
 
 ---
 
+<a id="updates"></a>
+## Top 5 recent updates
+
+What changed most recently across my public work: one row per repo, plus the newest journal post, so one busy repo cannot fill the list. Each row leads with the latest feature or fix. Refreshed hourly by this repo's Actions.
+
+<!--START_SECTION:updates-->
+| Update | Where | When |
+| --- | --- | --- |
+| ✍️ **[Can ChatGPT Find Your Business? A 20-Minute AI Search Check](https://matthummel.com/can-chatgpt-find-my-business/)** | [Journal](https://matthummel.com/blog/) | 9m |
+| ✅ **[Brand-colour code blocks, inline code and Markdown snippets](https://github.com/matthummel-pa/matthummel-theme/pull/538)** <sub>+30 more in 45 days</sub> | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 25m |
+| ✅ **[Mockup pages, imagery, funnel tracking and AI abilities](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/pull/2)** <sub>+4 more in 45 days</sub> | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 33h |
+| ✅ **[Remove Cursor support, back to Claude Code only](https://github.com/matthummel-pa/ai-dev-standards-playbook/pull/15)** <sub>+7 more in 45 days</sub> | [`ai-dev-standards-playbook`](https://github.com/matthummel-pa/ai-dev-standards-playbook) | 10d |
+| 🚀 **[Add the third part of the ticket screen.](https://github.com/matthummel-pa/wp-theme-desk/commit/effd6beba4b47798ec89cf9feaa049de11758777)** <sub>+4 more in 45 days</sub> | [`wp-theme-desk`](https://github.com/matthummel-pa/wp-theme-desk) | 2w |
+<!--END_SECTION:updates-->
+
+<p align="center"><sub>Every commit and pull request: <a href="#activity">activity feed</a> · <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
+
 <a id="projects"></a>
 ## Latest projects
 
-The four newest on [matthummel.com/projects](https://matthummel.com/projects/), refreshed by this repo's Actions. Sample work I built in public — not client sites. Each one has a live demo and a repo.
+The four newest on [matthummel.com/projects](https://matthummel.com/projects/), refreshed by this repo's Actions. Sample work I built in public — not client sites. Each one has a live demo; the open ones link a repo.
 
 <!--START_SECTION:projects-->
 <table>
@@ -171,12 +188,14 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
 
 | Repo | What it is | Stack |
 | --- | --- | --- |
-| [wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle) | Block theme for restaurants, taverns, and inns: live hours, diet-filtered menus, table and room bookings with iCal sync, setup wizard. | Sage 11 · Gutenberg · Alpine.js · Tailwind |
-| [wp-acreline](https://github.com/matthummel-pa/wp-acreline) | Real estate theme: searchable listings with a map, agents, showing requests, 21 Gutenberg blocks, setup wizard. | Sage 11 · Gutenberg · Customizer |
+| [wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | Owner guides for [Cobble &amp; Candle](https://matthummel.com/projects/cobbleandcandle/), the block theme for restaurants, taverns, and inns: setup wizard, Theme Settings field by field, blocks, fonts, webhooks. The theme source is not in a public repo. | Markdown · screenshots |
+| [wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs) | Documentation and support guides for [Acreline](https://matthummel.com/projects/acreline/), the real estate theme. The theme source is not in a public repo. | Markdown |
 | [wp-walkridge](https://github.com/matthummel-pa/wp-walkridge) | Tour-shop theme: tours, guides, and checkout through WooCommerce. | Sage 11 · WooCommerce · Gutenberg |
 | [tocguide](https://github.com/matthummel-pa/tocguide) | Server-rendered Table of Contents block with an optional Reading Guide. Free, GPLv2+. | PHP · Gutenberg |
 | [repofolio](https://github.com/matthummel-pa/repofolio) | Turn GitHub repos and site projects into a living portfolio for WordPress. | PHP · GitHub API · Gutenberg |
 | [matthummel-theme](https://github.com/matthummel-pa/matthummel-theme) | The theme behind matthummel.com, including the live GitHub board and the social-share editor box. | Sage 11 · Blade · Tailwind v4 · Vite |
+| [ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook) | Rules, skills, slash commands, and a deploy kit that teach Claude Code how I build WordPress (Sage, Bedrock, Tailwind v4) and front-end projects. | Shell · Markdown · Claude Code |
+| [wp-theme-desk](https://github.com/matthummel-pa/wp-theme-desk) | Support desk for WordPress themes: tickets, a saved reference, a changelog, and a support note. Update once, sync into every theme. | PHP · CSS |
 | [branchborne-gem-quest-game](https://github.com/matthummel-pa/branchborne-gem-quest-game) | Match-3 with a web-dev twist (below). | Vanilla JS canvas · Supabase · Netlify |
 
 <sub>Every repo follows the same rules: a one-sentence description, topics like <code>wordpress</code> · <code>roots-sage</code> · <code>php</code> · <code>gutenberg</code>, a README with setup, stack, usage, and a visual overview, conventional commits that say <em>why</em>, and a <code>.gitignore</code> that keeps <code>.env</code>, <code>wp-config.php</code>, dumps, and build output out.</sub>
