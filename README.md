@@ -201,11 +201,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1204 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1568 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,204 contributions in 90 days · 1,884 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,568 contributions in 90 days · 2,388 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -213,18 +213,18 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #540](https://github.com/matthummel-pa/matthummel-theme/pull/540) — Footer reads Social & AI links and the Footer menu | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
-| | 🔀 [Opened PR #6](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/pull/6) — docs: Core 1.7.0 AI search and AI helpers (hold until Released) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 4d |
-| | 🔀 [Opened PR #539](https://github.com/matthummel-pa/matthummel-theme/pull/539) — content: Cobble & Candle 1.7.0 on the product and landing pages… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #538](https://github.com/matthummel-pa/matthummel-theme/pull/538) — feat(code): brand-colour code blocks, inline code and Markdown … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #537](https://github.com/matthummel-pa/matthummel-theme/pull/537) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #536](https://github.com/matthummel-pa/matthummel-theme/pull/536) — Footer: link the AI search checklist page | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
+| | ✅ [Merged PR #42](https://github.com/matthummel-pa/matthummel-pa/pull/42) — docs: profile README shows product themes with demo, docs, and … | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | just now |
+| | 🔀 [Opened PR #115](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/115) — Pilot: React block editors + Interactivity API for 4 blocks (1.… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | just now |
+| | ✅ [Merged PR #114](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/114) — ci: run PHPStan on pull requests | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 15h |
+| | ✅ [Merged PR #113](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/113) — chore: document public AI abilities and tune CodeRabbit rules | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 15h |
+| | ✅ [Merged PR #112](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/112) — chore: add CodeRabbit review config for the pilot | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 15h |
+| | ✅ [Merged PR #540](https://github.com/matthummel-pa/matthummel-theme/pull/540) — Footer reads Social & AI links and the Footer menu | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 18h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/ae4b40221cd1484a6893cfc344c36a21fea85dc1) — chore: say why the public AI abilities are public, tune CodeRab… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 15h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/3d1e714b4af8e5819af25da0f7855b8812ac730b) — feat: AI helpers, guest chat and more AI-search tools (1.7.0) (… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/9292207f096d1d1d97ed891fc9456df0b223a545) — feat(code): brand-colour code windows, inline code and block-pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6de9db9f185f141d53fabdc8f1577269ff2b0dbe) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/8d32bea77b91e8fec80729f6f43e07880a0ba624) — Show all project features by default (#535) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/c79d1d51843f2593a56fc91b43c92a8b165afd45) — fix: deploy does not check the host key while the server addres… | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 5d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw/commit/610471ac0e4365129590c1f85ba2781472957296) — ci: run build and wp-review checks on pull requests (#4) | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 5d |
-| | 🌍 [Published](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) — matthummel-pa/wp-bradleygoldsmithlaw | [`wp-bradleygoldsmithlaw`](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw) | 3w |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a7b25d396476b8051c4c9c1b472a127671e4a2d5) — Footer: link the AI search checklist page (#536) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
+| | 🌍 [Published](https://github.com/matthummel-pa/wp-cobbleandcandle) — matthummel-pa/wp-cobbleandcandle | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | Oct 2 |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -232,10 +232,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 17h |
-| **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Documentation and support guides for the Cobble & Candle WordPress theme | Code · ★0 | 4d |
-| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | PHP · ★0 | 5d |
-| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 2w |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 1m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 18h |
+| **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Owner and developer documentation for the Cobble & Candle WordPress theme: install, set… | Code · ★0 | 4d |
+| **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Custom WordPress theme for Bradley Goldsmith Law, a Pennsylvania firm for special educa… | PHP · ★0 | 5d |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
