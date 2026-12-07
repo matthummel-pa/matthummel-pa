@@ -6,7 +6,7 @@
 <a href="https://matthummel.com/code/"><img src="./assets/ui/btn-code.svg?v=2026-10-26b" height="38" alt="Code and repos" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/matt-hummel-pa"><img src="./assets/ui/btn-linkedin.svg?v=2026-10-26b" height="38" alt="LinkedIn" /></a>
 
-<sub><a href="#build">What I build</a> · <a href="#stack">Stack</a> · <a href="#projects">Latest projects</a> · <a href="#writing">Journal</a> · <a href="#oss">Open source</a> · <a href="#play">Branchborne</a> · <a href="#activity">Activity</a> · <a href="#devs">How I work</a> · <a href="#hire">Hire</a> · <a href="#connect">Connect</a> &nbsp;·&nbsp; <img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%230a1a33&right_color=%231d6fe0" alt="Profile views" align="absmiddle" /></sub>
+<sub><a href="#build">What I build</a> · <a href="#stack">Stack</a> · <a href="#projects">Latest projects</a> · <a href="#writing">Journal</a> · <a href="#oss">Themes</a> · <a href="#play">Branchborne</a> · <a href="#activity">Activity</a> · <a href="#devs">How I work</a> · <a href="#hire">Hire</a> · <a href="#connect">Connect</a> &nbsp;·&nbsp; <img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%230a1a33&right_color=%231d6fe0" alt="Profile views" align="absmiddle" /></sub>
 
 ---
 
@@ -18,7 +18,7 @@
     <td width="33%" valign="top">
       <strong>Custom WordPress on the Roots stack</strong><br />
       <sub>Bedrock · Sage 11 · Trellis · Acorn · Blade · Tailwind CSS · Vite</sub><br /><br />
-      Themes and platforms that shop owners edit themselves. Core Gutenberg blocks, no page builder. Composer-managed WordPress, environment config in <code>.env</code>, Docker or Trellis for local and staging.
+      Themes and platforms that shop owners edit themselves, including <a href="#oss">three product themes</a> with live demos and public source. Core Gutenberg blocks, no page builder. Composer-managed WordPress, environment config in <code>.env</code>, Docker or Trellis for local and staging.
     </td>
     <td width="33%" valign="top">
       <strong>Plugins &amp; integrations</strong><br />
@@ -167,14 +167,23 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
 ---
 
 <a id="oss"></a>
-## Open source
+## Themes and open source
+
+I build WordPress themes as products, not one-off client sites. Each one has a live demo you can click through, owner docs, and the full source here, so you can judge the code before you buy, fork, or hire me to adapt it. Every theme is GPLv2 or later. Shop: [matthummel.com/shop](https://matthummel.com/shop/).
+
+| Theme | Who it is for | Try it |
+| --- | --- | --- |
+| **[Cobble & Candle](https://github.com/matthummel-pa/wp-cobbleandcandle)**<br /><sub>Sage 11 · Gutenberg · Site Editor · Tailwind v4 · Vite</sub> | Restaurants, taverns, and inns. Live "open now" hours per location, diet-filtered menus, table and room bookings with iCal sync, events and galleries, all edited in the Site Editor. No page builder, no ACF. | [Demo](https://cobbleandcandle.matthummel.com/) · [Docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) · [Source](https://github.com/matthummel-pa/wp-cobbleandcandle) |
+| **[Acreline](https://matthummel.com/product/acreline/)**<br /><sub>Sage 11 · Gutenberg · Customizer · Tailwind v4</sub> | Real estate agents and small teams. Searchable listings, agent profiles, showing requests, and neighborhood guides, with a setup wizard and eight color styles. | [Demo](https://acreline.matthummel.com/) · [Docs](https://github.com/matthummel-pa/wp-acreline-docs) · [Source](https://github.com/matthummel-pa/wp-acreline) |
+| **[Walkridge](https://github.com/matthummel-pa/wp-walkridge)**<br /><sub>Sage 11 · WooCommerce · Gutenberg · PHP 8.3</sub> | Tour operators and licensed guides. Walking, bus, hike, and evening tours sold as WooCommerce products, with guide rosters, area pages, refund windows, and FAQs built from blocks. | [Demo](https://walkridge.matthummel.com/) · [Support](https://github.com/matthummel-pa/wp-walkridge/blob/main/SUPPORT.md) · [Source](https://github.com/matthummel-pa/wp-walkridge) |
+
+<sub>Want one of these with your brand, your menus, your listings, or your tours loaded? <a href="https://matthummel.com/hire/">Hire me to adapt it</a>.</sub>
+
+**Plugins and tools**
 
 | Repo | What it is | Stack |
 | --- | --- | --- |
-| [wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle) | Block theme for restaurants, taverns, and inns: live hours, diet-filtered menus, table and room bookings with iCal sync, setup wizard. | Sage 11 · Gutenberg · Alpine.js · Tailwind |
-| [wp-acreline](https://github.com/matthummel-pa/wp-acreline) | Real estate theme: searchable listings with a map, agents, showing requests, 21 Gutenberg blocks, setup wizard. | Sage 11 · Gutenberg · Customizer |
-| [wp-walkridge](https://github.com/matthummel-pa/wp-walkridge) | Tour-shop theme: tours, guides, and checkout through WooCommerce. | Sage 11 · WooCommerce · Gutenberg |
-| [tocguide](https://github.com/matthummel-pa/tocguide) | Server-rendered Table of Contents block with an optional Reading Guide. Free, GPLv2+. | PHP · Gutenberg |
+| [tocguide](https://github.com/matthummel-pa/tocguide) | Free table of contents block, server-rendered, with an optional Reading Guide. Nothing phones home. GPLv2+. | PHP · Gutenberg |
 | [repofolio](https://github.com/matthummel-pa/repofolio) | Turn GitHub repos and site projects into a living portfolio for WordPress. | PHP · GitHub API · Gutenberg |
 | [matthummel-theme](https://github.com/matthummel-pa/matthummel-theme) | The theme behind matthummel.com, including the live GitHub board and the social-share editor box. | Sage 11 · Blade · Tailwind v4 · Vite |
 | [branchborne-gem-quest-game](https://github.com/matthummel-pa/branchborne-gem-quest-game) | Match-3 with a web-dev twist (below). | Vanilla JS canvas · Supabase · Netlify |
