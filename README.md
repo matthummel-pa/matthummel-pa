@@ -222,12 +222,12 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #540](https://github.com/matthummel-pa/matthummel-theme/pull/540) — Footer reads Social & AI links and the Footer menu | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 32m |
+| | ✅ [Merged PR #540](https://github.com/matthummel-pa/matthummel-theme/pull/540) — Footer reads Social & AI links and the Footer menu | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
 | | 🔀 [Opened PR #6](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/pull/6) — docs: Core 1.7.0 AI search and AI helpers (hold until Released) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 3d |
 | | 🔀 [Opened PR #539](https://github.com/matthummel-pa/matthummel-theme/pull/539) — content: Cobble & Candle 1.7.0 on the product and landing pages… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | ✅ [Merged PR #538](https://github.com/matthummel-pa/matthummel-theme/pull/538) — feat(code): brand-colour code blocks, inline code and Markdown … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | ✅ [Merged PR #537](https://github.com/matthummel-pa/matthummel-theme/pull/537) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
-| | ✅ [Merged PR #536](https://github.com/matthummel-pa/matthummel-theme/pull/536) — Footer: link the AI search checklist page | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
+| | ✅ [Merged PR #536](https://github.com/matthummel-pa/matthummel-theme/pull/536) — Footer: link the AI search checklist page | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/9292207f096d1d1d97ed891fc9456df0b223a545) — feat(code): brand-colour code windows, inline code and block-pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6de9db9f185f141d53fabdc8f1577269ff2b0dbe) — feat(blocks): live site check block (AI search + security score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/8d32bea77b91e8fec80729f6f43e07880a0ba624) — Show all project features by default (#535) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
@@ -241,10 +241,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 32m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 1h |
 | **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Documentation and support guides for the Cobble & Candle WordPress theme | Code · ★0 | 3d |
 | **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Public work from Gettysburg. | PHP · ★0 | 5d |
-| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 13d |
+| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 2w |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
