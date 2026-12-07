@@ -41,8 +41,8 @@ Run locally: `python3 .github/scripts/update-site.py` and `python3 -m unittest d
 
 ## Editing the README
 
-- Keep section order: intro → what I build → stack → latest projects → journal → open source →
-  Branchborne → GitHub activity → how I work → open for work → connect.
+- Keep section order: intro → what I build → stack → latest projects → journal → themes and open source →
+  GitHub activity → how I work → open for work → connect.
 - Images in tables sit **left**, copy **right** (`<td width>` + `valign="top"`). GitHub strips
   CSS, so layout is tables and widths only.
 - Links go to matthummel.com pages first, GitHub second.

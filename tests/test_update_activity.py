@@ -110,11 +110,10 @@ class ReadmeContractTests(unittest.TestCase):
         ):
             self.assertIn(marker, self.text)
 
-    def test_game_player_present(self) -> None:
-        self.assertIn("Branchborne Gem Quest", self.text)
-        self.assertIn("gregarious-custard-70cf58.netlify.app", self.text)
-        self.assertIn("branchborne-gem-quest-game", self.text)
-        self.assertIn("branchborne-gem-quest.jpg", self.text)
+    def test_game_kept_off_profile(self) -> None:
+        # Matt asked (2026-12-07) to keep the profile on WordPress themes and plugins.
+        self.assertNotIn("Branchborne", self.text)
+        self.assertNotIn("gregarious-custard-70cf58.netlify.app", self.text)
 
     def test_dev_to_handle(self) -> None:
         self.assertIn("dev.to/matthummeldev", self.text)

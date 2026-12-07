@@ -6,7 +6,7 @@
 <a href="https://matthummel.com/code/"><img src="./assets/ui/btn-code.svg?v=2026-10-26b" height="38" alt="Code and repos" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/matt-hummel-pa"><img src="./assets/ui/btn-linkedin.svg?v=2026-10-26b" height="38" alt="LinkedIn" /></a>
 
-<sub><a href="#build">What I build</a> · <a href="#stack">Stack</a> · <a href="#projects">Latest projects</a> · <a href="#writing">Journal</a> · <a href="#oss">Open source</a> · <a href="#play">Branchborne</a> · <a href="#activity">Activity</a> · <a href="#devs">How I work</a> · <a href="#hire">Hire</a> · <a href="#connect">Connect</a> &nbsp;·&nbsp; <img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%230a1a33&right_color=%231d6fe0" alt="Profile views" align="absmiddle" /></sub>
+<sub><a href="#build">What I build</a> · <a href="#stack">Stack</a> · <a href="#projects">Latest projects</a> · <a href="#writing">Journal</a> · <a href="#oss">Themes</a> · <a href="#activity">Activity</a> · <a href="#devs">How I work</a> · <a href="#hire">Hire</a> · <a href="#connect">Connect</a> &nbsp;·&nbsp; <img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%230a1a33&right_color=%231d6fe0" alt="Profile views" align="absmiddle" /></sub>
 
 ---
 
@@ -18,7 +18,7 @@
     <td width="33%" valign="top">
       <strong>Custom WordPress on the Roots stack</strong><br />
       <sub>Bedrock · Sage 11 · Trellis · Acorn · Blade · Tailwind CSS · Vite</sub><br /><br />
-      Themes and platforms that shop owners edit themselves. Core Gutenberg blocks, no page builder. Composer-managed WordPress, environment config in <code>.env</code>, Docker or Trellis for local and staging.
+      Themes and platforms that shop owners edit themselves, including <a href="#oss">three product themes</a> with live demos and public source. Core Gutenberg blocks, no page builder. Composer-managed WordPress, environment config in <code>.env</code>, Docker or Trellis for local and staging.
     </td>
     <td width="33%" valign="top">
       <strong>Plugins &amp; integrations</strong><br />
@@ -167,38 +167,29 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
 ---
 
 <a id="oss"></a>
-## Open source
+## Themes and open source
 
-| Repo | What it is | Stack |
+I build WordPress themes as products, not one-off client sites. Each product theme has a live demo you can click through, owner docs, and the full source here, so you can judge the code before you buy, fork, or hire me to adapt it. They are all GPLv2 or later. Shop: [matthummel.com/shop](https://matthummel.com/shop/).
+
+### WordPress themes
+
+| Theme | Who it is for | Try it |
 | --- | --- | --- |
-| [wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle) | Block theme for restaurants, taverns, and inns: live hours, diet-filtered menus, table and room bookings with iCal sync, setup wizard. | Sage 11 · Gutenberg · Alpine.js · Tailwind |
-| [wp-acreline](https://github.com/matthummel-pa/wp-acreline) | Real estate theme: searchable listings with a map, agents, showing requests, 21 Gutenberg blocks, setup wizard. | Sage 11 · Gutenberg · Customizer |
-| [wp-walkridge](https://github.com/matthummel-pa/wp-walkridge) | Tour-shop theme: tours, guides, and checkout through WooCommerce. | Sage 11 · WooCommerce · Gutenberg |
-| [tocguide](https://github.com/matthummel-pa/tocguide) | Server-rendered Table of Contents block with an optional Reading Guide. Free, GPLv2+. | PHP · Gutenberg |
+| **[Cobble & Candle](https://github.com/matthummel-pa/wp-cobbleandcandle)**<br /><sub>Sage 11 · Gutenberg · Site Editor · Tailwind v4 · Vite</sub> | Restaurants, taverns, and inns. Live "open now" hours per location, diet-filtered menus, table and room bookings with iCal sync, events and galleries, all edited in the Site Editor. No page builder, no ACF. | [Demo](https://cobbleandcandle.matthummel.com/) · [Docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) · [Source](https://github.com/matthummel-pa/wp-cobbleandcandle) |
+| **[Acreline](https://matthummel.com/product/acreline/)**<br /><sub>Sage 11 · Gutenberg · Customizer · Tailwind v4</sub> | Real estate agents and small teams. Searchable listings, agent profiles, showing requests, and neighborhood guides, with a setup wizard and eight color styles. | [Demo](https://acreline.matthummel.com/) · [Docs](https://github.com/matthummel-pa/wp-acreline-docs) · [Source](https://github.com/matthummel-pa/wp-acreline) |
+| **[Walkridge](https://github.com/matthummel-pa/wp-walkridge)**<br /><sub>Sage 11 · WooCommerce · Gutenberg · PHP 8.3</sub> | Tour operators and licensed guides. Walking, bus, hike, and evening tours sold as WooCommerce products, with guide rosters, area pages, refund windows, and FAQs built from blocks. | [Demo](https://walkridge.matthummel.com/) · [Support](https://github.com/matthummel-pa/wp-walkridge/blob/main/SUPPORT.md) · [Source](https://github.com/matthummel-pa/wp-walkridge) |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)**<br /><sub>Sage 11 · Blade · Tailwind v4 · Vite</sub> | The theme behind matthummel.com, including the live GitHub board and the social-share editor box. Not for sale; it is my own site. | [Live site](https://matthummel.com/) · [Source](https://github.com/matthummel-pa/matthummel-theme) |
+
+<sub>Want one of these with your brand, your menus, your listings, or your tours loaded? <a href="https://matthummel.com/hire/">Hire me to adapt it</a>.</sub>
+
+### WordPress plugins
+
+| Plugin | What it is | Stack |
+| --- | --- | --- |
+| [TOCguide](https://github.com/matthummel-pa/tocguide) | Free table of contents block, server-rendered, with an optional Reading Guide. Nothing phones home. GPLv2+. [Demo](https://matthummel-pa.github.io/tocguide/) | PHP · Gutenberg |
 | [repofolio](https://github.com/matthummel-pa/repofolio) | Turn GitHub repos and site projects into a living portfolio for WordPress. | PHP · GitHub API · Gutenberg |
-| [matthummel-theme](https://github.com/matthummel-pa/matthummel-theme) | The theme behind matthummel.com, including the live GitHub board and the social-share editor box. | Sage 11 · Blade · Tailwind v4 · Vite |
-| [branchborne-gem-quest-game](https://github.com/matthummel-pa/branchborne-gem-quest-game) | Match-3 with a web-dev twist (below). | Vanilla JS canvas · Supabase · Netlify |
 
 <sub>Every repo follows the same rules: a one-sentence description, topics like <code>wordpress</code> · <code>roots-sage</code> · <code>php</code> · <code>gutenberg</code>, a README with setup, stack, usage, and a visual overview, conventional commits that say <em>why</em>, and a <code>.gitignore</code> that keeps <code>.env</code>, <code>wp-config.php</code>, dumps, and build output out.</sub>
-
-<a id="play"></a>
-## Branchborne Gem Quest
-
-Bejeweled-style match-3 with a web-dev twist — tech gems, pathway heroes (Frontend Mage, Backend Sentinel, WordPress Artisan, Full-Stack Ranger), live side quests, and a trophy case. Open source and looking for collaborators.
-
-<table>
-  <tr>
-    <td width="300" valign="top">
-      <a href="https://gregarious-custard-70cf58.netlify.app/"><img src="./assets/branchborne-gem-quest.jpg" alt="Branchborne Gem Quest — fantasy match-3 board of glowing tech gems in an enchanted forest" width="280" /></a>
-    </td>
-    <td valign="top">
-      Continuous cascades (HTML, CSS, JS, React, Git, Node, and more), Intern → Senior → Expert endgame, Dev tips on the quest rail, cloud saves via Supabase. Vanilla JS canvas engine plus a WordPress shortcode embed.<br /><br />
-      <a href="https://gregarious-custard-70cf58.netlify.app/"><img src="https://img.shields.io/badge/▶_Play_live-0D2E57?style=for-the-badge" alt="Play Branchborne Gem Quest" /></a>
-      <a href="https://github.com/matthummel-pa/branchborne-gem-quest-game"><img src="https://img.shields.io/badge/Game_repo-181717?style=for-the-badge&logo=github" alt="branchborne-gem-quest-game on GitHub" /></a><br />
-      <sub><a href="https://matthummel-pa.github.io/matthummel-pa/">Pages mirror</a></sub>
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -298,7 +289,6 @@ Seventeen years of in-house web work (higher-ed marketing sites, then internal w
     "dev": "code . && coffee --watch",
     "build": "ship accessible WordPress platforms",
     "test": "a11y + Core Web Vitals + 'can the shop edit it?'",
-    "play": "open https://gregarious-custard-70cf58.netlify.app/",
     "deploy": "you own the keys"
   },
   "dependencies": {
@@ -367,6 +357,5 @@ Seventeen years of in-house web work (higher-ed marketing sites, then internal w
 - 🦋 **Bluesky:** [@matthummel](https://bsky.app/profile/matthummel.bsky.social)
 - 👽 **Reddit:** [u/matt-hummel](https://www.reddit.com/user/matt-hummel)
 - 📡 **RSS:** [matthummel.com/feed](https://matthummel.com/feed/)
-- 🎮 **Branchborne Gem Quest:** [Play live](https://gregarious-custard-70cf58.netlify.app/) · [Game repo](https://github.com/matthummel-pa/branchborne-gem-quest-game)
 
 <sub>WordPress developer · Roots stack · themes, plugins, and web apps — open for work. PRs welcome; puns tolerated.</sub>

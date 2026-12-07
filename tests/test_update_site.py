@@ -151,7 +151,7 @@ class SectionTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         for marker in (mod.PROJECTS_START, mod.PROJECTS_END, mod.POSTS_START, mod.POSTS_END):
             self.assertIn(marker, readme)
-        self.assertNotIn("matthummel-theme/main/resources/images", readme.split("## Open source")[0])
+        self.assertNotIn("matthummel-theme/main/resources/images", readme.split("## Themes and open source")[0])
 
 
 if __name__ == "__main__":
