@@ -181,6 +181,7 @@ def parse_project_page(page_html: str, slug: str) -> dict[str, Any]:
     repo = ""
     kind = ""
     version = ""
+    product_name = ""
     for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page_html, re.S):
         try:
             data = json.loads(block)
@@ -188,6 +189,8 @@ def parse_project_page(page_html: str, slug: str) -> dict[str, Any]:
             continue
         nodes = data.get("@graph", [data]) if isinstance(data, dict) else []
         for node in nodes:
+            if isinstance(node, dict) and node.get("@type") == "Product" and not product_name:
+                product_name = strip_tags(str(node.get("name") or ""))
             if not isinstance(node, dict) or node.get("@type") != "SoftwareApplication":
                 continue
             kind = str(node.get("applicationSubCategory") or "")
@@ -201,6 +204,20 @@ def parse_project_page(page_html: str, slug: str) -> dict[str, Any]:
     if not demo:
         m = re.search(r'<a class="btn" href="([^"]+)"[^>]*>\s*(?:<svg.*?</svg>)?\s*Live demo', page_html, re.S)
         demo = html.unescape(m.group(1)) if m else ""
+
+    # A product can move to a stand-alone sales page (/projects/{slug}/ then redirects there). That page has
+    # Product data instead of SoftwareApplication, no lead paragraph, and plain links, so fall back to those.
+    if product_name and not kind:
+        title = product_name
+    if not lead:
+        m = re.search(r'<meta name="description" content="([^"]*)"', page_html)
+        lead = strip_tags(html.unescape(m.group(1))) if m else ""
+    if not demo:
+        m = re.search(rf'href="(https://{re.escape(slug)}\.matthummel\.com/[^"]*)"', page_html)
+        demo = html.unescape(m.group(1)) if m else ""
+    if not repo:
+        m = re.search(rf'href="(https://github\.com/matthummel-pa/(?:wp-)?{re.escape(slug)})/?"', page_html)
+        repo = m.group(1) if m else ""
 
     return {
         "slug": slug,
