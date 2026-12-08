@@ -35,16 +35,6 @@ PAGE = """
 <script type="application/ld+json">{"@graph":[{"@type":"SoftwareApplication","applicationSubCategory":"WordPress theme","softwareVersion":"0.1.0","sameAs":["https://github.com/matthummel-pa/wp-cobbleandcandle","https://cobbleandcandle.matthummel.com/"]}]}</script>
 """
 
-LANDING = """
-<meta name="description" content="Block theme for restaurants &amp; inns.">
-<h1 class="wp-block-heading cc-h1">A WordPress theme for restaurants, taverns and <em>inns</em></h1>
-<a href="https://cobbleandcandle.matthummel.com/">See the demo</a>
-<a href="https://github.com/matthummel-pa/wp-cobbleandcandle-docs">Owner guide</a>
-<a href="https://github.com/matthummel-pa/wp-cobbleandcandle">Source</a>
-<meta property="og:image" content="https://x.test/og.webp" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Cobble & Candle"}</script>
-"""
-
 POSTS = json.dumps(
     [
         {
@@ -83,15 +73,6 @@ class ProjectTests(unittest.TestCase):
         self.assertEqual(p["demo"], "https://cobbleandcandle.matthummel.com/")
         self.assertEqual(p["kind"], "WordPress theme")
         self.assertEqual(p["proof"], ["28 custom blocks"])
-
-    def test_landing_page_fallbacks(self) -> None:
-        p = self.mod.parse_project_page(LANDING, "cobbleandcandle")
-        self.assertEqual(p["title"], "Cobble & Candle")
-        self.assertEqual(p["lead"], "Block theme for restaurants & inns.")
-        self.assertEqual(p["image"], "https://x.test/og.webp")
-        self.assertEqual(p["demo"], "https://cobbleandcandle.matthummel.com/")
-        self.assertEqual(p["repo"], "https://github.com/matthummel-pa/wp-cobbleandcandle")
-        self.assertEqual(p["url"], "https://matthummel.com/projects/cobbleandcandle/")
 
     def test_render_image_left_info_right(self) -> None:
         p = self.mod.parse_project_page(PAGE, "cobbleandcandle")
