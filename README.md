@@ -201,11 +201,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1491 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1498 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,491 contributions in 90 days · 2,402 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,498 contributions in 90 days · 2,409 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -213,18 +213,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #119](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/119) — Batch 2: remaining Alpine front ends on the Interactivity API, … | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 1m |
-| | ✅ [Merged PR #541](https://github.com/matthummel-pa/matthummel-theme/pull/541) — fix: redirect the old Cobble & Candle product page to its landi… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 21m |
-| | ✅ [Merged PR #44](https://github.com/matthummel-pa/matthummel-pa/pull/44) — fix(profile): keep the project card whole when a project page m… | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 22m |
-| | ✅ [Merged PR #43](https://github.com/matthummel-pa/matthummel-pa/pull/43) — docs: point the Cobble & Candle theme row at its product page | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 23m |
-| | ✅ [Merged PR #118](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/118) — docs: link the Cobble & Candle product page from the README | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 26m |
-| | ✅ [Merged PR #117](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/117) — Batch 1: Reservations, Room Details and Gallery Grid on React e… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 32m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/c202e4357471e60b44639f515e80001911353a4f) — fix(profile): keep the project card whole when a project page m… | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 22m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a9f6adb30e1f8c344898875ed186f396041fbfb4) — fix: send the old Cobble & Candle product page to its landing p… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 22m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/329db39ed416e8f9ce6d67b4b822a7becb5c7ed0) — Batch 1: Reservations, Room Details and Gallery Grid on React e… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 32m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/2fdc8cab8a6f90631b6bbc3cdffa7fbf0779cd01) — docs: README for 1.8.0 (React blocks) and fresh screenshots (#1… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 2h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/20b20718e92040d14737f1dc8cf2a5b210f8f018) — Pilot: React block editors + Interactivity API for 4 blocks (1.… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 2h |
-| | 🌍 [Published](https://github.com/matthummel-pa/wp-cobbleandcandle) — matthummel-pa/wp-cobbleandcandle | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | Oct 2 |
+| | 🔀 [Opened PR #121](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/121) — Batch 3: React editors for the last 18 blocks, generic editor r… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | just now |
+| | ✅ [Merged PR #120](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/120) — 1.10.1: CodeRabbit review fixes for batch 2 (Journal, mobile ba… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 18m |
+| | ✅ [Merged PR #44](https://github.com/matthummel-pa/matthummel-pa/pull/44) — fix(profile): keep the project card whole when a project page m… | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 21m |
+| | ✅ [Merged PR #119](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/119) — Batch 2: remaining Alpine front ends on the Interactivity API, … | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 34m |
+| | ✅ [Merged PR #541](https://github.com/matthummel-pa/matthummel-theme/pull/541) — fix: redirect the old Cobble & Candle product page to its landi… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #43](https://github.com/matthummel-pa/matthummel-pa/pull/43) — docs: point the Cobble & Candle theme row at its product page | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/2cfb7eeaa5f64fb1d745404a3d847d94b79879fa) — 1.10.1: CodeRabbit review fixes for batch 2 (Journal, mobile ba… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 19m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/dd1da8ba0e901edc4f4c8352bcfd248d423b44aa) — Batch 2: remaining Alpine front ends on the Interactivity API, … | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 43m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/c202e4357471e60b44639f515e80001911353a4f) — fix(profile): keep the project card whole when a project page m… | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a9f6adb30e1f8c344898875ed186f396041fbfb4) — fix: send the old Cobble & Candle product page to its landing p… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/6a14ff96f40ecc672918c16672a46ed4c0fa7ad7) — docs: link the Cobble & Candle product page from the README (#1… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 1h |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -232,8 +231,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 17m |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 22m |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | just now |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 1h |
 | **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Owner and developer documentation for the Cobble & Candle WordPress theme: install, set… | Code · ★0 | 4d |
 | **[wp-bradleygoldsmithlaw](https://github.com/matthummel-pa/wp-bradleygoldsmithlaw)** — Custom WordPress theme for Bradley Goldsmith Law, a Pennsylvania firm for special educa… | PHP · ★0 | 6d |
 <!--END_SECTION:pushed-->
