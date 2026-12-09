@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #543](https://github.com/matthummel-pa/matthummel-theme/pull/543) — Home: desk drawing hero, pickable section drawings, self-hosted… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 18h |
-| | ✅ [Merged PR #542](https://github.com/matthummel-pa/matthummel-theme/pull/542) — Résumé dates you can read, C&C source link, hiring footer link … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 18h |
-| | 🔀 [Opened PR #122](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/122) — 1.12.0: Value, Milestone and Contact Method blocks replace text… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 21h |
-| | 🔀 [Opened PR #100](https://github.com/matthummel-pa/wp-acreline/pull/100) — Acreline 1.5.15: alert field contrast, bookings out of the REST… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 22h |
-| | 🔀 [Opened PR #20](https://github.com/matthummel-pa/wp-walkridge/pull/20) — Fix light-mode product tab contrast (1.7.3) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 22h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/911f20526d6bdfa869aa98848dea1459c49458f2) — feat(home): desk drawing hero, pickable section drawings, self-… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 18h |
-| | ✅ [Merged PR #121](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/121) — Batch 3: React editors for the last 18 blocks, generic editor r… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 23h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/62569d2fb6e543e75118a1a30a171569a0005a5e) — Résumé dates you can read, C&C source link, hiring footer link … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 18h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/4f9ecf6f8f7531f9714845b0e6990e70803463a1) — Batch 3: React editors for the last 18 blocks, generic editor r… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 23h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/2cfb7eeaa5f64fb1d745404a3d847d94b79879fa) — 1.10.1: CodeRabbit review fixes for batch 2 (Journal, mobile ba… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 25h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/dd1da8ba0e901edc4f4c8352bcfd248d423b44aa) — Batch 2: remaining Alpine front ends on the Interactivity API, … | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 25h |
+| | ✅ [Merged PR #543](https://github.com/matthummel-pa/matthummel-theme/pull/543) — Home: desk drawing hero, pickable section drawings, self-hosted… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19h |
+| | ✅ [Merged PR #542](https://github.com/matthummel-pa/matthummel-theme/pull/542) — Résumé dates you can read, C&C source link, hiring footer link … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 20h |
+| | 🔀 [Opened PR #122](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/122) — 1.12.0: Value, Milestone and Contact Method blocks replace text… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 22h |
+| | 🔀 [Opened PR #100](https://github.com/matthummel-pa/wp-acreline/pull/100) — Acreline 1.5.15: alert field contrast, bookings out of the REST… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 23h |
+| | 🔀 [Opened PR #20](https://github.com/matthummel-pa/wp-walkridge/pull/20) — Fix light-mode product tab contrast (1.7.3) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 23h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/911f20526d6bdfa869aa98848dea1459c49458f2) — feat(home): desk drawing hero, pickable section drawings, self-… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19h |
+| | ✅ [Merged PR #121](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/121) — Batch 3: React editors for the last 18 blocks, generic editor r… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 24h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/62569d2fb6e543e75118a1a30a171569a0005a5e) — Résumé dates you can read, C&C source link, hiring footer link … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 20h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/4f9ecf6f8f7531f9714845b0e6990e70803463a1) — Batch 3: React editors for the last 18 blocks, generic editor r… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 24h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/2cfb7eeaa5f64fb1d745404a3d847d94b79879fa) — 1.10.1: CodeRabbit review fixes for batch 2 (Journal, mobile ba… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 26h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/dd1da8ba0e901edc4f4c8352bcfd248d423b44aa) — Batch 2: remaining Alpine front ends on the Interactivity API, … | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 26h |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -229,10 +229,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 18h |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 22h |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 22h |
-| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 22h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 19h |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 23h |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 23h |
+| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 23h |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
