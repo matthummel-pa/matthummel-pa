@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1489 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1494 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,489 contributions in 90 days · 2,427 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,494 contributions in 90 days · 2,432 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #546](https://github.com/matthummel-pa/matthummel-theme/pull/546) — fix(a11y): readable footer signup form and mobile menu hover/fo… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 6m |
-| | ✅ [Merged PR #545](https://github.com/matthummel-pa/matthummel-theme/pull/545) — feat(design): Vince treatment site-wide and accessibility pass … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
-| | ✅ [Merged PR #544](https://github.com/matthummel-pa/matthummel-theme/pull/544) — feat: light only, bold post hero, one contact CTA per post, inf… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/8669c60e7ef96b12549b99347266e2ed9587c98f) — fix(a11y): readable footer signup form and mobile menu hover/fo… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 6m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/037258af572b836d31ee01f28a2b677a8ccac7ca) — feat(design): Vince treatment site-wide and accessibility pass … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e906f56cdaad0a6ab10aaf65c28c3c1486aaca9e) — feat: light only, bold post hero, one contact CTA per post, inf… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
-| | ✅ [Merged PR #543](https://github.com/matthummel-pa/matthummel-theme/pull/543) — Home: desk drawing hero, pickable section drawings, self-hosted… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
-| | ✅ [Merged PR #542](https://github.com/matthummel-pa/matthummel-theme/pull/542) — Résumé dates you can read, C&C source link, hiring footer link … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
-| | 🔀 [Opened PR #122](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/122) — 1.12.0: Value, Milestone and Contact Method blocks replace text… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 1d |
+| | 🔀 [Opened PR #549](https://github.com/matthummel-pa/matthummel-theme/pull/549) — feat(design): light heroes, no navy background or dot animation… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3m |
+| | ✅ [Merged PR #548](https://github.com/matthummel-pa/matthummel-theme/pull/548) — fix(a11y): readable text in the newsletter popup (3.67.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 30m |
+| | ✅ [Merged PR #547](https://github.com/matthummel-pa/matthummel-theme/pull/547) — fix(header): right-align the Get updates and menu buttons on mo… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 57m |
+| | ✅ [Merged PR #546](https://github.com/matthummel-pa/matthummel-theme/pull/546) — fix(a11y): readable footer signup form and mobile menu hover/fo… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #545](https://github.com/matthummel-pa/matthummel-theme/pull/545) — feat(design): Vince treatment site-wide and accessibility pass … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #544](https://github.com/matthummel-pa/matthummel-theme/pull/544) — feat: light only, bold post hero, one contact CTA per post, inf… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/dc4387e83bcded9f9528dd059ce39c13eea41e23) — fix(header): right-align the Get updates and menu buttons on mo… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 57m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/8669c60e7ef96b12549b99347266e2ed9587c98f) — fix(a11y): readable footer signup form and mobile menu hover/fo… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/037258af572b836d31ee01f28a2b677a8ccac7ca) — feat(design): Vince treatment site-wide and accessibility pass … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e906f56cdaad0a6ab10aaf65c28c3c1486aaca9e) — feat: light only, bold post hero, one contact CTA per post, inf… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/911f20526d6bdfa869aa98848dea1459c49458f2) — feat(home): desk drawing hero, pickable section drawings, self-… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/62569d2fb6e543e75118a1a30a171569a0005a5e) — Résumé dates you can read, C&C source link, hiring footer link … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -229,7 +229,7 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 6m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 4m |
 | **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 1d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 1d |
 | **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 1d |
