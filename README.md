@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #553](https://github.com/matthummel-pa/matthummel-theme/pull/553) — fix: block vendor, composer and Blade files from the site root … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 11h |
-| | ✅ [Merged PR #552](https://github.com/matthummel-pa/matthummel-theme/pull/552) — fix: review pass for type scale, line length, small text and PH… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 12h |
-| | ✅ [Merged PR #551](https://github.com/matthummel-pa/matthummel-theme/pull/551) — feat(design): Vince treatment for the navbar and main navigatio… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 14h |
-| | ✅ [Merged PR #550](https://github.com/matthummel-pa/matthummel-theme/pull/550) — feat(design): light newsletter form, signup card and popup (3.6… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 14h |
-| | ✅ [Merged PR #549](https://github.com/matthummel-pa/matthummel-theme/pull/549) — feat(design): light heroes, no navy background or dot animation… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 14h |
-| | ✅ [Merged PR #548](https://github.com/matthummel-pa/matthummel-theme/pull/548) — fix(a11y): readable text in the newsletter popup (3.67.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3fea191b544633ffe72eb36de9e614cc248446ec) — fix: block vendor, composer and Blade files from the site root … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 11h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fca192c7a205dc1cd9a69b92741818ec024b9671) — fix: review pass for type scale, line length, small text and PH… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 12h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/f9fda8b7876b11107e704a3fc3483920a8c5ece4) — feat(design): Vince treatment for the navbar and main navigatio… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 14h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/262b94ef97d955a011016a36a841e2221d63bc7a) — feat(design): light newsletter form, signup card and popup (3.6… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 14h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e67b9dd3bd64c7d41e386d3f9e1f22b9175f12e7) — feat(design): light heroes, no navy background or dot animation… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 14h |
+| | ✅ [Merged PR #553](https://github.com/matthummel-pa/matthummel-theme/pull/553) — fix: block vendor, composer and Blade files from the site root … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 12h |
+| | ✅ [Merged PR #552](https://github.com/matthummel-pa/matthummel-theme/pull/552) — fix: review pass for type scale, line length, small text and PH… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 13h |
+| | ✅ [Merged PR #551](https://github.com/matthummel-pa/matthummel-theme/pull/551) — feat(design): Vince treatment for the navbar and main navigatio… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
+| | ✅ [Merged PR #550](https://github.com/matthummel-pa/matthummel-theme/pull/550) — feat(design): light newsletter form, signup card and popup (3.6… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
+| | ✅ [Merged PR #549](https://github.com/matthummel-pa/matthummel-theme/pull/549) — feat(design): light heroes, no navy background or dot animation… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
+| | ✅ [Merged PR #548](https://github.com/matthummel-pa/matthummel-theme/pull/548) — fix(a11y): readable text in the newsletter popup (3.67.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3fea191b544633ffe72eb36de9e614cc248446ec) — fix: block vendor, composer and Blade files from the site root … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 12h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fca192c7a205dc1cd9a69b92741818ec024b9671) — fix: review pass for type scale, line length, small text and PH… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 13h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/f9fda8b7876b11107e704a3fc3483920a8c5ece4) — feat(design): Vince treatment for the navbar and main navigatio… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/262b94ef97d955a011016a36a841e2221d63bc7a) — feat(design): light newsletter form, signup card and popup (3.6… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e67b9dd3bd64c7d41e386d3f9e1f22b9175f12e7) — feat(design): light heroes, no navy background or dot animation… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -229,7 +229,7 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 11h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 12h |
 | **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 2d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 2d |
 | **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 2d |
