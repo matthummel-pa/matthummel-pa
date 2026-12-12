@@ -211,12 +211,12 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #559](https://github.com/matthummel-pa/matthummel-theme/pull/559) — Fix Cobble & Candle landing page critical error (3.72.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
-| | ✅ [Merged PR #558](https://github.com/matthummel-pa/matthummel-theme/pull/558) — Heading ids never reuse a block anchor (3.72.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 18h |
+| | 🔀 [Opened PR #559](https://github.com/matthummel-pa/matthummel-theme/pull/559) — Fix Cobble & Candle landing page critical error (3.72.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
+| | ✅ [Merged PR #558](https://github.com/matthummel-pa/matthummel-theme/pull/558) — Heading ids never reuse a block anchor (3.72.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19h |
 | | ✅ [Merged PR #557](https://github.com/matthummel-pa/matthummel-theme/pull/557) — Summary box links work on pages (3.72.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19h |
-| | ✅ [Merged PR #556](https://github.com/matthummel-pa/matthummel-theme/pull/556) — Summary box can list the post headings (3.72.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19h |
-| | ✅ [Merged PR #555](https://github.com/matthummel-pa/matthummel-theme/pull/555) — Summary box block and a clearer At a glance card (3.71.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 20h |
-| | ✅ [Merged PR #554](https://github.com/matthummel-pa/matthummel-theme/pull/554) — One design for every Journal post (3.70.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 21h |
+| | ✅ [Merged PR #556](https://github.com/matthummel-pa/matthummel-theme/pull/556) — Summary box can list the post headings (3.72.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 20h |
+| | ✅ [Merged PR #555](https://github.com/matthummel-pa/matthummel-theme/pull/555) — Summary box block and a clearer At a glance card (3.71.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 21h |
+| | ✅ [Merged PR #554](https://github.com/matthummel-pa/matthummel-theme/pull/554) — One design for every Journal post (3.70.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 22h |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3fea191b544633ffe72eb36de9e614cc248446ec) — fix: block vendor, composer and Blade files from the site root … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fca192c7a205dc1cd9a69b92741818ec024b9671) — fix: review pass for type scale, line length, small text and PH… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/f9fda8b7876b11107e704a3fc3483920a8c5ece4) — feat(design): Vince treatment for the navbar and main navigatio… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
@@ -229,7 +229,7 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 15h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 16h |
 | **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 4d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 4d |
 | **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 4d |
