@@ -67,7 +67,7 @@ The four newest on [matthummel.com/projects](https://matthummel.com/projects/), 
     <td valign="top">
       <strong><a href="https://matthummel.com/projects/cobbleandcandle/">Cobble &amp; Candle</a></strong><br />
       WordPress block theme for restaurants, taverns, and inns: live hours, diet-filtered menus, table and room bookings with Airbnb sync, and a setup wizard.<br />
-      <a href="https://matthummel.com/projects/cobbleandcandle/">Project page</a> · <a href="https://cobbleandcandle.matthummel.com/">Live demo</a>
+      <a href="https://matthummel.com/projects/cobbleandcandle/">Project page</a> · <a href="https://cobbleandcandle.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-cobbleandcandle">GitHub</a>
     </td>
   </tr>
   <tr>
@@ -113,48 +113,48 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
 <!--START_SECTION:posts-->
 <table>
   <tr>
+    <td width="240" valign="top"><a href="https://matthummel.com/wordpress-7-2-vince-whats-new/"><img src="https://matthummel.com/wp-content/uploads/2026/12/wordpress-7-2-vince-whats-new-featured-1-768x403.webp" alt="WordPress 7.2 Vince new features: the Ipsum theme, Notes reactions, new admin icons, and more design tools" width="220" /></a></td>
+    <td valign="top">
+      <strong><a href="https://matthummel.com/wordpress-7-2-vince-whats-new/">WordPress 7.2 Vince: What’s New, With Screenshots</a></strong><br />
+      <sub>Dec 13, 2026</sub><br />
+      WordPress 7.2 Vince brings the Ipsum theme, Notes reactions, new admin icons, and more design tools. See each change with screenshots and docs.<br />
+      <a href="https://matthummel.com/wordpress-7-2-vince-whats-new/">Read the post →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="240" valign="top"><a href="https://matthummel.com/wordpress-secrets-api/"><img src="https://matthummel.com/wp-content/uploads/2026/12/wordpress-secrets-api-featured-1-768x403.webp" alt="The WordPress Secrets API was cut from 7.2. Keep API keys in wp-config.php, give each key least access, and do not build on wp_set_secret() yet" width="220" /></a></td>
+    <td valign="top">
+      <strong><a href="https://matthummel.com/wordpress-secrets-api/">WordPress Secrets API: Cut From 7.2, What to Do Now</a></strong><br />
+      <sub>Dec 12, 2026</sub><br />
+      The WordPress Secrets API didn’t ship in 7.2. Here’s what was planned, and how I’d protect your API keys until it arrives.<br />
+      <a href="https://matthummel.com/wordpress-secrets-api/">Read the post →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="240" valign="top"><a href="https://matthummel.com/should-you-update-to-wordpress-7-2/"><img src="https://matthummel.com/wp-content/uploads/2026/12/should-you-update-to-wordpress-7-2-featured-1-768x403.webp" alt="Should you update to WordPress 7.2 today? Yes after a backup on a simple site, test first for bookings or a store, and fix your backup first if you have none" width="220" /></a></td>
+    <td valign="top">
+      <strong><a href="https://matthummel.com/should-you-update-to-wordpress-7-2/">WordPress 7.2 Is Out: Should You Update Today?</a></strong><br />
+      <sub>Dec 10, 2026</sub><br />
+      Should you update to WordPress 7.2 today? Yes, if you have a fresh backup and a simple site. Here’s when to wait and how to update safely.<br />
+      <a href="https://matthummel.com/should-you-update-to-wordpress-7-2/">Read the post →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="240" valign="top"><a href="https://matthummel.com/wordpress-update-checklist/"><img src="https://matthummel.com/wp-content/uploads/2026/12/wordpress-update-checklist-featured-1-768x403.webp" alt="WordPress update checklist in four moves: back up, update, flush cache, and test" width="220" /></a></td>
+    <td valign="top">
+      <strong><a href="https://matthummel.com/wordpress-update-checklist/">WordPress Update Checklist: Before and After You Click</a></strong><br />
+      <sub>Dec 8, 2026</sub><br />
+      A WordPress update checklist you can follow in minutes: back up, update, flush the cache, and test. With Hostinger screenshots for each step.<br />
+      <a href="https://matthummel.com/wordpress-update-checklist/">Read the post →</a>
+    </td>
+  </tr>
+  <tr>
     <td width="240" valign="top"><a href="https://matthummel.com/can-chatgpt-find-my-business/"><img src="https://matthummel.com/wp-content/uploads/2026/12/can-chatgpt-find-your-business-featured-768x403.webp" alt="Illustration of a customer asking an AI tool who to call near their town, with an answer list and a highlighted row that reads “Your business?”" width="220" /></a></td>
     <td valign="top">
       <strong><a href="https://matthummel.com/can-chatgpt-find-my-business/">Can ChatGPT Find Your Business? A 20-Minute AI Search Check</a></strong><br />
       <sub>Dec 3, 2026</sub><br />
       A 20-minute check to see if ChatGPT and Google’s AI answers can find your business, what to fix first, and what you can skip.<br />
       <a href="https://matthummel.com/can-chatgpt-find-my-business/">Read the post →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240" valign="top"><a href="https://matthummel.com/ai-search-audit/"><img src="https://matthummel.com/wp-content/uploads/2026/12/ai-search-audit-15-checks-featured-768x403.webp" alt="Illustration for an AI search audit: a grid of 15 checks with 12 passed, 2 waiting on Google, and 1 open." width="220" /></a></td>
-    <td valign="top">
-      <strong><a href="https://matthummel.com/ai-search-audit/">AI Search Audit: I Ran 15 Checks on My Own Site</a></strong><br />
-      <sub>Dec 3, 2026</sub><br />
-      I ran an AI search audit on my own site with 15 checks. Six passed. Here is what failed, what I fixed that night, and the checklist to run on yours.<br />
-      <a href="https://matthummel.com/ai-search-audit/">Read the post →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240" valign="top"><a href="https://matthummel.com/website-handoff-checklist/"><img src="https://matthummel.com/wp-content/uploads/2026/11/Website-handoff-checklist-768x403.webp" alt="Website handoff checklist, 12 checks before launch, with access, everyday edits, and backups checked off." width="220" /></a></td>
-    <td valign="top">
-      <strong><a href="https://matthummel.com/website-handoff-checklist/">Website Handoff Checklist: 12 Checks Before Launch</a></strong><br />
-      <sub>Nov 24, 2026</sub><br />
-      Before your website goes live, check that you can sign in, make a routine edit, and recover from a problem. Use these 12 checks during your handoff call.<br />
-      <a href="https://matthummel.com/website-handoff-checklist/">Read the post →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240" valign="top"><a href="https://matthummel.com/how-to-review-ai-generated-wordpress-code-before-it-goes-live/"><img src="https://matthummel.com/wp-content/uploads/2026/11/Review-AI-generated-WordPress-code-768x403.webp" alt="Review AI-generated WordPress code, 6 checks before it goes live, with permissions, data handling, and staging tests checked off." width="220" /></a></td>
-    <td valign="top">
-      <strong><a href="https://matthummel.com/how-to-review-ai-generated-wordpress-code-before-it-goes-live/">How to Review AI-Generated WordPress Code Before It Goes Live</a></strong><br />
-      <sub>Nov 21, 2026</sub><br />
-      Review AI-generated WordPress code with practical checks for permissions, data handling, accessibility and staging tests.<br />
-      <a href="https://matthummel.com/how-to-review-ai-generated-wordpress-code-before-it-goes-live/">Read the post →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240" valign="top"><a href="https://matthummel.com/wordpress-block-themes-vs-page-builders-which-fits-your-business/"><img src="https://matthummel.com/wp-content/uploads/2026/11/block-themes-vs-page-builders-editorial-illustration-showing-768x512.jpg" alt="Block Themes vs. Page Builders. Editorial illustration showing two distinct editor panels, native content blocks and visual layout controls." width="220" /></a></td>
-    <td valign="top">
-      <strong><a href="https://matthummel.com/wordpress-block-themes-vs-page-builders-which-fits-your-business/">WordPress Block Themes vs. Page Builders: Which Fits Your Business?</a></strong><br />
-      <sub>Nov 20, 2026</sub><br />
-      Compare WordPress block themes and page builders, then test the edits your team will make after launch.<br />
-      <a href="https://matthummel.com/wordpress-block-themes-vs-page-builders-which-fits-your-business/">Read the post →</a>
     </td>
   </tr>
 </table>
@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1475 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1478 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,475 contributions in 90 days · 2,457 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,478 contributions in 90 days · 2,460 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #559](https://github.com/matthummel-pa/matthummel-theme/pull/559) — Fix Cobble & Candle landing page critical error (3.72.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 49m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/36fefad91ba21d561bb3242002659a5be20befaf) — fix(cc-landing): stop Blade pairing a comment with the PHP bloc… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 49m |
-| | ✅ [Merged PR #558](https://github.com/matthummel-pa/matthummel-theme/pull/558) — Heading ids never reuse a block anchor (3.72.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 32h |
-| | ✅ [Merged PR #557](https://github.com/matthummel-pa/matthummel-theme/pull/557) — Summary box links work on pages (3.72.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 33h |
-| | ✅ [Merged PR #556](https://github.com/matthummel-pa/matthummel-theme/pull/556) — Summary box can list the post headings (3.72.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 33h |
-| | ✅ [Merged PR #555](https://github.com/matthummel-pa/matthummel-theme/pull/555) — Summary box block and a clearer At a glance card (3.71.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34h |
-| | ✅ [Merged PR #554](https://github.com/matthummel-pa/matthummel-theme/pull/554) — One design for every Journal post (3.70.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 35h |
+| | 🔀 [Opened PR #561](https://github.com/matthummel-pa/matthummel-theme/pull/561) — feat: ready for WordPress 7.2 "Vince" (3.73.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 11m |
+| | 🔀 [Opened PR #560](https://github.com/matthummel-pa/matthummel-theme/pull/560) — chore: featured images at 1200x630 with Vince card | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 47m |
+| | ✅ [Merged PR #559](https://github.com/matthummel-pa/matthummel-theme/pull/559) — Fix Cobble & Candle landing page critical error (3.72.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/36fefad91ba21d561bb3242002659a5be20befaf) — fix(cc-landing): stop Blade pairing a comment with the PHP bloc… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #558](https://github.com/matthummel-pa/matthummel-theme/pull/558) — Heading ids never reuse a block anchor (3.72.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 33h |
+| | ✅ [Merged PR #557](https://github.com/matthummel-pa/matthummel-theme/pull/557) — Summary box links work on pages (3.72.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34h |
+| | ✅ [Merged PR #556](https://github.com/matthummel-pa/matthummel-theme/pull/556) — Summary box can list the post headings (3.72.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/765977b86bda9870425b94ac0e686481fc47174f) — Summary box block and a clearer At a glance card (3.71.0) (#555) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 35h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/5529d2ccd230164ee169796c4e851c1c7d55ee07) — feat(blog): one design for every Journal post (3.70.0) (#554) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3fea191b544633ffe72eb36de9e614cc248446ec) — fix: block vendor, composer and Blade files from the site root … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fca192c7a205dc1cd9a69b92741818ec024b9671) — fix: review pass for type scale, line length, small text and PH… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/f9fda8b7876b11107e704a3fc3483920a8c5ece4) — feat(design): Vince treatment for the navbar and main navigatio… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/262b94ef97d955a011016a36a841e2221d63bc7a) — feat(design): light newsletter form, signup card and popup (3.6… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -229,7 +229,7 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 49m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 14m |
 | **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 4d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 4d |
 | **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 4d |
