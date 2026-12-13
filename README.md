@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1478 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1480 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,478 contributions in 90 days · 2,460 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,480 contributions in 90 days · 2,462 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #561](https://github.com/matthummel-pa/matthummel-theme/pull/561) — feat: ready for WordPress 7.2 "Vince" (3.73.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 11m |
-| | 🔀 [Opened PR #560](https://github.com/matthummel-pa/matthummel-theme/pull/560) — chore: featured images at 1200x630 with Vince card | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 47m |
-| | ✅ [Merged PR #559](https://github.com/matthummel-pa/matthummel-theme/pull/559) — Fix Cobble & Candle landing page critical error (3.72.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/36fefad91ba21d561bb3242002659a5be20befaf) — fix(cc-landing): stop Blade pairing a comment with the PHP bloc… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | ✅ [Merged PR #558](https://github.com/matthummel-pa/matthummel-theme/pull/558) — Heading ids never reuse a block anchor (3.72.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 33h |
+| | 🔀 [Opened PR #562](https://github.com/matthummel-pa/matthummel-theme/pull/562) — fix(updater): show the zip's own age; ignore Cursor files (3.73… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
+| | ✅ [Merged PR #561](https://github.com/matthummel-pa/matthummel-theme/pull/561) — feat: ready for WordPress 7.2 "Vince" (3.73.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16m |
+| | 🔀 [Opened PR #560](https://github.com/matthummel-pa/matthummel-theme/pull/560) — chore: featured images at 1200x630 with Vince card | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #559](https://github.com/matthummel-pa/matthummel-theme/pull/559) — Fix Cobble & Candle landing page critical error (3.72.3) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/36fefad91ba21d561bb3242002659a5be20befaf) — fix(cc-landing): stop Blade pairing a comment with the PHP bloc… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | ✅ [Merged PR #558](https://github.com/matthummel-pa/matthummel-theme/pull/558) — Heading ids never reuse a block anchor (3.72.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34h |
 | | ✅ [Merged PR #557](https://github.com/matthummel-pa/matthummel-theme/pull/557) — Summary box links work on pages (3.72.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34h |
-| | ✅ [Merged PR #556](https://github.com/matthummel-pa/matthummel-theme/pull/556) — Summary box can list the post headings (3.72.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/765977b86bda9870425b94ac0e686481fc47174f) — Summary box block and a clearer At a glance card (3.71.0) (#555) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 35h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/bbd598b4000c67d62eda411d8b40eadcb5f8aabb) — Summary box can list the post headings (3.72.0) (#556) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 35h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/765977b86bda9870425b94ac0e686481fc47174f) — Summary box block and a clearer At a glance card (3.71.0) (#555) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/5529d2ccd230164ee169796c4e851c1c7d55ee07) — feat(blog): one design for every Journal post (3.70.0) (#554) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3fea191b544633ffe72eb36de9e614cc248446ec) — fix: block vendor, composer and Blade files from the site root … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/fca192c7a205dc1cd9a69b92741818ec024b9671) — fix: review pass for type scale, line length, small text and PH… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -229,10 +229,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 14m |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 4d |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 4d |
-| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 4d |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 3m |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 5d |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 5d |
+| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 5d |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
