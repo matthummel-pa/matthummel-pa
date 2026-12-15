@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1457 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1460 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,457 contributions in 90 days · 2,486 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,460 contributions in 90 days · 2,489 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #572](https://github.com/matthummel-pa/matthummel-theme/pull/572) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 31m |
-| | ✅ [Merged PR #571](https://github.com/matthummel-pa/matthummel-theme/pull/571) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 50m |
-| | ✅ [Merged PR #570](https://github.com/matthummel-pa/matthummel-theme/pull/570) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 54m |
-| | ✅ [Merged PR #569](https://github.com/matthummel-pa/matthummel-theme/pull/569) — feat(editor): content assistant on the post editor (3.78.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | ✅ [Merged PR #568](https://github.com/matthummel-pa/matthummel-theme/pull/568) — feat(social): filters, preview and revisions for post drafts (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/821afd0a69e1e6eb8005775f187fea9f0f293052) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 31m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/ba8b89efdb5f8d7e85937e8a6b95fa45a17ff790) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 52m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e962d33d55b6fdfdfaf0e2994ec61d5f6087308e) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 58m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/1075b4d1b93b00daa031614f6b0d536e05b8e78c) — feat(social): filters, preview and revisions for post drafts (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | ✅ [Merged PR #123](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/123) — feat: free edition with menu features only | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 24h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/c8ae758fc632968c99d24d52faa729cde42f563c) — feat: add update request page and form (3.76.0) (#567) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 25h |
+| | 🔀 [Opened PR #574](https://github.com/matthummel-pa/matthummel-theme/pull/574) — fix: social box buttons, and add Bluesky post options (3.81.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
+| | ✅ [Merged PR #573](https://github.com/matthummel-pa/matthummel-theme/pull/573) — feat(social): save drafts as you write and regenerate Bluesky t… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 48m |
+| | ✅ [Merged PR #572](https://github.com/matthummel-pa/matthummel-theme/pull/572) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #571](https://github.com/matthummel-pa/matthummel-theme/pull/571) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #570](https://github.com/matthummel-pa/matthummel-theme/pull/570) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #569](https://github.com/matthummel-pa/matthummel-theme/pull/569) — feat(editor): content assistant on the post editor (3.78.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/63e9e80f01a16307c4745ed4ea877a9e97646f39) — feat(social): save drafts as you write and regenerate Bluesky t… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 48m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/821afd0a69e1e6eb8005775f187fea9f0f293052) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/ba8b89efdb5f8d7e85937e8a6b95fa45a17ff790) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e962d33d55b6fdfdfaf0e2994ec61d5f6087308e) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/1075b4d1b93b00daa031614f6b0d536e05b8e78c) — feat(social): filters, preview and revisions for post drafts (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -229,10 +229,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 31m |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 24h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 2m |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 25h |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 1d |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 6d |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 7d |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
