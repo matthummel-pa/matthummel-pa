@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1472 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1447 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,472 contributions in 90 days · 2,476 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,447 contributions in 90 days · 2,476 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,10 +211,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #123](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/123) — feat: free edition with menu features only | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 20h |
-| | ✅ [Merged PR #567](https://github.com/matthummel-pa/matthummel-theme/pull/567) — feat: add update request page and form | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 20h |
-| | ✅ [Merged PR #566](https://github.com/matthummel-pa/matthummel-theme/pull/566) — feat(reader): more human narration voices (3.75.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 28h |
-| | ✅ [Merged PR #565](https://github.com/matthummel-pa/matthummel-theme/pull/565) — feat: reader widget on posts (3.74.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 29h |
+| | ✅ [Merged PR #123](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/123) — feat: free edition with menu features only | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 21h |
+| | ✅ [Merged PR #567](https://github.com/matthummel-pa/matthummel-theme/pull/567) — feat: add update request page and form | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 22h |
+| | ✅ [Merged PR #566](https://github.com/matthummel-pa/matthummel-theme/pull/566) — feat(reader): more human narration voices (3.75.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 30h |
+| | ✅ [Merged PR #565](https://github.com/matthummel-pa/matthummel-theme/pull/565) — feat: reader widget on posts (3.74.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 31h |
 | | ✅ [Merged PR #564](https://github.com/matthummel-pa/matthummel-theme/pull/564) — chore: remove the GitHub token field from the Customizer (3.73.… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | ✅ [Merged PR #563](https://github.com/matthummel-pa/matthummel-theme/pull/563) — docs(gtm): steps for the random_post_click trigger and tag | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/67a8641005b77fcf02c3e7a32fac8dd4c3b41116) — fix(updater): show the zip's own age; ignore Cursor files (3.73… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
@@ -229,8 +229,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 20h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 20h |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 21h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 22h |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 1d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 6d |
 <!--END_SECTION:pushed-->
