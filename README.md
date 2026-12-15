@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1453 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1457 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,453 contributions in 90 days · 2,482 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,457 contributions in 90 days · 2,486 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #570](https://github.com/matthummel-pa/matthummel-theme/pull/570) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
-| | ✅ [Merged PR #569](https://github.com/matthummel-pa/matthummel-theme/pull/569) — feat(editor): content assistant on the post editor (3.78.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 13m |
-| | ✅ [Merged PR #568](https://github.com/matthummel-pa/matthummel-theme/pull/568) — feat(social): filters, preview and revisions for post drafts (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 26m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e962d33d55b6fdfdfaf0e2994ec61d5f6087308e) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/1075b4d1b93b00daa031614f6b0d536e05b8e78c) — feat(social): filters, preview and revisions for post drafts (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
-| | ✅ [Merged PR #123](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/123) — feat: free edition with menu features only | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 23h |
-| | ✅ [Merged PR #567](https://github.com/matthummel-pa/matthummel-theme/pull/567) — feat: add update request page and form | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 24h |
-| | ✅ [Merged PR #566](https://github.com/matthummel-pa/matthummel-theme/pull/566) — feat(reader): more human narration voices (3.75.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 31h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/7daa62485475e478e0ea9bac673588cc3dda9052) — feat: reader widget on posts (3.74.0) (#565) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 32h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/62e17547e753324a027b20d2b9c04b36beb98e6c) — chore: remove the GitHub token field from the Customizer (3.73.… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/ae2ae2e2bb02f9a4777458b557172264a9d9d087) — docs(gtm): steps for the random_post_click trigger and tag (#56… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
+| | ✅ [Merged PR #572](https://github.com/matthummel-pa/matthummel-theme/pull/572) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 31m |
+| | ✅ [Merged PR #571](https://github.com/matthummel-pa/matthummel-theme/pull/571) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 50m |
+| | ✅ [Merged PR #570](https://github.com/matthummel-pa/matthummel-theme/pull/570) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 54m |
+| | ✅ [Merged PR #569](https://github.com/matthummel-pa/matthummel-theme/pull/569) — feat(editor): content assistant on the post editor (3.78.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #568](https://github.com/matthummel-pa/matthummel-theme/pull/568) — feat(social): filters, preview and revisions for post drafts (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/821afd0a69e1e6eb8005775f187fea9f0f293052) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 31m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/ba8b89efdb5f8d7e85937e8a6b95fa45a17ff790) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 52m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e962d33d55b6fdfdfaf0e2994ec61d5f6087308e) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 58m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/1075b4d1b93b00daa031614f6b0d536e05b8e78c) — feat(social): filters, preview and revisions for post drafts (3… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #123](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/123) — feat: free edition with menu features only | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 24h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/c8ae758fc632968c99d24d52faa729cde42f563c) — feat: add update request page and form (3.76.0) (#567) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 25h |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -229,8 +229,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | just now |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 23h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 31m |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 24h |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 1d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 6d |
 <!--END_SECTION:pushed-->
