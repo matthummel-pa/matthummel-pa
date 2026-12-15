@@ -113,6 +113,15 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
 <!--START_SECTION:posts-->
 <table>
   <tr>
+    <td width="240" valign="top"><a href="https://matthummel.com/wordpress-abilities-api-7-2/"><img src="https://matthummel.com/wp-content/uploads/2026/12/WordPress-Abilities-API-7.2-featured-image-768x439.png" alt="Code window showing the required_capabilities argument in a WordPress Abilities API registration, with a Permission checked badge on a navy background" width="220" /></a></td>
+    <td valign="top">
+      <strong><a href="https://matthummel.com/wordpress-abilities-api-7-2/">WordPress Abilities API: What Changed in 7.2</a></strong><br />
+      <sub>Dec 14, 2026</sub><br />
+      What changed in the WordPress Abilities API in 7.2, and what to fix before you update: required_capabilities, stricter input, and three new core abilities.<br />
+      <a href="https://matthummel.com/wordpress-abilities-api-7-2/">Read the post →</a>
+    </td>
+  </tr>
+  <tr>
     <td width="240" valign="top"><a href="https://matthummel.com/claude-vs-gemini-wordpress-ai/"><img src="https://matthummel.com/wp-content/uploads/2026/12/claude-vs-gemini-wordpress-ai-featured-768x403.webp" alt="Claude vs Gemini for WordPress AI. Small jobs: Haiku 5.5 or 3.5 Flash-Lite. Mid jobs: Sonnet 5.5 or 4 Hydrogen. Editorial Updates: Opus 5.5 or 4 Neon. Images and speech: Google only." width="220" /></a></td>
     <td valign="top">
       <strong><a href="https://matthummel.com/claude-vs-gemini-wordpress-ai/">Claude vs Gemini for WordPress AI: Best Model per Setting</a></strong><br />
@@ -146,15 +155,6 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
       <sub>Dec 10, 2026</sub><br />
       Should you update to WordPress 7.2 today? Yes, if you have a fresh backup and a simple site. Here’s when to wait and how to update safely.<br />
       <a href="https://matthummel.com/should-you-update-to-wordpress-7-2/">Read the post →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240" valign="top"><a href="https://matthummel.com/wordpress-update-checklist/"><img src="https://matthummel.com/wp-content/uploads/2026/12/wordpress-update-checklist-featured-1-768x403.webp" alt="WordPress update checklist in four moves: back up, update, flush cache, and test" width="220" /></a></td>
-    <td valign="top">
-      <strong><a href="https://matthummel.com/wordpress-update-checklist/">WordPress Update Checklist: Before and After You Click</a></strong><br />
-      <sub>Dec 8, 2026</sub><br />
-      A WordPress update checklist you can follow in minutes: back up, update, flush the cache, and test. With Hostinger screenshots for each step.<br />
-      <a href="https://matthummel.com/wordpress-update-checklist/">Read the post →</a>
     </td>
   </tr>
 </table>
@@ -211,8 +211,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #123](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/123) — feat: free edition with menu features only | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 21h |
-| | ✅ [Merged PR #567](https://github.com/matthummel-pa/matthummel-theme/pull/567) — feat: add update request page and form | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 22h |
+| | ✅ [Merged PR #123](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/123) — feat: free edition with menu features only | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 22h |
+| | ✅ [Merged PR #567](https://github.com/matthummel-pa/matthummel-theme/pull/567) — feat: add update request page and form | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 23h |
 | | ✅ [Merged PR #566](https://github.com/matthummel-pa/matthummel-theme/pull/566) — feat(reader): more human narration voices (3.75.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 30h |
 | | ✅ [Merged PR #565](https://github.com/matthummel-pa/matthummel-theme/pull/565) — feat: reader widget on posts (3.74.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 31h |
 | | ✅ [Merged PR #564](https://github.com/matthummel-pa/matthummel-theme/pull/564) — chore: remove the GitHub token field from the Customizer (3.73.… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
@@ -229,8 +229,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 21h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 22h |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 22h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 23h |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 1d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 6d |
 <!--END_SECTION:pushed-->
