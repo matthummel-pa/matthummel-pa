@@ -211,9 +211,9 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #576](https://github.com/matthummel-pa/matthummel-theme/pull/576) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34h |
-| | ✅ [Merged PR #575](https://github.com/matthummel-pa/matthummel-theme/pull/575) — feat: more Facebook Page options (3.82.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 35h |
-| | ✅ [Merged PR #574](https://github.com/matthummel-pa/matthummel-theme/pull/574) — fix: social box buttons, and add Bluesky post options (3.81.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 35h |
+| | 🔀 [Opened PR #576](https://github.com/matthummel-pa/matthummel-theme/pull/576) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 35h |
+| | ✅ [Merged PR #575](https://github.com/matthummel-pa/matthummel-theme/pull/575) — feat: more Facebook Page options (3.82.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
+| | ✅ [Merged PR #574](https://github.com/matthummel-pa/matthummel-theme/pull/574) — fix: social box buttons, and add Bluesky post options (3.81.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | ✅ [Merged PR #573](https://github.com/matthummel-pa/matthummel-theme/pull/573) — feat(social): save drafts as you write and regenerate Bluesky t… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | ✅ [Merged PR #572](https://github.com/matthummel-pa/matthummel-theme/pull/572) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | ✅ [Merged PR #571](https://github.com/matthummel-pa/matthummel-theme/pull/571) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
@@ -229,7 +229,7 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 10h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★2 | 11h |
 | **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 2d |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 3d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 8d |
