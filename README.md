@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1353 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1356 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,353 contributions in 90 days · 2,497 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,356 contributions in 90 days · 2,500 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #101](https://github.com/matthummel-pa/wp-acreline/pull/101) — Ship Acreline as free + Pro on Freemius; remove Cursor tooling | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 34m |
-| | ✅ [Merged PR #577](https://github.com/matthummel-pa/matthummel-theme/pull/577) — Journal topic filter, Lab card block, project stories (3.83.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 10h |
+| | 🔀 [Opened PR #1](https://github.com/matthummel-pa/wp-acreline-docs/pull/1) — Guides for Acreline 1.6.0: Free and Pro, one Theme Settings scr… | [`wp-acreline-docs`](https://github.com/matthummel-pa/wp-acreline-docs) | 28m |
+| | 🔀 [Opened PR #578](https://github.com/matthummel-pa/matthummel-theme/pull/578) — Fresh Acreline shop screenshots and captions (3.84.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 29m |
+| | 🔀 [Opened PR #102](https://github.com/matthummel-pa/wp-acreline/pull/102) — Audit 1.6.0: Freemius free build fix, honest home schema, WPCS,… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 30m |
+| | 🔀 [Opened PR #101](https://github.com/matthummel-pa/wp-acreline/pull/101) — Ship Acreline as free + Pro on Freemius; remove Cursor tooling | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 1h |
+| | ✅ [Merged PR #577](https://github.com/matthummel-pa/matthummel-theme/pull/577) — Journal topic filter, Lab card block, project stories (3.83.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 11h |
 | | 🔀 [Opened PR #576](https://github.com/matthummel-pa/matthummel-theme/pull/576) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #575](https://github.com/matthummel-pa/matthummel-theme/pull/575) — feat: more Facebook Page options (3.82.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #574](https://github.com/matthummel-pa/matthummel-theme/pull/574) — fix: social box buttons, and add Bluesky post options (3.81.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #573](https://github.com/matthummel-pa/matthummel-theme/pull/573) — feat(social): save drafts as you write and regenerate Bluesky t… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/903a7ba735290558c4cc38239bf746d92e191ad2) — feat: more Facebook Page options (3.82.0) (#575) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/f6ab8f128b34d267935b6517059b1c232268121f) — fix: social box buttons, and add Bluesky post options (3.81.0) … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/63e9e80f01a16307c4745ed4ea877a9e97646f39) — feat(social): save drafts as you write and regenerate Bluesky t… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/821afd0a69e1e6eb8005775f187fea9f0f293052) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/ba8b89efdb5f8d7e85937e8a6b95fa45a17ff790) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/e962d33d55b6fdfdfaf0e2994ec61d5f6087308e) — feat(social): pick several readers and open drafts with who it … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/b4c311e9cd6b0251d49d3a97fbc68f5c404fa054) — feat(editor): content assistant on the post editor (3.78.0) (#5… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -229,10 +229,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 35m |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 10h |
+| **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 28m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 29m |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 31m |
 | **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 5d |
-| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 6d |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
