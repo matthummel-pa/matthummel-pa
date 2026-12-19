@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1352 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1353 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,352 contributions in 90 days · 2,496 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,353 contributions in 90 days · 2,497 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,12 +211,12 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #577](https://github.com/matthummel-pa/matthummel-theme/pull/577) — Journal topic filter, Lab card block, project stories (3.83.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 9h |
-| | 🔀 [Opened PR #576](https://github.com/matthummel-pa/matthummel-theme/pull/576) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
+| | 🔀 [Opened PR #101](https://github.com/matthummel-pa/wp-acreline/pull/101) — Ship Acreline as free + Pro on Freemius; remove Cursor tooling | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 34m |
+| | ✅ [Merged PR #577](https://github.com/matthummel-pa/matthummel-theme/pull/577) — Journal topic filter, Lab card block, project stories (3.83.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 10h |
+| | 🔀 [Opened PR #576](https://github.com/matthummel-pa/matthummel-theme/pull/576) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | ✅ [Merged PR #575](https://github.com/matthummel-pa/matthummel-theme/pull/575) — feat: more Facebook Page options (3.82.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | ✅ [Merged PR #574](https://github.com/matthummel-pa/matthummel-theme/pull/574) — fix: social box buttons, and add Bluesky post options (3.81.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | ✅ [Merged PR #573](https://github.com/matthummel-pa/matthummel-theme/pull/573) — feat(social): save drafts as you write and regenerate Bluesky t… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #572](https://github.com/matthummel-pa/matthummel-theme/pull/572) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/63e9e80f01a16307c4745ed4ea877a9e97646f39) — feat(social): save drafts as you write and regenerate Bluesky t… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/821afd0a69e1e6eb8005775f187fea9f0f293052) — fix(ai): give Claude enough room to finish long assistant repli… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/ba8b89efdb5f8d7e85937e8a6b95fa45a17ff790) — fix(ai): use the connector Anthropic key before the theme field… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
@@ -229,10 +229,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 9h |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 35m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 10h |
 | **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 5d |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 6d |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 11d |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
