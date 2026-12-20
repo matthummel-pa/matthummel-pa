@@ -211,11 +211,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #108](https://github.com/matthummel-pa/wp-acreline/pull/108) — Pages: link the Acreline Installer for small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 26h |
-| | 🔀 [Opened PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 26h |
-| | ✅ [Merged PR #105](https://github.com/matthummel-pa/wp-acreline/pull/105) — 1.6.3: Acreline Installer for hosts with small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 26h |
-| | ✅ [Merged PR #107](https://github.com/matthummel-pa/wp-acreline/pull/107) — Pages site: clearer copy, SEO, and a lighter, accessible layout | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 26h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/84e026efc9d190460d40f0f502cdcc2201f79f69) — Pages site: plain-language rewrite, SEO, and lighter, accessibl… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 26h |
+| | ✅ [Merged PR #108](https://github.com/matthummel-pa/wp-acreline/pull/108) — Pages: link the Acreline Installer for small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 27h |
+| | 🔀 [Opened PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27h |
+| | ✅ [Merged PR #105](https://github.com/matthummel-pa/wp-acreline/pull/105) — 1.6.3: Acreline Installer for hosts with small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 27h |
+| | ✅ [Merged PR #107](https://github.com/matthummel-pa/wp-acreline/pull/107) — Pages site: clearer copy, SEO, and a lighter, accessible layout | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 27h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/84e026efc9d190460d40f0f502cdcc2201f79f69) — Pages site: plain-language rewrite, SEO, and lighter, accessibl… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 27h |
 | | ✅ [Merged PR #579](https://github.com/matthummel-pa/matthummel-theme/pull/579) — Shop: download dialog with optional newsletter, PageSpeed score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
 | | ✅ [Merged PR #106](https://github.com/matthummel-pa/wp-acreline/pull/106) — Acreline 1.6.2: fix the Freemius upload (literal snippet values) | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 1d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/bfba7cafbfd456224a6d69f649a1c7999be5f2ab) — Shop: download dialog with optional newsletter, PageSpeed score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1d |
@@ -229,8 +229,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 25h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 26h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 45m |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 26h |
 | **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 1d |
 | **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 6d |
 <!--END_SECTION:pushed-->
