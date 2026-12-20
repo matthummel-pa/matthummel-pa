@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1381 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1348 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,381 contributions in 90 days · 2,525 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,348 contributions in 90 days · 2,525 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,18 +211,18 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🏷️ [Released](https://github.com/matthummel-pa/labs/releases/tag/v1.0.0) — v1.0.0 | [`labs`](https://github.com/matthummel-pa/labs) | 3h |
-| | ✅ [Merged PR #108](https://github.com/matthummel-pa/wp-acreline/pull/108) — Pages: link the Acreline Installer for small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 4h |
-| | 🔀 [Opened PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4h |
-| | ✅ [Merged PR #105](https://github.com/matthummel-pa/wp-acreline/pull/105) — 1.6.3: Acreline Installer for hosts with small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 4h |
-| | ✅ [Merged PR #107](https://github.com/matthummel-pa/wp-acreline/pull/107) — Pages site: clearer copy, SEO, and a lighter, accessible layout | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 4h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/4beb2313b3c1079da2a0fd3e35487c4aef3f2dce) — Make the lab forkable: SITE_URL and PUBLIC_SITES settings, .env… | [`labs`](https://github.com/matthummel-pa/labs) | 3h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/715fef0c2349e515a74b05e87d9032717de792cb) — Public-safe hub: allowlist sites, aggregate VPS, drop IPs and h… | [`labs`](https://github.com/matthummel-pa/labs) | 4h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/e5884d87807557621fc44d735b8754fb1beeded6) — Add GitHub Pages workflow for support site | [`labs`](https://github.com/matthummel-pa/labs) | 4h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/251afd60497fd39b84c362665852832c19146ec9) — Add README, docs, changelog, support page; bump to 0.1.0 | [`labs`](https://github.com/matthummel-pa/labs) | 4h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/225aa5bc78c19b56e37d020f2b8a157bb8a98d93) — Publish built site to deploy branch for Hostinger | [`labs`](https://github.com/matthummel-pa/labs) | 4h |
-| | ✅ [Merged PR #579](https://github.com/matthummel-pa/matthummel-theme/pull/579) — Shop: download dialog with optional newsletter, PageSpeed score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 14h |
-| | ✅ [Merged PR #106](https://github.com/matthummel-pa/wp-acreline/pull/106) — Acreline 1.6.2: fix the Freemius upload (literal snippet values) | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 14h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/labs/releases/tag/v1.0.0) — v1.0.0 | [`labs`](https://github.com/matthummel-pa/labs) | 5h |
+| | ✅ [Merged PR #108](https://github.com/matthummel-pa/wp-acreline/pull/108) — Pages: link the Acreline Installer for small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 5h |
+| | 🔀 [Opened PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 5h |
+| | ✅ [Merged PR #105](https://github.com/matthummel-pa/wp-acreline/pull/105) — 1.6.3: Acreline Installer for hosts with small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 5h |
+| | ✅ [Merged PR #107](https://github.com/matthummel-pa/wp-acreline/pull/107) — Pages site: clearer copy, SEO, and a lighter, accessible layout | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 5h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/4beb2313b3c1079da2a0fd3e35487c4aef3f2dce) — Make the lab forkable: SITE_URL and PUBLIC_SITES settings, .env… | [`labs`](https://github.com/matthummel-pa/labs) | 4h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/715fef0c2349e515a74b05e87d9032717de792cb) — Public-safe hub: allowlist sites, aggregate VPS, drop IPs and h… | [`labs`](https://github.com/matthummel-pa/labs) | 5h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/e5884d87807557621fc44d735b8754fb1beeded6) — Add GitHub Pages workflow for support site | [`labs`](https://github.com/matthummel-pa/labs) | 5h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/251afd60497fd39b84c362665852832c19146ec9) — Add README, docs, changelog, support page; bump to 0.1.0 | [`labs`](https://github.com/matthummel-pa/labs) | 5h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/225aa5bc78c19b56e37d020f2b8a157bb8a98d93) — Publish built site to deploy branch for Hostinger | [`labs`](https://github.com/matthummel-pa/labs) | 5h |
+| | ✅ [Merged PR #579](https://github.com/matthummel-pa/matthummel-theme/pull/579) — Shop: download dialog with optional newsletter, PageSpeed score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
+| | ✅ [Merged PR #106](https://github.com/matthummel-pa/wp-acreline/pull/106) — Acreline 1.6.2: fix the Freemius upload (literal snippet values) | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 16h |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -230,10 +230,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 3h |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 3h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 4h |
-| **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 16h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 4h |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 5h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 5h |
+| **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 17h |
 <!--END_SECTION:pushed-->
 
 <p align="center"><sub>Full calendar, badges, and repo cards: <a href="https://matthummel.com/code/">matthummel.com/code</a></sub></p>
