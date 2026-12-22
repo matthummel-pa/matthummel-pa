@@ -218,10 +218,10 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 | | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/84e026efc9d190460d40f0f502cdcc2201f79f69) — Pages site: plain-language rewrite, SEO, and lighter, accessibl… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 2d |
 | | ✅ [Merged PR #579](https://github.com/matthummel-pa/matthummel-theme/pull/579) — Shop: download dialog with optional newsletter, PageSpeed score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | ✅ [Merged PR #106](https://github.com/matthummel-pa/wp-acreline/pull/106) — Acreline 1.6.2: fix the Freemius upload (literal snippet values) | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/bfba7cafbfd456224a6d69f649a1c7999be5f2ab) — Shop: download dialog with optional newsletter, PageSpeed score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/648823cb7d43add56b01c8ddeb4d95f5db22d936) — Acreline 1.6.1: connect the theme to Freemius (#104) | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/1cdd3dc00decaf66019a3c1e5087bf3401d226aa) — README in Cobble & Candle's structure; Pages site current for 1… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/0365fd5b783ea6b75ea80d7d2a19173a4c569ef7) — Acreline 1.6.0: Free and Pro, audit fixes, numbered releases (#… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/a5c4bf610eb06f857bb3b9bde967669658127ff7) — feat: free edition with menu features only (#123) | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 8d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/de96d9150171873fbf712d2685963d5d9be052d6) — Fresh Acreline shop screenshots, captions and Download free (3.… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
