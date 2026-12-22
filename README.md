@@ -211,11 +211,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #108](https://github.com/matthummel-pa/wp-acreline/pull/108) — Pages: link the Acreline Installer for small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 2d |
-| | 🔀 [Opened PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2d |
-| | ✅ [Merged PR #105](https://github.com/matthummel-pa/wp-acreline/pull/105) — 1.6.3: Acreline Installer for hosts with small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 2d |
-| | ✅ [Merged PR #107](https://github.com/matthummel-pa/wp-acreline/pull/107) — Pages site: clearer copy, SEO, and a lighter, accessible layout | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 2d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/84e026efc9d190460d40f0f502cdcc2201f79f69) — Pages site: plain-language rewrite, SEO, and lighter, accessibl… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 2d |
+| | ✅ [Merged PR #108](https://github.com/matthummel-pa/wp-acreline/pull/108) — Pages: link the Acreline Installer for small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
+| | 🔀 [Opened PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
+| | ✅ [Merged PR #105](https://github.com/matthummel-pa/wp-acreline/pull/105) — 1.6.3: Acreline Installer for hosts with small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
+| | ✅ [Merged PR #107](https://github.com/matthummel-pa/wp-acreline/pull/107) — Pages site: clearer copy, SEO, and a lighter, accessible layout | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/84e026efc9d190460d40f0f502cdcc2201f79f69) — Pages site: plain-language rewrite, SEO, and lighter, accessibl… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
 | | ✅ [Merged PR #579](https://github.com/matthummel-pa/matthummel-theme/pull/579) — Shop: download dialog with optional newsletter, PageSpeed score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
 | | ✅ [Merged PR #106](https://github.com/matthummel-pa/wp-acreline/pull/106) — Acreline 1.6.2: fix the Freemius upload (literal snippet values) | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 3d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/bfba7cafbfd456224a6d69f649a1c7999be5f2ab) — Shop: download dialog with optional newsletter, PageSpeed score… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3d |
