@@ -113,6 +113,15 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
 <!--START_SECTION:posts-->
 <table>
   <tr>
+    <td width="240" valign="top"><a href="https://matthummel.com/happy-holidays-2027-web-dev-plans/"><img src="https://matthummel.com/wp-content/uploads/2026/12/happy-holidays-2027-card-768x432.webp" alt="Holiday card with string lights, falling snow, and a tree made of code bars. Text reads Happy Holidays, Merry and bright, Building in 2027." width="220" /></a></td>
+    <td valign="top">
+      <strong><a href="https://matthummel.com/happy-holidays-2027-web-dev-plans/">Happy Holidays and My 2027 Web Dev Plans</a></strong><br />
+      <sub>Dec 23, 2026</sub><br />
+      Happy holidays from Gettysburg. See my 2027 web dev plans: more themes, free tools, mentoring, and a public Labs dashboard.<br />
+      <a href="https://matthummel.com/happy-holidays-2027-web-dev-plans/">Read the post →</a>
+    </td>
+  </tr>
+  <tr>
     <td width="240" valign="top"><a href="https://matthummel.com/wordpress-abilities-api-7-2/"><img src="https://matthummel.com/wp-content/uploads/2026/12/WordPress-Abilities-API-7.2-featured-image-768x439.png" alt="Code window showing the required_capabilities argument in a WordPress Abilities API registration, with a Permission checked badge on a navy background" width="220" /></a></td>
     <td valign="top">
       <strong><a href="https://matthummel.com/wordpress-abilities-api-7-2/">WordPress Abilities API: What Changed in 7.2</a></strong><br />
@@ -146,15 +155,6 @@ Five newest posts from [matthummel.com/blog](https://matthummel.com/blog/) — W
       <sub>Dec 12, 2026</sub><br />
       The WordPress Secrets API didn’t ship in 7.2. Here’s what was planned, and how I’d protect your API keys until it arrives.<br />
       <a href="https://matthummel.com/wordpress-secrets-api/">Read the post →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240" valign="top"><a href="https://matthummel.com/should-you-update-to-wordpress-7-2/"><img src="https://matthummel.com/wp-content/uploads/2026/12/should-you-update-to-wordpress-7-2-featured-1-768x403.webp" alt="Should you update to WordPress 7.2 today? Yes after a backup on a simple site, test first for bookings or a store, and fix your backup first if you have none" width="220" /></a></td>
-    <td valign="top">
-      <strong><a href="https://matthummel.com/should-you-update-to-wordpress-7-2/">WordPress 7.2 Is Out: Should You Update Today?</a></strong><br />
-      <sub>Dec 10, 2026</sub><br />
-      Should you update to WordPress 7.2 today? Yes, if you have a fresh backup and a simple site. Here’s when to wait and how to update safely.<br />
-      <a href="https://matthummel.com/should-you-update-to-wordpress-7-2/">Read the post →</a>
     </td>
   </tr>
 </table>
@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1278 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1285 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,278 contributions in 90 days · 2,528 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,285 contributions in 90 days · 2,535 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,18 +211,18 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #581](https://github.com/matthummel-pa/matthummel-theme/pull/581) — fix(facebook): sign Graph calls with appsecret_proof (3.85.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
-| | 🔀 [Opened PR #2](https://github.com/matthummel-pa/labs/pull/2) — feat: status pills, gradient boxes and section effects | [`labs`](https://github.com/matthummel-pa/labs) | just now |
-| | 🔀 [Opened PR #1](https://github.com/matthummel-pa/labs/pull/1) — Add Roundtop to the Labs dashboard | [`labs`](https://github.com/matthummel-pa/labs) | 2d |
-| | 🏷️ [Released](https://github.com/matthummel-pa/labs/releases/tag/v1.0.0) — v1.0.0 | [`labs`](https://github.com/matthummel-pa/labs) | 3d |
+| | 🔀 [Opened PR #583](https://github.com/matthummel-pa/matthummel-theme/pull/583) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
+| | ✅ [Merged PR #2](https://github.com/matthummel-pa/labs/pull/2) — feat: dev hub redesign with profile header and section styling | [`labs`](https://github.com/matthummel-pa/labs) | 10m |
+| | ✅ [Merged PR #582](https://github.com/matthummel-pa/matthummel-theme/pull/582) — feat(shop): Acreline on sale, Buy now or download for free (3.8… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 44m |
+| | ✅ [Merged PR #576](https://github.com/matthummel-pa/matthummel-theme/pull/576) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 55m |
+| | ✅ [Merged PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 57m |
+| | ✅ [Merged PR #581](https://github.com/matthummel-pa/matthummel-theme/pull/581) — fix(facebook): sign Graph calls with appsecret_proof (3.85.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 59m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/adb53f96074d415baff76b1c942282065bd76d68) — feat(shop): Acreline on sale, Buy now or download for free (3.8… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 44m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/9f8f6a3e0c4bee44f7076c09e4d2bdaaf1d952ef) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 56m |
 | | 🌍 [Published](https://github.com/matthummel-pa/labs) — matthummel-pa/labs | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
-| | ✅ [Merged PR #108](https://github.com/matthummel-pa/wp-acreline/pull/108) — Pages: link the Acreline Installer for small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 4d |
-| | 🔀 [Opened PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #105](https://github.com/matthummel-pa/wp-acreline/pull/105) — 1.6.3: Acreline Installer for hosts with small upload limits | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/4beb2313b3c1079da2a0fd3e35487c4aef3f2dce) — Make the lab forkable: SITE_URL and PUBLIC_SITES settings, .env… | [`labs`](https://github.com/matthummel-pa/labs) | 3d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/4beb2313b3c1079da2a0fd3e35487c4aef3f2dce) — Make the lab forkable: SITE_URL and PUBLIC_SITES settings, .env… | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/715fef0c2349e515a74b05e87d9032717de792cb) — Public-safe hub: allowlist sites, aggregate VPS, drop IPs and h… | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/e5884d87807557621fc44d735b8754fb1beeded6) — Add GitHub Pages workflow for support site | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/251afd60497fd39b84c362665852832c19146ec9) — Add README, docs, changelog, support page; bump to 0.1.0 | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -231,8 +231,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 | Repo | Stack | Last push |
 | --- | --- | --- |
 | **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | just now |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 2m |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 3d |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 11m |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 4d |
 | **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 4d |
 <!--END_SECTION:pushed-->
 
