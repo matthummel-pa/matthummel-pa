@@ -199,11 +199,11 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1285 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1293 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,285 contributions in 90 days · 2,535 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,293 contributions in 90 days · 2,543 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Feed
@@ -211,18 +211,18 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #583](https://github.com/matthummel-pa/matthummel-theme/pull/583) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
-| | ✅ [Merged PR #2](https://github.com/matthummel-pa/labs/pull/2) — feat: dev hub redesign with profile header and section styling | [`labs`](https://github.com/matthummel-pa/labs) | 10m |
-| | ✅ [Merged PR #582](https://github.com/matthummel-pa/matthummel-theme/pull/582) — feat(shop): Acreline on sale, Buy now or download for free (3.8… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 44m |
-| | ✅ [Merged PR #576](https://github.com/matthummel-pa/matthummel-theme/pull/576) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 55m |
-| | ✅ [Merged PR #580](https://github.com/matthummel-pa/matthummel-theme/pull/580) — Download dialog: link the Acreline Installer (3.85.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 57m |
-| | ✅ [Merged PR #581](https://github.com/matthummel-pa/matthummel-theme/pull/581) — fix(facebook): sign Graph calls with appsecret_proof (3.85.2) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 59m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/adb53f96074d415baff76b1c942282065bd76d68) — feat(shop): Acreline on sale, Buy now or download for free (3.8… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 44m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/9f8f6a3e0c4bee44f7076c09e4d2bdaaf1d952ef) — feat: Facebook link in first comment, and post images and video… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 56m |
+| | ✅ [Merged PR #587](https://github.com/matthummel-pa/matthummel-theme/pull/587) — feat(blocks): button links on list cards, 4-across services gri… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3m |
+| | 🔀 [Opened PR #585](https://github.com/matthummel-pa/matthummel-theme/pull/585) — docs: refresh README and supporting docs for 3.86 | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 31m |
+| | ✅ [Merged PR #586](https://github.com/matthummel-pa/matthummel-theme/pull/586) — fix(styles): green-to-blue boxes, deeper background on big scre… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 33m |
+| | ✅ [Merged PR #584](https://github.com/matthummel-pa/matthummel-theme/pull/584) — fix(styles): nav bar content matches page width (3.86.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 45m |
+| | ✅ [Merged PR #583](https://github.com/matthummel-pa/matthummel-theme/pull/583) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 48m |
+| | ✅ [Merged PR #2](https://github.com/matthummel-pa/labs/pull/2) — feat: dev hub redesign with profile header and section styling | [`labs`](https://github.com/matthummel-pa/labs) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/88be36e8f98cd0a34d8c9b8eb5501bb5cd9fe676) — feat(blocks): button links on list cards, 4-across services gri… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 10m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3610c3cbf5c051436e232ec814b3396ee412eac1) — fix(styles): green-to-blue boxes, deeper background on big scre… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a914eaef8623232247c63ba7143b13a47deb6804) — fix(styles): nav bar content uses the same wide frame as the pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 46m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/80ca09098cc8c1d5e3e763ba67046f00c7379e01) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 50m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/adb53f96074d415baff76b1c942282065bd76d68) — feat(shop): Acreline on sale, Buy now or download for free (3.8… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
 | | 🌍 [Published](https://github.com/matthummel-pa/labs) — matthummel-pa/labs | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/4beb2313b3c1079da2a0fd3e35487c4aef3f2dce) — Make the lab forkable: SITE_URL and PUBLIC_SITES settings, .env… | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/715fef0c2349e515a74b05e87d9032717de792cb) — Public-safe hub: allowlist sites, aggregate VPS, drop IPs and h… | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/e5884d87807557621fc44d735b8754fb1beeded6) — Add GitHub Pages workflow for support site | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
 <!--END_SECTION:activity-->
 
 ### Recently pushed
@@ -230,8 +230,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | just now |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 11m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 10m |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 1h |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 4d |
 | **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 4d |
 <!--END_SECTION:pushed-->
