@@ -211,17 +211,17 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #587](https://github.com/matthummel-pa/matthummel-theme/pull/587) — feat(blocks): button links on list cards, 4-across services gri… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | 🔀 [Opened PR #585](https://github.com/matthummel-pa/matthummel-theme/pull/585) — docs: refresh README and supporting docs for 3.86 | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | ✅ [Merged PR #586](https://github.com/matthummel-pa/matthummel-theme/pull/586) — fix(styles): green-to-blue boxes, deeper background on big scre… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | ✅ [Merged PR #584](https://github.com/matthummel-pa/matthummel-theme/pull/584) — fix(styles): nav bar content matches page width (3.86.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | ✅ [Merged PR #583](https://github.com/matthummel-pa/matthummel-theme/pull/583) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | ✅ [Merged PR #2](https://github.com/matthummel-pa/labs/pull/2) — feat: dev hub redesign with profile header and section styling | [`labs`](https://github.com/matthummel-pa/labs) | 17h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/88be36e8f98cd0a34d8c9b8eb5501bb5cd9fe676) — feat(blocks): button links on list cards, 4-across services gri… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3610c3cbf5c051436e232ec814b3396ee412eac1) — fix(styles): green-to-blue boxes, deeper background on big scre… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a914eaef8623232247c63ba7143b13a47deb6804) — fix(styles): nav bar content uses the same wide frame as the pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/80ca09098cc8c1d5e3e763ba67046f00c7379e01) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 16h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/adb53f96074d415baff76b1c942282065bd76d68) — feat(shop): Acreline on sale, Buy now or download for free (3.8… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | ✅ [Merged PR #587](https://github.com/matthummel-pa/matthummel-theme/pull/587) — feat(blocks): button links on list cards, 4-across services gri… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | 🔀 [Opened PR #585](https://github.com/matthummel-pa/matthummel-theme/pull/585) — docs: refresh README and supporting docs for 3.86 | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | ✅ [Merged PR #586](https://github.com/matthummel-pa/matthummel-theme/pull/586) — fix(styles): green-to-blue boxes, deeper background on big scre… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | ✅ [Merged PR #584](https://github.com/matthummel-pa/matthummel-theme/pull/584) — fix(styles): nav bar content matches page width (3.86.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | ✅ [Merged PR #583](https://github.com/matthummel-pa/matthummel-theme/pull/583) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | ✅ [Merged PR #2](https://github.com/matthummel-pa/labs/pull/2) — feat: dev hub redesign with profile header and section styling | [`labs`](https://github.com/matthummel-pa/labs) | 18h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/88be36e8f98cd0a34d8c9b8eb5501bb5cd9fe676) — feat(blocks): button links on list cards, 4-across services gri… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3610c3cbf5c051436e232ec814b3396ee412eac1) — fix(styles): green-to-blue boxes, deeper background on big scre… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a914eaef8623232247c63ba7143b13a47deb6804) — fix(styles): nav bar content uses the same wide frame as the pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/80ca09098cc8c1d5e3e763ba67046f00c7379e01) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 17h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/adb53f96074d415baff76b1c942282065bd76d68) — feat(shop): Acreline on sale, Buy now or download for free (3.8… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 18h |
 | | 🌍 [Published](https://github.com/matthummel-pa/labs) — matthummel-pa/labs | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
 <!--END_SECTION:activity-->
 
@@ -230,8 +230,8 @@ Same idea as the live board on [matthummel.com/code](https://matthummel.com/code
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 2h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 16h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 3h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 17h |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 4d |
 | **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 5d |
 <!--END_SECTION:pushed-->
