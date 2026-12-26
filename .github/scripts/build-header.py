@@ -1,19 +1,8 @@
 #!/usr/bin/env python3
-"""Build the README header graphics: the hero panel and the link buttons.
+"""Build the README header graphics: the hero panel, link buttons and icon tiles.
 
-GitHub strips CSS from README markup, so typography and button styling live in
-SVGs under assets/ui/. Each button is its own SVG wrapped in a link in the README.
-
-The look mirrors matthummel.com (theme 3.8.x):
-- Hero: the home "Code collage" header — dark navy gradient (blue-800 → blue-900),
-  faint dot grid, glass kicker pill, blue→cyan→lime gradient name, cyan mono role
-  line with a rule, light lede, and the 4px brand rule along the bottom edge. It is
-  dark in both color schemes, like the site header over the hero.
-- Buttons: the nav "Get updates" pill — navy fill, blue→cyan→lime ring, 999px,
-  ink type, cyan icon. Secondary buttons keep the ring on a page-surface fill and
-  follow prefers-color-scheme (html.mh-dark values).
-The hero cycles the role lines with a CSS animation that stops under
-prefers-reduced-motion.
+GitHub strips CSS from README markup, so type and styling live in SVGs under assets/ui/.
+The look is the light matthummel.com palette and stays light in both GitHub themes.
 
 Run once after editing: python3 .github/scripts/build-header.py
 """
@@ -82,22 +71,9 @@ ICONS = {
     "github": "M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 6.7 18 7 18 7c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z",
 }
 
-# Light = site default; dark = html.mh-dark values from studio.css.
+# Light only: the header reads the same in GitHub's light and dark themes.
 STYLE_VARS = f"""
-    :root {{
-      --panel: #ffffff; --panel-line: rgba(7, 26, 51, .10); --accent: {BLUE_500};
-      --kick-bg: {BLUE_800}; --kick-ink: #ffffff;
-      --name: {BLUE_900}; --role: {GRAY_700}; --lede: {GRAY_700};
-      --pill: #eef4fc; --pill-line: #dbe9fa; --pill-ink: {BLUE_800};
-      --btn-surface: #ffffff; --btn-surface-ink: {HU_NAVY};
-    }}
-    @media (prefers-color-scheme: dark) {{ :root {{
-      --panel: #141c28; --panel-line: #243041; --accent: {HU_BLUE};
-      --kick-bg: {BLUE_700}; --kick-ink: #ffffff;
-      --name: #ffffff; --role: #c5d0de; --lede: #c5d0de;
-      --pill: #172233; --pill-line: #243041; --pill-ink: #93c5fd;
-      --btn-surface: #111a28; --btn-surface-ink: {HU_INK};
-    }} }}
+    :root {{ --btn-surface: #ffffff; --btn-surface-ink: {HU_NAVY}; }}
 """
 
 # The brand ring every site button wears: blue → cyan → lime.
@@ -109,97 +85,79 @@ RING_GRADIENT = (
 
 
 def hero_svg() -> str:
-    """The dark home header: navy gradient, dot grid, gradient name, cyan mono role line."""
+    """The light home header: pale panel, dot grid, gradient name, cycling role line, three cards."""
     width, height = 900, 300
     pad = 36
-    n = len(ROLES)
     per = 3.2
-    total = per * n
-
-    # Role line: a short cyan rule, then the cycling mono text (site: .h-hero__role::before).
-    role_y = 166
-    rule_w = 36
+    total = per * len(ROLES)
+    role_y, rule_w = 166, 36
     role_x = pad + rule_w + 14
-    lines = []
-    for i, role in enumerate(ROLES):
-        lines.append(
-            f'<text class="role" style="animation-delay:{i * per:.1f}s" x="{role_x}" y="{role_y}">{html.escape(role)}</text>'
-        )
-
-    chips = []
-    x = pad
+    lines = "".join(
+        f'<text class="role r{i}" style="animation-delay:{i * per:.1f}s" x="{role_x}" y="{role_y}">{html.escape(role)}</text>'
+        for i, role in enumerate(ROLES)
+    )
+    chips, x = [], pad
     for label in META:
-        w = 10 * len(label) + 30
+        w = 8 * len(label) + 34
         chips.append(
             f'<g transform="translate({x},244)"><rect width="{w}" height="30" rx="15" class="pill"/>'
             f'<circle cx="15" cy="15" r="3.5" class="dot"/>'
             f'<text x="26" y="19.5" class="pillt">{html.escape(label)}</text></g>'
         )
         x += w + 10
-
-    kick_w = round(7.4 * len(KICKER) + 48)
-
+    cards = []
+    for i, (title, sub, icon) in enumerate(CARDS):
+        cards.append(
+            f'<g transform="translate(646,{34 + i * 70})"><rect class="card" width="218" height="58" rx="14"/>'
+            f'<rect x="10" y="10" width="38" height="38" rx="10" fill="#eaf1fd"/>'
+            f'<g transform="translate(17,17)" class="ci"><path d="{LINE_ICONS[icon]}"/></g>'
+            f'<text class="ct" x="60" y="26">{html.escape(title)}</text>'
+            f'<text class="cs" x="60" y="44">{html.escape(sub)}</text></g>'
+        )
+    kick_w = round(8.4 * len(KICKER) + 44)
     keyframes = (
         "@keyframes cycle {"
-        f" 0%, {100 / total * 0.3:.2f}% {{ opacity: 0; transform: translateY(8px); }}"
-        f" {100 / total * 0.9:.2f}%, {100 / total * (per - 0.5):.2f}% {{ opacity: 1; transform: translateY(0); }}"
-        f" {100 / total * per:.2f}%, 100% {{ opacity: 0; transform: translateY(-8px); }} }}"
+        f" 0%, {100 / total * 0.3:.2f}% {{ opacity: 0; }}"
+        f" {100 / total * 0.9:.2f}%, {100 / total * (per - 0.5):.2f}% {{ opacity: 1; }}"
+        f" {100 / total * per:.2f}%, 100% {{ opacity: 0; }} }}"
     )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(NAME)} — {html.escape(ROLES[0])}. {html.escape(TAGLINE)}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(NAME)}. {html.escape(ROLES[0])}. {html.escape(TAGLINE)}">
   <style>
-    .kick {{ fill: rgba(255, 255, 255, .08); stroke: rgba(255, 255, 255, .35); stroke-width: 1; }}
-    .kickt {{ font: 700 12px/1 {FONT}; fill: {HERO_INK}; letter-spacing: .08em; text-transform: uppercase; }}
+    .kick {{ fill: #ffffff; stroke: #bcc8dc; }}
+    .kickt {{ font: 700 12px/1 {FONT}; fill: #1650b8; letter-spacing: .08em; text-transform: uppercase; }}
     .name {{ font: 900 58px/1 {FONT}; fill: url(#head); letter-spacing: -.045em; }}
-    .role {{ font: 500 15px/1 {MONO}; fill: {HERO_CYAN_300}; letter-spacing: .26em; text-transform: uppercase; opacity: 0; animation: cycle {total:.1f}s ease-in-out infinite; transform-origin: 0 0; }}
-    .role-rule {{ fill: url(#rolerule); }}
-    .lede {{ font: 400 17px/1.5 {BODY}; fill: {HERO_LEDE}; }}
-    .pill {{ fill: {HERO_PILL}; stroke: {HERO_PILL_LINE}; stroke-width: 1; }}
-    .dot {{ fill: {HERO_CYAN_400}; }}
-    .pillt {{ font: 700 13px/1 {FONT}; fill: {HERO_PILL_INK}; }}
-    .brand-rule {{ fill: url(#ring); }}
+    .role {{ font: 600 14px/1 {MONO}; fill: #1650b8; letter-spacing: .18em; text-transform: uppercase; opacity: 0; animation: cycle {total:.1f}s ease-in-out infinite; }}
+    .lede {{ font: 400 17px/1.5 {BODY}; fill: #1f2b40; }}
+    .pill, .card {{ fill: #ffffff; stroke: #bcc8dc; stroke-width: 1; }}
+    .dot {{ fill: #1d5fd6; }}
+    .pillt {{ font: 700 13px/1 {FONT}; fill: #1f2b40; }}
+    .ct {{ font: 800 15px/1 {FONT}; fill: #0a1222; }}
+    .cs {{ font: 400 12px/1 {BODY}; fill: #36435a; }}
+    .ci {{ fill: none; stroke: #1650b8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }}
     {keyframes}
-    @media (prefers-reduced-motion: reduce) {{ .role {{ animation: none; opacity: 0; }} .role:first-of-type {{ opacity: 1; }} }}
+    @media (prefers-reduced-motion: reduce) {{ .role {{ animation: none; }} .r0 {{ opacity: 1; }} }}
   </style>
   <defs>
     {RING_GRADIENT}
-    <!-- Hero background: linear-gradient(160deg, blue-800, blue-900 60%, #040b18) -->
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="{HERO_BLUE_800}"/><stop offset=".6" stop-color="{HERO_BLUE_900}"/><stop offset="1" stop-color="{HERO_DEEP}"/>
-    </linearGradient>
-    <!-- Soft glows: blue at top-left, teal at bottom-right (same as the site's collage hero) -->
-    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="objectBoundingBox" gradientTransform="translate(.1 .12) scale(.45 .55)">
-      <stop offset="0" stop-color="#1d6fe0" stop-opacity=".28"/><stop offset=".7" stop-color="#1d6fe0" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow-teal" cx="0" cy="0" r="1" gradientUnits="objectBoundingBox" gradientTransform="translate(.92 .9) scale(.45 .55)">
-      <stop offset="0" stop-color="#0e8a7c" stop-opacity=".22"/><stop offset=".7" stop-color="#0e8a7c" stop-opacity="0"/>
-    </radialGradient>
-    <!-- Name: the brand blue → cyan → lime heading gradient -->
-    <linearGradient id="head" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="{HERO_BLUE_400}"/><stop offset=".55" stop-color="{HERO_CYAN_400}"/><stop offset="1" stop-color="{HERO_LIME_300}"/>
-    </linearGradient>
-    <linearGradient id="rolerule" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="{HERO_CYAN_300}" stop-opacity="0"/><stop offset="1" stop-color="{HERO_CYAN_300}"/>
-    </linearGradient>
-    <!-- 22px dot grid from .h-collage__grid -->
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8cb4ff" fill-opacity=".11"/></pattern>
-    <clipPath id="panel-clip"><rect x="0" y="0" width="{width}" height="{height}" rx="18"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf0f8"/></linearGradient>
+    <linearGradient id="head" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#15803d"/><stop offset="1" stop-color="#1d5fd6"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1d5fd6" fill-opacity=".13"/></pattern>
+    <clipPath id="clip"><rect width="{width}" height="{height}" rx="20"/></clipPath>
   </defs>
-  <g clip-path="url(#panel-clip)">
-    <rect x="0" y="0" width="{width}" height="{height}" fill="url(#sky)"/>
-    <rect x="0" y="0" width="{width}" height="{height}" fill="url(#dots)"/>
-    <rect x="0" y="0" width="{width}" height="{height}" fill="url(#glow-blue)"/>
-    <rect x="0" y="0" width="{width}" height="{height}" fill="url(#glow-teal)"/>
-    <!-- 4px brand rule along the bottom edge, like .post-hero::after -->
-    <rect class="brand-rule" x="0" y="{height - 4}" width="{width}" height="4"/>
+  <g clip-path="url(#clip)">
+    <rect width="{width}" height="{height}" fill="url(#sky)"/>
+    <rect width="{width}" height="{height}" fill="url(#dots)"/>
+    <rect y="0" width="{width}" height="5" fill="url(#ring)"/>
   </g>
-  <!-- Kicker pill -->
+  <rect x=".75" y=".75" width="{width - 1.5}" height="{height - 1.5}" rx="20" fill="none" stroke="#bcc8dc" stroke-width="1.5"/>
   <g transform="translate({pad},30)"><rect class="kick" x=".5" y=".5" width="{kick_w}" height="28" rx="14"/><circle class="dot" cx="16" cy="14.5" r="3.5"/><text class="kickt" x="28" y="19">{html.escape(KICKER)}</text></g>
   <text class="name" x="{pad - 3}" y="124">{html.escape(NAME)}</text>
-  <rect class="role-rule" x="{pad}" y="{role_y - 6}" width="{rule_w}" height="2" rx="1"/>
-  {''.join(lines)}
+  <rect x="{pad}" y="{role_y - 6}" width="{rule_w}" height="3" rx="1.5" fill="url(#ring)"/>
+  {lines}
   <text class="lede" x="{pad}" y="202">{html.escape(TAGLINE_LINES[0])}</text>
   <text class="lede" x="{pad}" y="226">{html.escape(TAGLINE_LINES[1])}</text>
   {''.join(chips)}
+  {''.join(cards)}
 </svg>
 '''
 
@@ -237,6 +195,35 @@ def button_svg(label: str, icon: str, primary: bool) -> str:
 '''
 
 
+# 24x24 line icons used by the header cards and the README section tiles.
+LINE_ICONS = {
+    "theme": "M3 4h18v16H3zM3 9h18M9 9v11",
+    "plug": "M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4",
+    "flow": "M4 4h6v6H4zM14 14h6v6h-6zM10 7h4a3 3 0 0 1 3 3v4",
+    "search": "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4",
+    "eye": "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z",
+    "blocks": "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM16.500 13v7M13 16.500h7",
+    "receipt": "M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6",
+    "book": "M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11",
+    "vault": "M4 4h16v16H4zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM7 20v1M17 20v1",
+    "check": "M9 4h6v3H9zM9 5H5v16h14V5h-4M8 13l3 3 5-5",
+}
+TILE_COLORS = {
+    "theme": "#1650b8", "plug": "#6d28d9", "flow": "#0e7490", "search": "#15803d", "eye": "#a14a06",
+    "blocks": "#1650b8", "receipt": "#be185d", "book": "#6d28d9", "vault": "#0e7490", "check": "#15803d",
+}
+CARDS = [("Themes", "Sage 11 and Gutenberg", "theme"), ("Plugins", "One job each", "plug"), ("Web apps", "Automation and tools", "flow")]
+
+
+def tile_svg(name: str) -> str:
+    color = TILE_COLORS[name]
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">'
+        f'<rect x="1" y="1" width="46" height="46" rx="12" fill="#ffffff" stroke="{color}" stroke-width="2"/>'
+        f'<path transform="translate(12,12)" d="{LINE_ICONS[name]}" fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>\n'
+    )
+
+
 BUTTONS = [
     ("hire", "Hire me", "mail", True),
     ("note", "Write a note", "pen", False),
@@ -251,6 +238,8 @@ def main() -> None:
     (OUT / "hero.svg").write_text(hero_svg(), encoding="utf-8")
     for slug, label, icon, primary in BUTTONS:
         (OUT / f"btn-{slug}.svg").write_text(button_svg(label, icon, primary), encoding="utf-8")
+    for name in LINE_ICONS:
+        (OUT / f"icon-{name}.svg").write_text(tile_svg(name), encoding="utf-8")
     print(f"Wrote hero.svg and {len(BUTTONS)} buttons to {OUT.relative_to(ROOT)}/")
 
 

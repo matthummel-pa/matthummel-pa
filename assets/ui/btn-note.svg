@@ -1,19 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="148" height="38" viewBox="0 0 148 38" role="img" aria-label="Write a note">
   <style>
-    :root {
-      --panel: #ffffff; --panel-line: rgba(7, 26, 51, .10); --accent: #1d6fe0;
-      --kick-bg: #0b2a52; --kick-ink: #ffffff;
-      --name: #071a33; --role: #2f3a4d; --lede: #2f3a4d;
-      --pill: #eef4fc; --pill-line: #dbe9fa; --pill-ink: #0b2a52;
-      --btn-surface: #ffffff; --btn-surface-ink: #0a1a33;
-    }
-    @media (prefers-color-scheme: dark) { :root {
-      --panel: #141c28; --panel-line: #243041; --accent: #3b82f6;
-      --kick-bg: #1444a8; --kick-ink: #ffffff;
-      --name: #ffffff; --role: #c5d0de; --lede: #c5d0de;
-      --pill: #172233; --pill-line: #243041; --pill-ink: #93c5fd;
-      --btn-surface: #111a28; --btn-surface-ink: #f1f5fb;
-    } }
+    :root { --btn-surface: #ffffff; --btn-surface-ink: #0a1a33; }
 
     .halo { fill: none; stroke: #22d3ee; stroke-opacity: .08; stroke-width: 3; }
     .b { fill: var(--btn-surface); stroke: url(#ring); stroke-width: 1.5; }
