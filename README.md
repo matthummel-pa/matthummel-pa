@@ -380,15 +380,15 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 | --- | --- | --- | --- |
 | | ✅ [Merged PR #57](https://github.com/matthummel-pa/tocguide/pull/57) — Release 1.8.0 | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 5h |
 | | ✅ [Merged PR #55](https://github.com/matthummel-pa/tocguide/pull/55) — Add border, marker, and reading time options | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 5h |
-| | ✅ [Merged PR #56](https://github.com/matthummel-pa/tocguide/pull/56) — Add new screenshots for the next release | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 5h |
+| | ✅ [Merged PR #56](https://github.com/matthummel-pa/tocguide/pull/56) — Add new screenshots for the next release | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 6h |
 | | ✅ [Merged PR #54](https://github.com/matthummel-pa/tocguide/pull/54) — Keep Fixed left readable with a chosen accent | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 6h |
 | | ✅ [Merged PR #53](https://github.com/matthummel-pa/tocguide/pull/53) — Improve the listing and docs site for table of contents searches | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 6h |
 | | ✅ [Merged PR #52](https://github.com/matthummel-pa/tocguide/pull/52) — Add a style editor to the settings page | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 6h |
 | | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/7a30e26b16b386706325aee00ffa081c775fabcf) — Merge pull request #55 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 5h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/88b2011f6fb72a5e6662d7c73649066ac7c2e362) — Merge pull request #57 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 5h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/88b2011f6fb72a5e6662d7c73649066ac7c2e362) — Merge pull request #57 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 6h |
 | | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/fec45618ac07b87c42a4a8484bfdc0b5b295dced) — Merge pull request #54 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 6h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/80e0bc7e956ff96bf2a514925bc150838fb18a5c) — Merge pull request #52 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 6h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/02482bdab607101c29be2cdfb01b18c0b5fd739f) — Merge pull request #53 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 6h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/80e0bc7e956ff96bf2a514925bc150838fb18a5c) — Merge pull request #52 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 7h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/02482bdab607101c29be2cdfb01b18c0b5fd739f) — Merge pull request #53 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 7h |
 <!--END_SECTION:activity-->
 
 </details>
