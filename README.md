@@ -290,11 +290,11 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1249 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1257 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,249 contributions in 90 days · 2,543 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,257 contributions in 90 days · 2,551 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -302,10 +302,10 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 14h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 4d |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 8d |
-| **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 8d |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | just now |
+| **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 6m |
+| **[blade-block-playground](https://github.com/matthummel-pa/blade-block-playground)** — Free Sage Blade and Gutenberg snippets: 8 page sections as Blade, core block markup and… | HTML · ★0 | 6m |
+| **[readability-contrast-sim](https://github.com/matthummel-pa/readability-contrast-sim)** — Free WCAG contrast checker and readability tool. Fix low-contrast colors and hard-to-re… | TypeScript · ★0 | 7m |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -314,18 +314,18 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
+| | 🏷️ [Released](https://github.com/matthummel-pa/friction-receipt-audit/releases/tag/v1.0.0) — v1.0.0 | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 6m |
+| | 🏷️ [Released](https://github.com/matthummel-pa/blade-block-playground/releases/tag/v1.0.0) — v1.0.0 | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 6m |
+| | 🏷️ [Released](https://github.com/matthummel-pa/readability-contrast-sim/releases/tag/v1.0.0) — v1.0.0 | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 7m |
+| | 🏷️ [Released](https://github.com/matthummel-pa/bot-drift-auditor/releases/tag/v1.0.0) — v1.0.0 | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 8m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/readability-contrast-sim/commit/f582850a69e1bac9b2c99680089a1bb26ca03877) — Initial commit | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 2d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/blade-block-playground/commit/ef3f0ff7419ffa1a36f5583fd25d9a3c14d983bd) — Initial commit | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 2d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/bot-drift-auditor/commit/14c101d3b24b42a1b15c493f9d7187ebf4c0bbb5) — Initial commit | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 2d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/friction-receipt-audit/commit/683f407036b3cda1397951df80e6a83badc3d389) — Initial commit | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 2d |
 | | ✅ [Merged PR #587](https://github.com/matthummel-pa/matthummel-theme/pull/587) — feat(blocks): button links on list cards, 4-across services gri… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | 🔀 [Opened PR #585](https://github.com/matthummel-pa/matthummel-theme/pull/585) — docs: refresh README and supporting docs for 3.86 | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | ✅ [Merged PR #586](https://github.com/matthummel-pa/matthummel-theme/pull/586) — fix(styles): green-to-blue boxes, deeper background on big scre… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
 | | ✅ [Merged PR #584](https://github.com/matthummel-pa/matthummel-theme/pull/584) — fix(styles): nav bar content matches page width (3.86.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #583](https://github.com/matthummel-pa/matthummel-theme/pull/583) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | ✅ [Merged PR #2](https://github.com/matthummel-pa/labs/pull/2) — feat: dev hub redesign with profile header and section styling | [`labs`](https://github.com/matthummel-pa/labs) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/88be36e8f98cd0a34d8c9b8eb5501bb5cd9fe676) — feat(blocks): button links on list cards, 4-across services gri… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3610c3cbf5c051436e232ec814b3396ee412eac1) — fix(styles): green-to-blue boxes, deeper background on big scre… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a914eaef8623232247c63ba7143b13a47deb6804) — fix(styles): nav bar content uses the same wide frame as the pa… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/80ca09098cc8c1d5e3e763ba67046f00c7379e01) — feat(styles): labs look, contrast, space, tables, brand icons (… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/adb53f96074d415baff76b1c942282065bd76d68) — feat(shop): Acreline on sale, Buy now or download for free (3.8… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4d |
-| | 🌍 [Published](https://github.com/matthummel-pa/labs) — matthummel-pa/labs | [`labs`](https://github.com/matthummel-pa/labs) | 8d |
 <!--END_SECTION:activity-->
 
 </details>
