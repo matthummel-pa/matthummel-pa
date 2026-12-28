@@ -392,8 +392,8 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 | Repo | Stack | Last push |
 | --- | --- | --- |
 | **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 6h |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 11h |
-| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 18h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 12h |
+| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 19h |
 | **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Code · ★0 | 19h |
 <!--END_SECTION:pushed-->
 
