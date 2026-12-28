@@ -10,7 +10,7 @@
   <a href="#new"><b>✨ New</b></a> &nbsp;·&nbsp; <a href="#projects">🚀 Projects</a> &nbsp;·&nbsp; <a href="#oss">🎨 Themes</a> &nbsp;·&nbsp; <a href="#lab">🧪 Lab</a> &nbsp;·&nbsp; <a href="#writing">✍️ Journal</a> &nbsp;·&nbsp; <a href="#stack">🧰 Stack</a> &nbsp;·&nbsp; <a href="#activity">📈 Activity</a> &nbsp;·&nbsp; <a href="#hire">🤝 Hire</a>
 </p>
 
-> **In short:** I build fast, accessible WordPress sites your team can run. Open for freelance, contract, full-time and agency overflow. **[Hire me →](https://matthummel.com/hire/)**
+> **In short:** I build custom WordPress sites, full-stack apps, and automated workflows. I pick what fits the job, then keep it running. Open for freelance, contract, full-time and agency overflow. **[Hire me →](https://matthummel.com/hire/)**
 
 <a id="build"></a>
 ## 🛠️ What I build
@@ -361,7 +361,7 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 | 🏢 **Agency mode** | Silent sub is fine. You keep the client. |
 | 🕓 **Hours** | Eastern Time. Async first, afternoons for pairing. |
 
-Seventeen years of in-house web work, from higher-ed marketing sites to internal web apps. Now WordPress full-time.
+Seventeen years of in-house web work, from higher-ed marketing sites to internal web apps. Now websites, web apps, and automation.
 
 <details>
   <summary><strong>How to drop me into a repo</strong></summary>
@@ -384,9 +384,9 @@ Seventeen years of in-house web work, from higher-ed marketing sites to internal
   "name": "matt-hummel",
   "version": "17.0.0",
   "private": false,
-  "description": "WordPress developer · Roots stack · themes, plugins, and web apps · open for work",
+  "description": "Web & software developer · websites, apps, automation · open for work",
   "homepage": "https://matthummel.com",
-  "main": "WordPress + Roots (Bedrock · Sage 11 · Trellis)",
+  "main": "Websites · Apps · Automation",
   "scripts": {
     "dev": "code . && coffee --watch",
     "build": "ship accessible WordPress platforms",
@@ -394,7 +394,7 @@ Seventeen years of in-house web work, from higher-ed marketing sites to internal
     "deploy": "you own the keys"
   },
   "dependencies": {
-    "wordpress": "specialty",
+    "wordpress": "*",
     "roots/bedrock": "*",
     "roots/sage": "^11",
     "roots/trellis": "*",
@@ -431,6 +431,6 @@ Based in Gettysburg, PA. Remote anywhere. I usually reply within one business da
 
 <a id="connect"></a>
 
-[Website](https://matthummel.com) · [Code](https://matthummel.com/code/) · [Labs](https://labs.matthummel.com/) · [DEV.to](https://dev.to/matthummeldev) · [Bluesky](https://bsky.app/profile/matthummel.bsky.social) · [Reddit](https://www.reddit.com/user/matt-hummel) · [RSS](https://matthummel.com/feed/)
+[Website](https://matthummel.com) · [Code](https://matthummel.com/code/) · [Labs](https://labs.matthummel.com/) · [DEV.to](https://dev.to/matthummeldev) · [Bluesky](https://bsky.app/profile/matthummel.com) · [Reddit](https://www.reddit.com/user/matt-hummel) · [RSS](https://matthummel.com/feed/)
 
 <sub><img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%231650b8&right_color=%231d6fe0" alt="Profile views" /></sub>

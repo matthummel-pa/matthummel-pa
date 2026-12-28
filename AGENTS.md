@@ -5,8 +5,9 @@ landing page; two scripts keep it current from GitHub Actions.
 
 ## Profile overview (apply to every edit)
 
-- **Role focus:** WordPress developer. Custom WordPress on the Roots stack (Bedrock, Sage 11,
-  Trellis): themes, plugins, and the web apps and automations around them.
+- **Role focus:** Web & software developer: custom WordPress sites, full-stack apps, and automated
+  workflows, equally. WordPress work uses the Roots stack (Bedrock, Sage 11, Trellis). Keep the
+  header copy matched to the matthummel.com home hero.
 - **Core stack:** PHP 8.3, JavaScript/TypeScript, Tailwind CSS v4, Vite, Docker, Composer, n8n.
 - **Retired:** Microsoft Power Platform (Power Apps, Power Automate, SharePoint, Dataverse). Do
   not add it back anywhere in this profile — not in copy, alt text, topics, or the skills banner.
