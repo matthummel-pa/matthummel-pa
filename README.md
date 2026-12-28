@@ -57,13 +57,13 @@ Live now. No sign-up.
       <img src="./assets/ui/icon-search.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
       <strong>Bot-Reality Auditor</strong><br />
       See what AI crawlers really get from your site.<br /><br />
-      <a href="https://bot-drift-auditor.netlify.app/">Try it →</a>
+      <a href="https://bot-drift-auditor.netlify.app/">Try the auditor →</a> · <a href="https://github.com/matthummel-pa/bot-drift-auditor">View auditor repo</a>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/ui/icon-eye.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
       <strong>Contrast and Readability Checker</strong><br />
       Find weak color contrast and hard-to-read copy.<br /><br />
-      <a href="https://readability-contrast-sim.netlify.app/">Try it →</a>
+      <a href="https://readability-contrast-sim.netlify.app/">Try the checker →</a> · <a href="https://github.com/matthummel-pa/readability-contrast-sim">View checker repo</a>
     </td>
   </tr>
   <tr>
@@ -71,13 +71,13 @@ Live now. No sign-up.
       <img src="./assets/ui/icon-blocks.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
       <strong>Blade to Block Playground</strong><br />
       Page sections as Blade, core blocks and Tailwind HTML.<br /><br />
-      <a href="https://blade-block-playground.netlify.app/">Try it →</a>
+      <a href="https://blade-block-playground.netlify.app/">Try the playground →</a> · <a href="https://github.com/matthummel-pa/blade-block-playground">View playground repo</a>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/ui/icon-receipt.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
       <strong>Customer Friction Receipt</strong><br />
       Ten questions, then a ranked list of fixes.<br /><br />
-      <a href="https://friction-receipt-audit.netlify.app/">Try it →</a>
+      <a href="https://friction-receipt-audit.netlify.app/">Try the receipt →</a> · <a href="https://github.com/matthummel-pa/friction-receipt-audit">View receipt repo</a>
     </td>
   </tr>
 </table>
@@ -92,13 +92,13 @@ Products in the works. Not on sale yet.
       <img src="./assets/ui/icon-book.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
       <strong>Anti-Slop Skill Pack</strong><br />
       Clear rules for your AI coding assistant.<br /><br />
-      <a href="https://anti-slop-skill-pack.netlify.app/">Preview →</a>
+      <a href="https://anti-slop-skill-pack.netlify.app/">Preview the skill pack →</a>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/ui/icon-vault.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
       <strong>Retainer Client Vault</strong><br />
       A self-hosted portal for monthly retainers.<br /><br />
-      <a href="https://retainer-client-vault.netlify.app/">Preview →</a>
+      <a href="https://retainer-client-vault.netlify.app/">Preview the vault →</a>
     </td>
   </tr>
   <tr>
@@ -106,13 +106,13 @@ Products in the works. Not on sale yet.
       <img src="./assets/ui/icon-check.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
       <strong>Handover &amp; Care Kit</strong><br />
       A maintenance log your client can read in WP Admin.<br /><br />
-      <a href="https://handover-care-kit.netlify.app/">Preview →</a>
+      <a href="https://handover-care-kit.netlify.app/">Preview the care kit →</a>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/ui/icon-flow.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
       <strong>Proof-of-Work n8n Suite</strong><br />
       Three workflows that draft updates after the work.<br /><br />
-      <a href="https://proof-of-work-n8n-suite.netlify.app/">Preview →</a>
+      <a href="https://proof-of-work-n8n-suite.netlify.app/">Preview the n8n suite →</a>
     </td>
   </tr>
 </table>
