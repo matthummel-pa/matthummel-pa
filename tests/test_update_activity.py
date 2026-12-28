@@ -110,9 +110,11 @@ class ReadmeContractTests(unittest.TestCase):
         ):
             self.assertIn(marker, self.text)
 
-    def test_game_kept_off_profile(self) -> None:
-        # Matt asked (2026-12-07) to keep the profile on WordPress themes and plugins.
-        self.assertNotIn("Branchborne", self.text)
+    def test_game_on_profile(self) -> None:
+        # Matt asked (2026-12-28) to feature the game: he does more than WordPress now.
+        self.assertIn('<a id="play"></a>', self.text)
+        self.assertIn("https://matthummel-pa.github.io/matthummel-pa/", self.text)
+        # The old Netlify address stays retired.
         self.assertNotIn("gregarious-custard-70cf58.netlify.app", self.text)
 
     def test_dev_to_handle(self) -> None:

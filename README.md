@@ -7,7 +7,7 @@
 <a href="https://www.linkedin.com/in/matt-hummel-pa"><img src="./assets/ui/btn-linkedin.svg?v=2026-12-26" height="38" alt="LinkedIn" /></a>
 
 <p>
-  <a href="#new"><b>✨ New</b></a> &nbsp;·&nbsp; <a href="#projects">🚀 Projects</a> &nbsp;·&nbsp; <a href="#oss">🎨 Themes</a> &nbsp;·&nbsp; <a href="#lab">🧪 Labs</a> &nbsp;·&nbsp; <a href="#devs-kit">🧑‍💻 For devs</a> &nbsp;·&nbsp; <a href="#writing">✍️ Journal</a> &nbsp;·&nbsp; <a href="#stack">🧰 Stack</a> &nbsp;·&nbsp; <a href="#activity">📈 Activity</a> &nbsp;·&nbsp; <a href="#hire">🤝 Hire</a>
+  <a href="#new"><b>✨ New</b></a> &nbsp;·&nbsp; <a href="#projects">🚀 Projects</a> &nbsp;·&nbsp; <a href="#oss">🎨 Themes</a> &nbsp;·&nbsp; <a href="#lab">🧪 Labs</a> &nbsp;·&nbsp; <a href="#devs-kit">🧑‍💻 For devs</a> &nbsp;·&nbsp; <a href="#play">🎮 Play</a> &nbsp;·&nbsp; <a href="#writing">✍️ Journal</a> &nbsp;·&nbsp; <a href="#stack">🧰 Stack</a> &nbsp;·&nbsp; <a href="#activity">📈 Activity</a> &nbsp;·&nbsp; <a href="#hire">🤝 Hire</a>
 </p>
 
 > **In short:** I build custom WordPress sites, full-stack apps, and automated workflows. I pick what fits the job, then keep it running. Open for freelance, contract, full-time and agency overflow. **[Hire me →](https://matthummel.com/hire/)**
@@ -215,6 +215,7 @@ GPLv2 or later, with live demos and public source. Shop: [matthummel.com/shop](h
 | [Keepary](https://github.com/matthummel-pa/keepary) | Full-stack experiment built with Claude | React · Supabase | 🟢 Public |
 | [Tech book club page](https://github.com/matthummel-pa/tech-book-club-landing-page) | Frontend Mentor challenge | Vite · Bootstrap 5 | 🟢 Public |
 | [Resume](https://github.com/matthummel-pa/resume) | My resume as code | JavaScript | 🟢 Public |
+| [Branchborne Gem Quest](https://github.com/matthummel-pa/branchborne-gem-quest-game) | Match-3 game with a web dev learning twist | JavaScript · Canvas · Supabase | 🟢 Public |
 | [Repofolio](https://github.com/matthummel-pa/repofolio) | GitHub repos as a WordPress portfolio | PHP · Gutenberg | 🟡 Soon |
 | [Gettysburg tour map](https://github.com/matthummel-pa/gettysburg-tour-map) | Self-guided tour map | JavaScript · Maps | 🟡 Soon |
 
@@ -259,6 +260,15 @@ flowchart LR
 5. Edit the text in `build-header.py` and run it to make your own header, buttons and terminal.
 
 </details>
+
+<a id="play"></a>
+## 🎮 Take a break: Branchborne Gem Quest
+
+My match-3 game with a web dev learning twist. Pick a class and work up from intern to senior developer. No install.
+
+<a href="https://matthummel-pa.github.io/matthummel-pa/"><img src="./assets/branchborne-gem-quest.jpg" width="880" alt="Play Branchborne Gem Quest: a gold-framed board of web technology gems" /></a>
+
+**[▶ Play in your browser](https://matthummel-pa.github.io/matthummel-pa/)**
 
 <a id="writing"></a>
 ## ✍️ Latest from the journal
