@@ -290,11 +290,11 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1262 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1249 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,262 contributions in 90 days · 2,543 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,249 contributions in 90 days · 2,543 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -302,7 +302,7 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 12h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 14h |
 | **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 4d |
 | **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 8d |
 | **[wp-acreline-docs](https://github.com/matthummel-pa/wp-acreline-docs)** — Owner and developer documentation for the Acreline WordPress theme for real estate agen… | Code · ★0 | 8d |
