@@ -290,11 +290,11 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1262 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1263 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,262 contributions in 90 days · 2,556 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,263 contributions in 90 days · 2,557 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -302,10 +302,10 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 20m |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 32m |
-| **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Code · ★0 | 33m |
-| **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 1h |
+| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 59m |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 1h |
+| **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Code · ★0 | 1h |
+| **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 2h |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -314,14 +314,14 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #19](https://github.com/matthummel-pa/ai-dev-standards-playbook/pull/19) — chore(skills): move three skills to matthummel-pa/skills (1.8.0) | [`ai-dev-standards-playbook`](https://github.com/matthummel-pa/ai-dev-standards-playbook) | 16m |
-| | 🔀 [Opened PR #46](https://github.com/matthummel-pa/matthummel-pa/pull/46) — docs: add the public skills repo to Lab projects | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 30m |
-| | 🔀 [Opened PR #3](https://github.com/matthummel-pa/labs/pull/3) — feat: feature the public skills repo | [`labs`](https://github.com/matthummel-pa/labs) | 30m |
-| | 🏷️ [Released](https://github.com/matthummel-pa/friction-receipt-audit/releases/tag/v1.0.0) — v1.0.0 | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 1h |
-| | 🏷️ [Released](https://github.com/matthummel-pa/blade-block-playground/releases/tag/v1.0.0) — v1.0.0 | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 1h |
-| | 🏷️ [Released](https://github.com/matthummel-pa/readability-contrast-sim/releases/tag/v1.0.0) — v1.0.0 | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 1h |
-| | 🏷️ [Released](https://github.com/matthummel-pa/bot-drift-auditor/releases/tag/v1.0.0) — v1.0.0 | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 1h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/skills/commit/26a07ae465fd50c57331128d167a15767abf562a) — feat: first five skills, MIT license | [`skills`](https://github.com/matthummel-pa/skills) | 34m |
+| | ✅ [Merged PR #19](https://github.com/matthummel-pa/ai-dev-standards-playbook/pull/19) — chore(skills): move three skills to matthummel-pa/skills (1.8.0) | [`ai-dev-standards-playbook`](https://github.com/matthummel-pa/ai-dev-standards-playbook) | 59m |
+| | 🔀 [Opened PR #46](https://github.com/matthummel-pa/matthummel-pa/pull/46) — docs: add the public skills repo to Lab projects | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 1h |
+| | 🔀 [Opened PR #3](https://github.com/matthummel-pa/labs/pull/3) — feat: feature the public skills repo | [`labs`](https://github.com/matthummel-pa/labs) | 1h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/friction-receipt-audit/releases/tag/v1.0.0) — v1.0.0 | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 2h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/blade-block-playground/releases/tag/v1.0.0) — v1.0.0 | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 2h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/readability-contrast-sim/releases/tag/v1.0.0) — v1.0.0 | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 2h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/bot-drift-auditor/releases/tag/v1.0.0) — v1.0.0 | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 2h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/skills/commit/26a07ae465fd50c57331128d167a15767abf562a) — feat: first five skills, MIT license | [`skills`](https://github.com/matthummel-pa/skills) | 1h |
 | | 🚀 [Commit](https://github.com/matthummel-pa/readability-contrast-sim/commit/f582850a69e1bac9b2c99680089a1bb26ca03877) — Initial commit | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/blade-block-playground/commit/ef3f0ff7419ffa1a36f5583fd25d9a3c14d983bd) — Initial commit | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/bot-drift-auditor/commit/14c101d3b24b42a1b15c493f9d7187ebf4c0bbb5) — Initial commit | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 2d |
