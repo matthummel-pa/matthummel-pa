@@ -1,4 +1,4 @@
-<a href="https://matthummel.com/"><img src="./assets/ui/hero.svg?v=2026-12-26" width="900" alt="Matt Hummel — WordPress developer. Fast, accessible WordPress sites, themes, and plugins on the Roots stack (Bedrock, Sage 11, Trellis). Gettysburg, PA, remote anywhere." /></a>
+<a href="https://matthummel.com/"><img src="./assets/ui/hero.svg?v=2026-12-28" width="900" alt="Web &amp; software developer in Gettysburg, PA. I’m Matt Hummel. I build custom WordPress sites, full-stack apps, and automated workflows for small businesses and agencies, then keep them running after launch." /></a>
 
 <a href="https://matthummel.com/hire/"><img src="./assets/ui/btn-hire.svg?v=2026-12-26" height="38" alt="Hire me" /></a>&nbsp;
 <a href="https://matthummel.com/contact/"><img src="./assets/ui/btn-note.svg?v=2026-12-26" height="38" alt="Write a note" /></a>&nbsp;

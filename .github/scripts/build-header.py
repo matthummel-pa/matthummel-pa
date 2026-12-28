@@ -45,20 +45,15 @@ HERO_PILL_LINE = "rgba(143, 189, 240, .22)"
 HERO_PILL_INK = "#93c5fd"
 MONO = 'ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
 
-NAME = "Matt Hummel"
-KICKER = "I build sites your team can run"
-# Mono tagline under the name, like the site's "CODE. · SHIP. · AUTOMATE." line. Cycles.
-ROLES = [
-    "WordPress developer",
-    "Themes · Plugins · Web apps",
-    "Roots stack · Sage 11 · Tailwind CSS v4",
-    "Fast · Accessible · Editable by the shop",
-    "Open for freelance, contract, or full-time",
-]
+# Copy mirrors the matthummel.com home hero.
+KICKER = "Websites · Apps · Automation"
+TITLE_LINES = ["Web & software developer", "in Gettysburg, PA"]
 TAGLINE_LINES = [
-    "I build fast, accessible WordPress sites, themes, and plugins",
-    "for shops, inns, tours, real estate agents, and agencies.",
+    "I\u2019m Matt Hummel. I build custom WordPress sites, full-stack",
+    "apps, and automated workflows for small businesses and",
+    "agencies, then keep them running after launch.",
 ]
+TITLE = " ".join(TITLE_LINES)
 TAGLINE = " ".join(TAGLINE_LINES)
 META = ["Gettysburg, PA", "Remote anywhere", "America/New_York", "PHP 8.3"]
 
@@ -85,22 +80,22 @@ RING_GRADIENT = (
 
 
 def hero_svg() -> str:
-    """The light home header: pale panel, dot grid, gradient name, cycling role line, three cards."""
+    """The light home header: pale panel, dot grid, gradient headline, three cards."""
     width, height = 900, 300
     pad = 36
-    per = 3.2
-    total = per * len(ROLES)
-    role_y, rule_w = 166, 36
-    role_x = pad + rule_w + 14
-    lines = "".join(
-        f'<text class="role r{i}" style="animation-delay:{i * per:.1f}s" x="{role_x}" y="{role_y}">{html.escape(role)}</text>'
-        for i, role in enumerate(ROLES)
+    headline = "".join(
+        f'<text class="title" x="{pad - 2}" y="{104 + i * 44}">{html.escape(line)}</text>'
+        for i, line in enumerate(TITLE_LINES)
+    )
+    lede = "".join(
+        f'<text class="lede" x="{pad}" y="{184 + i * 24}">{html.escape(line)}</text>'
+        for i, line in enumerate(TAGLINE_LINES)
     )
     chips, x = [], pad
     for label in META:
         w = 8 * len(label) + 34
         chips.append(
-            f'<g transform="translate({x},244)"><rect width="{w}" height="30" rx="15" class="pill"/>'
+            f'<g transform="translate({x},252)"><rect width="{w}" height="30" rx="15" class="pill"/>'
             f'<circle cx="15" cy="15" r="3.5" class="dot"/>'
             f'<text x="26" y="19.5" class="pillt">{html.escape(label)}</text></g>'
         )
@@ -114,19 +109,12 @@ def hero_svg() -> str:
             f'<text class="ct" x="60" y="26">{html.escape(title)}</text>'
             f'<text class="cs" x="60" y="44">{html.escape(sub)}</text></g>'
         )
-    kick_w = round(8.4 * len(KICKER) + 44)
-    keyframes = (
-        "@keyframes cycle {"
-        f" 0%, {100 / total * 0.3:.2f}% {{ opacity: 0; }}"
-        f" {100 / total * 0.9:.2f}%, {100 / total * (per - 0.5):.2f}% {{ opacity: 1; }}"
-        f" {100 / total * per:.2f}%, 100% {{ opacity: 0; }} }}"
-    )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(NAME)}. {html.escape(ROLES[0])}. {html.escape(TAGLINE)}">
+    kick_w = round(8.4 * len(KICKER) + 30)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(TITLE)}. {html.escape(TAGLINE)}">
   <style>
     .kick {{ fill: #ffffff; stroke: #bcc8dc; }}
     .kickt {{ font: 700 12px/1 {FONT}; fill: #1650b8; letter-spacing: .08em; text-transform: uppercase; }}
-    .name {{ font: 900 58px/1 {FONT}; fill: url(#head); letter-spacing: -.045em; }}
-    .role {{ font: 600 14px/1 {MONO}; fill: #1650b8; letter-spacing: .18em; text-transform: uppercase; opacity: 0; animation: cycle {total:.1f}s ease-in-out infinite; }}
+    .title {{ font: 900 40px/1 {FONT}; fill: url(#head); letter-spacing: -.04em; }}
     .lede {{ font: 400 17px/1.5 {BODY}; fill: #1f2b40; }}
     .pill, .card {{ fill: #ffffff; stroke: #bcc8dc; stroke-width: 1; }}
     .dot {{ fill: #1d5fd6; }}
@@ -134,8 +122,6 @@ def hero_svg() -> str:
     .ct {{ font: 800 15px/1 {FONT}; fill: #0a1222; }}
     .cs {{ font: 400 12px/1 {BODY}; fill: #36435a; }}
     .ci {{ fill: none; stroke: #1650b8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }}
-    {keyframes}
-    @media (prefers-reduced-motion: reduce) {{ .role {{ animation: none; }} .r0 {{ opacity: 1; }} }}
   </style>
   <defs>
     {RING_GRADIENT}
@@ -151,11 +137,8 @@ def hero_svg() -> str:
   </g>
   <rect x=".75" y=".75" width="{width - 1.5}" height="{height - 1.5}" rx="20" fill="none" stroke="#bcc8dc" stroke-width="1.5"/>
   <g transform="translate({pad},30)"><rect class="kick" x=".5" y=".5" width="{kick_w}" height="28" rx="14"/><circle class="dot" cx="16" cy="14.5" r="3.5"/><text class="kickt" x="28" y="19">{html.escape(KICKER)}</text></g>
-  <text class="name" x="{pad - 3}" y="124">{html.escape(NAME)}</text>
-  <rect x="{pad}" y="{role_y - 6}" width="{rule_w}" height="3" rx="1.5" fill="url(#ring)"/>
-  {lines}
-  <text class="lede" x="{pad}" y="202">{html.escape(TAGLINE_LINES[0])}</text>
-  <text class="lede" x="{pad}" y="226">{html.escape(TAGLINE_LINES[1])}</text>
+  {headline}
+  {lede}
   {''.join(chips)}
   {''.join(cards)}
 </svg>
