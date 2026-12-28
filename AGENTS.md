@@ -49,3 +49,7 @@ Run locally: `python3 .github/scripts/update-site.py` and `python3 -m unittest d
 - Images in tables sit **left**, copy **right** (`<td width>` + `valign="top"`). GitHub strips
   CSS, so layout is tables and widths only.
 - Links go to matthummel.com pages first, GitHub second.
+
+## Project cards
+
+`.github/scripts/project-notes.json` holds each card's screenshot, text, version and up to three recent changes, and wins over matthummel.com. Update it after a release, taking the changes from that repo's CHANGELOG.

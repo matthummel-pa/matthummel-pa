@@ -120,46 +120,71 @@ Products in the works. Not on sale yet.
 <a id="projects"></a>
 ## 🚀 Latest projects
 
-Sample work built in public, not client sites. Refreshed from [matthummel.com/projects](https://matthummel.com/projects/).
+Sample work built in public, not client sites. Listed from [matthummel.com/projects](https://matthummel.com/projects/).
 
 <!--START_SECTION:projects-->
 <table>
   <tr>
-    <td width="300" valign="top"><a href="https://matthummel.com/projects/cobbleandcandle/"><img src="https://matthummel.com/wp-content/themes/matthummel/resources/images/products/cobbleandcandle/new/01-home-lampwright.webp" alt="Cobble &amp; Candle screenshot" width="280" /></a></td>
+    <td width="300" valign="top"><a href="https://matthummel.com/projects/cobbleandcandle/"><img src="./assets/projects/cobbleandcandle.webp" alt="Cobble &amp; Candle demo home page: candlelit hero with table reservation buttons" width="280" /></a></td>
     <td valign="top">
       <strong><a href="https://matthummel.com/projects/cobbleandcandle/">Cobble &amp; Candle</a></strong><br />
-      WordPress block theme for restaurants, taverns, and inns: live hours, diet-filtered menus, table and room bookings with Airbnb sync, and a setup wizard.<br />
+      <sub>v1.12.0</sub><br />
+      WordPress block theme for restaurants, taverns and inns. The free edition runs your menus. Pro adds the rest, including hours and bookings.<br />
       <a href="https://matthummel.com/projects/cobbleandcandle/">Project page</a> · <a href="https://cobbleandcandle.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-cobbleandcandle">GitHub</a>
+      <br /><br /><b>Recent changes · December 2026</b>
+      <ul>
+        <li>Added a free edition with the menu features.</li>
+        <li>Gave every block its own React editor.</li>
+        <li>Moved the front end to the WordPress Interactivity API and removed Alpine.</li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td width="300" valign="top"><a href="https://matthummel.com/projects/tocguide/"><img src="https://matthummel.com/wp-content/themes/matthummel/resources/images/products/tocguide/featured.webp" alt="TOCguide block: outline from post headings" width="280" /></a></td>
+    <td width="300" valign="top"><a href="https://matthummel.com/projects/tocguide/"><img src="./assets/projects/tocguide.webp" alt="TOCguide site: free table of contents plugin for WordPress, version 1.8.0" width="280" /></a></td>
     <td valign="top">
       <strong><a href="https://matthummel.com/projects/tocguide/">TOCguide</a></strong><br />
-      <sub>WordPress plugin · The table of contents that reads with your… · v1.6.15</sub><br />
-      TOCguide is a WordPress plugin that builds a table of contents from the headings in a post. The outline is in the first HTML. An optional Reading Guide adds section previews, read time, and study tools. No accounts, no…<br />
-      <sub>Free download &nbsp;·&nbsp; 1.6.15 Current release &nbsp;·&nbsp; Server rendered</sub><br />
+      <sub>WordPress plugin · The table of contents that reads with your… · v1.8.0</sub><br />
+      Free WordPress plugin that builds a linked table of contents from your headings. Turn on the Reading Guide for section previews and read time.<br />
+      <sub>Free &nbsp;·&nbsp; Server rendered &nbsp;·&nbsp; WordPress 6.6+</sub><br />
       <a href="https://matthummel.com/projects/tocguide/">Project page</a> · <a href="https://matthummel-pa.github.io/tocguide/">Live demo</a> · <a href="https://github.com/matthummel-pa/tocguide">GitHub</a>
+      <br /><br /><b>Recent changes · December 2026</b>
+      <ul>
+        <li>Added a style editor with a live preview and contrast check.</li>
+        <li>Reading time per section now works without the Reading Guide.</li>
+        <li>Added letter and Roman numeral numbering.</li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td width="300" valign="top"><a href="https://matthummel.com/projects/walkridge/"><img src="https://matthummel.com/wp-content/themes/matthummel/resources/images/products/walkridge/01-homepage.webp" alt="WalkRidge homepage: compass mark hero, featured tour cards, and guide bios" width="280" /></a></td>
+    <td width="300" valign="top"><a href="https://matthummel.com/projects/walkridge/"><img src="./assets/projects/walkridge.webp" alt="Walkridge demo home page: battlefield tours hero with booking buttons" width="280" /></a></td>
     <td valign="top">
       <strong><a href="https://matthummel.com/projects/walkridge/">WalkRidge</a></strong><br />
       <sub>WordPress theme · Tours · guides · WooCommerce · v1.7.2</sub><br />
-      WalkRidge is a WordPress theme for licensed-guide tour shops. Visitors browse tours, meet guides, and book online. Operators change brand, phone, and hours in Theme Settings. No code.<br />
+      WordPress theme for licensed-guide tour shops. Visitors browse tours, meet the guides and book through WooCommerce.<br />
       <sub>10 Gutenberg blocks &nbsp;·&nbsp; WooCommerce tour shop &nbsp;·&nbsp; GPL theme pack</sub><br />
       <a href="https://matthummel.com/projects/walkridge/">Project page</a> · <a href="https://walkridge.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-walkridge">GitHub</a>
+      <br /><br /><b>Recent changes · September 2026</b>
+      <ul>
+        <li>Did an accessibility and light-theme pass against WCAG 2.2.</li>
+        <li>Stopped block comments from showing up as page text.</li>
+        <li>Added a sticky header with cart count and Book button.</li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td width="300" valign="top"><a href="https://matthummel.com/projects/acreline/"><img src="https://matthummel.com/wp-content/themes/matthummel/resources/images/products/acreline/02-listings.webp" alt="Listings grid with type, price, and area filters" width="280" /></a></td>
+    <td width="300" valign="top"><a href="https://matthummel.com/projects/acreline/"><img src="./assets/projects/acreline.webp" alt="Acreline demo home page: house photo with listing filters" width="280" /></a></td>
     <td valign="top">
       <strong><a href="https://matthummel.com/projects/acreline/">Acreline</a></strong><br />
-      <sub>WordPress theme · Homes · neighborhoods · local agents · v1.5.14</sub><br />
-      Acreline is a WordPress theme for solo agents and small teams. Featured homes, agent bios, and showing requests sit on Gutenberg marketing pages. I built it so an office can set it up in WordPress without a page builder.<br />
-      <sub>32 Gutenberg blocks &nbsp;·&nbsp; 5 setup wizard steps &nbsp;·&nbsp; 8 color styles</sub><br />
+      <sub>WordPress theme · Homes · neighborhoods · local agents · v1.6.3</sub><br />
+      WordPress theme for solo agents and small teams. Listings, agent bios and showing requests, with a setup wizard and no page builder.<br />
+      <sub>32 Gutenberg blocks &nbsp;·&nbsp; Free and Pro editions</sub><br />
       <a href="https://matthummel.com/projects/acreline/">Project page</a> · <a href="https://acreline.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-acreline">GitHub</a>
+      <br /><br /><b>Recent changes · December 2026</b>
+      <ul>
+        <li>Split into Free and Pro editions.</li>
+        <li>Added a small installer for hosts with low upload limits.</li>
+        <li>Replaced the sample farm listings with homes.</li>
+      </ul>
     </td>
   </tr>
 </table>

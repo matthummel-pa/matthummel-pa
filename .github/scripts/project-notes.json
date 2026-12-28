@@ -1,0 +1,60 @@
+{
+  "cobbleandcandle": {
+    "image": "./assets/projects/cobbleandcandle.webp",
+    "image_alt": "Cobble & Candle demo home page: candlelit hero with table reservation buttons",
+    "lead": "WordPress block theme for restaurants, taverns and inns. The free edition runs your menus. Pro adds the rest, including hours and bookings.",
+    "version": "1.12.0",
+    "proof": [],
+    "changed": "December 2026",
+    "changes": [
+      "Added a free edition with the menu features.",
+      "Gave every block its own React editor.",
+      "Moved the front end to the WordPress Interactivity API and removed Alpine."
+    ]
+  },
+  "tocguide": {
+    "image": "./assets/projects/tocguide.webp",
+    "image_alt": "TOCguide site: free table of contents plugin for WordPress, version 1.8.0",
+    "lead": "Free WordPress plugin that builds a linked table of contents from your headings. Turn on the Reading Guide for section previews and read time.",
+    "version": "1.8.0",
+    "proof": [
+      "Free",
+      "Server rendered",
+      "WordPress 6.6+"
+    ],
+    "changed": "December 2026",
+    "changes": [
+      "Added a style editor with a live preview and contrast check.",
+      "Reading time per section now works without the Reading Guide.",
+      "Added letter and Roman numeral numbering."
+    ]
+  },
+  "walkridge": {
+    "image": "./assets/projects/walkridge.webp",
+    "image_alt": "Walkridge demo home page: battlefield tours hero with booking buttons",
+    "lead": "WordPress theme for licensed-guide tour shops. Visitors browse tours, meet the guides and book through WooCommerce.",
+    "version": "1.7.2",
+    "changed": "September 2026",
+    "changes": [
+      "Did an accessibility and light-theme pass against WCAG 2.2.",
+      "Stopped block comments from showing up as page text.",
+      "Added a sticky header with cart count and Book button."
+    ]
+  },
+  "acreline": {
+    "image": "./assets/projects/acreline.webp",
+    "image_alt": "Acreline demo home page: house photo with listing filters",
+    "lead": "WordPress theme for solo agents and small teams. Listings, agent bios and showing requests, with a setup wizard and no page builder.",
+    "version": "1.6.3",
+    "proof": [
+      "32 Gutenberg blocks",
+      "Free and Pro editions"
+    ],
+    "changed": "December 2026",
+    "changes": [
+      "Split into Free and Pro editions.",
+      "Added a small installer for hosts with low upload limits.",
+      "Replaced the sample farm listings with homes."
+    ]
+  }
+}

@@ -102,6 +102,16 @@ class ProjectTests(unittest.TestCase):
         self.assertIn("v0.1.0", out)
         self.assertNotIn("matthummel-theme", out)
 
+    def test_notes_override_and_cap_changes_at_three(self) -> None:
+        p = self.mod.parse_project_page(PAGE, "cobbleandcandle")
+        p["changes"] = ["one", "two", "three", "four"]
+        out = self.mod.render_projects([p])
+        self.assertEqual(out.count("<li>"), 3)
+        self.assertNotIn("four", out)
+        merged = self.mod.apply_notes([{"slug": "tocguide", "version": "old"}])[0]
+        self.assertNotEqual(merged["version"], "old")
+        self.assertTrue((ROOT / merged["image"]).is_file())
+
     def test_fetch_projects_limits_to_four(self) -> None:
         listing = "".join(f'<article class="work-card" id="p{i}" data-work-card></article>' for i in range(6))
 

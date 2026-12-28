@@ -25,6 +25,8 @@ SITE = "https://matthummel.com"
 ROOT = Path(__file__).resolve().parents[2]
 README = ROOT / "README.md"
 SKILLS_SVG = ROOT / "assets" / "skills.svg"
+# Hand-written screenshots, text and recent changes per project slug. These win over the site.
+NOTES = Path(__file__).with_name("project-notes.json")
 
 PROJECTS_START = "<!--START_SECTION:projects-->"
 PROJECTS_END = "<!--END_SECTION:projects-->"
@@ -243,6 +245,16 @@ def fetch_projects(fetch: Fetcher, limit: int = PROJECT_LIMIT) -> list[dict[str,
     return projects
 
 
+def apply_notes(projects: list[dict[str, Any]], path: Path = NOTES) -> list[dict[str, Any]]:
+    """Overlay the hand-written notes on the scraped project data. A missing or broken file changes nothing."""
+    try:
+        notes = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"warning: project notes skipped: {exc}", file=sys.stderr)
+        return projects
+    return [{**p, **notes.get(p.get("slug", ""), {})} for p in projects]
+
+
 def render_projects(projects: list[dict[str, Any]]) -> str:
     if not projects:
         return "_Projects are on the way — see [matthummel.com/projects](https://matthummel.com/projects/)._"
@@ -262,6 +274,10 @@ def render_projects(projects: list[dict[str, Any]]) -> str:
             if p.get("image")
             else ""
         )
+        changes = "".join(f"        <li>{esc(c)}</li>\n" for c in p.get("changes", [])[:3])
+        if changes:
+            when = f" · {esc(p['changed'])}" if p.get("changed") else ""
+            changes = f"      <br /><br /><b>Recent changes{when}</b>\n      <ul>\n{changes}      </ul>\n"
         rows.append(
             "  <tr>\n"
             f'    <td width="300" valign="top">{img}</td>\n'
@@ -271,7 +287,8 @@ def render_projects(projects: list[dict[str, Any]]) -> str:
             + f"      {esc(clip(p.get('lead', ''), 220))}<br />\n"
             + (f"      <sub>{proof}</sub><br />\n" if proof else "")
             + f"      {' · '.join(links)}\n"
-            "    </td>\n"
+            + changes
+            + "    </td>\n"
             "  </tr>"
         )
     return "<table>\n" + "\n".join(rows) + "\n</table>"
@@ -465,7 +482,7 @@ def update(fetch: Fetcher = default_fetch) -> dict[str, Any]:
     try:
         projects = fetch_projects(fetch)
         if projects:
-            text = replace_section(text, PROJECTS_START, PROJECTS_END, render_projects(projects))
+            text = replace_section(text, PROJECTS_START, PROJECTS_END, render_projects(apply_notes(projects)))
             result["projects"] = len(projects)
         else:
             result["warnings"].append("no projects found on /projects/")
