@@ -290,11 +290,11 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1280 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1281 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,280 contributions in 90 days · 2,574 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,281 contributions in 90 days · 2,575 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -302,10 +302,10 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 38m |
+| **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 24m |
 | **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 3h |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 3h |
-| **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Code · ★0 | 3h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 4h |
+| **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Code · ★0 | 4h |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -314,18 +314,18 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #48](https://github.com/matthummel-pa/tocguide/pull/48) — Rebrand TOCguide and redesign the readme, docs, and support pag… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 36m |
-| | ✅ [Merged PR #42](https://github.com/matthummel-pa/tocguide/pull/42) — Document Fixed left, Focus, and recent settings | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 38m |
-| | ✅ [Merged PR #46](https://github.com/matthummel-pa/tocguide/pull/46) — Rewrite the WordPress.org readme and retake the listing artwork | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 42m |
-| | ✅ [Merged PR #45](https://github.com/matthummel-pa/tocguide/pull/45) — Keep block settings on save and fix non-Latin outlines | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 43m |
-| | ✅ [Merged PR #43](https://github.com/matthummel-pa/tocguide/pull/43) — Keep protected outlines private and require WordPress 6.6 | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 44m |
-| | ✅ [Merged PR #49](https://github.com/matthummel-pa/tocguide/pull/49) — Fix accessibility problems in the outline and settings | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 45m |
-| | 🏷️ [Released](https://github.com/matthummel-pa/friction-receipt-audit/releases/tag/v1.0.0) — v1.0.0 | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 4h |
-| | 🏷️ [Released](https://github.com/matthummel-pa/blade-block-playground/releases/tag/v1.0.0) — v1.0.0 | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 4h |
-| | 🏷️ [Released](https://github.com/matthummel-pa/readability-contrast-sim/releases/tag/v1.0.0) — v1.0.0 | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 4h |
-| | 🏷️ [Released](https://github.com/matthummel-pa/bot-drift-auditor/releases/tag/v1.0.0) — v1.0.0 | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 4h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/e019592fa2a2dee0288fb602b70eded3acf9ef53) — Merge pull request #48 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 38m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/b7778a388945dbf4a234c42404d3363923d8572b) — Merge pull request #46 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 43m |
+| | 🔀 [Opened PR #51](https://github.com/matthummel-pa/tocguide/pull/51) — Release TOCguide 1.7.0 | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 24m |
+| | ✅ [Merged PR #48](https://github.com/matthummel-pa/tocguide/pull/48) — Rebrand TOCguide and redesign the readme, docs, and support pag… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
+| | ✅ [Merged PR #42](https://github.com/matthummel-pa/tocguide/pull/42) — Document Fixed left, Focus, and recent settings | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
+| | ✅ [Merged PR #46](https://github.com/matthummel-pa/tocguide/pull/46) — Rewrite the WordPress.org readme and retake the listing artwork | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
+| | ✅ [Merged PR #45](https://github.com/matthummel-pa/tocguide/pull/45) — Keep block settings on save and fix non-Latin outlines | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
+| | ✅ [Merged PR #43](https://github.com/matthummel-pa/tocguide/pull/43) — Keep protected outlines private and require WordPress 6.6 | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/friction-receipt-audit/releases/tag/v1.0.0) — v1.0.0 | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 5h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/blade-block-playground/releases/tag/v1.0.0) — v1.0.0 | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 5h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/readability-contrast-sim/releases/tag/v1.0.0) — v1.0.0 | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 5h |
+| | 🏷️ [Released](https://github.com/matthummel-pa/bot-drift-auditor/releases/tag/v1.0.0) — v1.0.0 | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 5h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/e019592fa2a2dee0288fb602b70eded3acf9ef53) — Merge pull request #48 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/b7778a388945dbf4a234c42404d3363923d8572b) — Merge pull request #46 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
 <!--END_SECTION:activity-->
 
 </details>
