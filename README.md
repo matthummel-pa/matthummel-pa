@@ -7,7 +7,7 @@
 <a href="https://www.linkedin.com/in/matt-hummel-pa"><img src="./assets/ui/btn-linkedin.svg?v=2026-12-26" height="38" alt="LinkedIn" /></a>
 
 <p>
-  <a href="#new"><b>✨ New</b></a> &nbsp;·&nbsp; <a href="#projects">🚀 Projects</a> &nbsp;·&nbsp; <a href="#oss">🎨 Themes</a> &nbsp;·&nbsp; <a href="#lab">🧪 Lab</a> &nbsp;·&nbsp; <a href="#writing">✍️ Journal</a> &nbsp;·&nbsp; <a href="#stack">🧰 Stack</a> &nbsp;·&nbsp; <a href="#activity">📈 Activity</a> &nbsp;·&nbsp; <a href="#hire">🤝 Hire</a>
+  <a href="#new"><b>✨ New</b></a> &nbsp;·&nbsp; <a href="#projects">🚀 Projects</a> &nbsp;·&nbsp; <a href="#oss">🎨 Themes</a> &nbsp;·&nbsp; <a href="#lab">🧪 Labs</a> &nbsp;·&nbsp; <a href="#devs-kit">🧑‍💻 For devs</a> &nbsp;·&nbsp; <a href="#writing">✍️ Journal</a> &nbsp;·&nbsp; <a href="#stack">🧰 Stack</a> &nbsp;·&nbsp; <a href="#activity">📈 Activity</a> &nbsp;·&nbsp; <a href="#hire">🤝 Hire</a>
 </p>
 
 > **In short:** I build custom WordPress sites, full-stack apps, and automated workflows. I pick what fits the job, then keep it running. Open for freelance, contract, full-time and agency overflow. **[Hire me →](https://matthummel.com/hire/)**
@@ -192,9 +192,21 @@ GPLv2 or later, with live demos and public source. Shop: [matthummel.com/shop](h
 | [repofolio](https://github.com/matthummel-pa/repofolio) | Turn GitHub repos and site projects into a living portfolio for WordPress. | PHP · GitHub API · Gutenberg |
 
 <a id="lab"></a>
-## 🧪 Lab projects
+## 🧪 Labs: my public dev hub
 
-Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel.com/)**
+[labs.matthummel.com](https://labs.matthummel.com/) is where I show what I'm building and how. It's built with Astro, rebuilt daily, and [the code is public](https://github.com/matthummel-pa/labs).
+
+<a href="https://labs.matthummel.com/"><img src="./assets/labs-preview.webp" width="880" alt="Labs dashboard showing free tool cards: Bot-Reality Auditor, Contrast and Readability Checker, and Blade to Block Playground" /></a>
+
+| On Labs | What you get |
+| --- | --- |
+| [Start something new](https://labs.matthummel.com/#start) | Copy-paste starter commands for a new theme, plugin or site |
+| [Skills](https://labs.matthummel.com/#skills) and [rules](https://labs.matthummel.com/#rules) | The Claude Code skills and rules I work from |
+| [Guides](https://labs.matthummel.com/#guides) and [training](https://labs.matthummel.com/#training) | Build guides and the learning resources I use |
+| [Changelog](https://labs.matthummel.com/#changelog) and [code notes](https://labs.matthummel.com/#journal) | What changed, and what I learned |
+
+<details>
+<summary><b>All lab projects</b></summary>
 
 | Project | What it is | Built with | Status |
 | --- | --- | --- | :---: |
@@ -205,6 +217,48 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 | [Resume](https://github.com/matthummel-pa/resume) | My resume as code | JavaScript | 🟢 Public |
 | [Repofolio](https://github.com/matthummel-pa/repofolio) | GitHub repos as a WordPress portfolio | PHP · Gutenberg | 🟡 Soon |
 | [Gettysburg tour map](https://github.com/matthummel-pa/gettysburg-tour-map) | Self-guided tour map | JavaScript · Maps | 🟡 Soon |
+
+</details>
+
+<a id="devs-kit"></a>
+## 🧑‍💻 For developers: take what's useful
+
+<img src="./assets/ui/terminal.svg?v=2026-12-28" width="880" alt="Terminal: whoami, matt, web and software developer. Builds WordPress sites, full-stack apps and automations. git clone the labs repo, then npm install and npm run dev." />
+
+| Grab this | Why you might want it |
+| --- | --- |
+| [Claude Code skills](https://github.com/matthummel-pa/skills) | Skills for WordPress and web work |
+| [AI dev standards playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook) | Rules, slash commands and a deploy kit |
+| [Blade to Block Playground](https://blade-block-playground.netlify.app/) | Page sections as Blade, core blocks and Tailwind HTML |
+| [Labs source](https://github.com/matthummel-pa/labs) | An Astro dashboard with no server or database |
+
+### How this README updates itself
+
+[![README refresh status](https://github.com/matthummel-pa/matthummel-pa/actions/workflows/update-readme-activity.yml/badge.svg)](https://github.com/matthummel-pa/matthummel-pa/actions/workflows/update-readme-activity.yml)
+
+No third-party README service writes this page. A scheduled GitHub Action runs two Python scripts and commits what changed.
+
+```mermaid
+flowchart LR
+    A[Hourly schedule or push] --> B[GitHub Action]
+    B --> C[update-activity.py]
+    B --> D[update-site.py]
+    C -->|GitHub API| E[Heatmap, activity, recent repos]
+    D -->|WordPress site| F[Projects, journal, skills banner]
+    E --> G[Commit README if changed]
+    F --> G
+```
+
+<details>
+<summary><b>Build your own version</b></summary>
+
+1. Read [the workflow](.github/workflows/update-readme-activity.yml) and copy it with [`.github/scripts`](.github/scripts).
+2. Set `GH_USERNAME` in the workflow to your username.
+3. In `update-site.py`, change `SITE` to your WordPress site. The projects parser expects my page markup, so adapt it or drop that block.
+4. Put the `START_SECTION` and `END_SECTION` comment pairs in your README where each block should land.
+5. Edit the text in `build-header.py` and run it to make your own header, buttons and terminal.
+
+</details>
 
 <a id="writing"></a>
 ## ✍️ Latest from the journal

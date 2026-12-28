@@ -145,6 +145,38 @@ def hero_svg() -> str:
 '''
 
 
+TERMINAL = [
+    ("$ whoami", "#a3e635"),
+    ("matt: web & software developer", "#e2e8f0"),
+    ("$ ls ./builds", "#a3e635"),
+    ("wordpress-sites/  full-stack-apps/  automations/", "#67e8f9"),
+    ("$ git clone https://github.com/matthummel-pa/labs", "#a3e635"),
+    ("$ cd labs && npm install && npm run dev", "#a3e635"),
+]
+
+
+def terminal_svg() -> str:
+    """A terminal that reveals one line at a time. Reduced motion shows every line at once."""
+    width, height = 900, 232
+    lines = "".join(
+        f'<text class="t" style="animation-delay:{i * 0.9:.1f}s" x="28" y="{74 + i * 27}" fill="{color}">{html.escape(text)}</text>'
+        for i, (text, color) in enumerate(TERMINAL)
+    )
+    label = html.escape("Terminal: " + ". ".join(text.lstrip("$ ") for text, _ in TERMINAL))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{label}">
+  <style>
+    .t {{ font: 500 15px/1 {MONO}; opacity: 0; animation: in .4s ease forwards; }}
+    @keyframes in {{ to {{ opacity: 1; }} }}
+    @media (prefers-reduced-motion: reduce) {{ .t {{ animation: none; opacity: 1; }} }}
+  </style>
+  <rect width="{width}" height="{height}" rx="14" fill="{HU_NAVY}"/>
+  <circle cx="28" cy="26" r="6" fill="#f87171"/><circle cx="48" cy="26" r="6" fill="#fbbf24"/><circle cx="68" cy="26" r="6" fill="#4ade80"/>
+  <path d="M0 46h{width}" stroke="#1e3a5f"/>
+  {lines}
+</svg>
+'''
+
+
 def button_svg(label: str, icon: str, primary: bool) -> str:
     # 3px of air on every side for the cyan halo (box-shadow 0 0 0 3px on the site).
     halo = 3
@@ -219,6 +251,7 @@ BUTTONS = [
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "hero.svg").write_text(hero_svg(), encoding="utf-8")
+    (OUT / "terminal.svg").write_text(terminal_svg(), encoding="utf-8")
     for slug, label, icon, primary in BUTTONS:
         (OUT / f"btn-{slug}.svg").write_text(button_svg(label, icon, primary), encoding="utf-8")
     for name in LINE_ICONS:
