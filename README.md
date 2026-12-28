@@ -200,11 +200,14 @@ Everything on the dashboard: **[labs.matthummel.com →](https://labs.matthummel
 | --- | --- | --- | :---: |
 | [Hummel dev hub](https://labs.matthummel.com/) · [code](https://github.com/matthummel-pa/labs) | My public build dashboard | Astro · Netlify | 🟢 Live |
 | [AI dev standards playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook) | Claude Code rules, skills and deploy kit | Claude Code | 🟢 Public |
+| [Claude Code skills](https://github.com/matthummel-pa/skills) | Five free skills you can copy one at a time | Claude Code | 🟢 Public |
 | [Keepary](https://github.com/matthummel-pa/keepary) | Full-stack experiment built with Claude | React · Supabase | 🟢 Public |
 | [Tech book club page](https://github.com/matthummel-pa/tech-book-club-landing-page) | Frontend Mentor challenge | Vite · Bootstrap 5 | 🟢 Public |
 | [Resume](https://github.com/matthummel-pa/resume) | My resume as code | JavaScript | 🟢 Public |
 | [Repofolio](https://github.com/matthummel-pa/repofolio) | GitHub repos as a WordPress portfolio | PHP · Gutenberg | 🟡 Soon |
 | [Gettysburg tour map](https://github.com/matthummel-pa/gettysburg-tour-map) | Self-guided tour map | JavaScript · Maps | 🟡 Soon |
+
+**Skills to try:** [SEO audit](https://github.com/matthummel-pa/skills/blob/main/skills/seo-improvement/SKILL.md) · [check the docs first](https://github.com/matthummel-pa/skills/blob/main/skills/doc-references/SKILL.md) · [spend fewer credits](https://github.com/matthummel-pa/skills/blob/main/skills/token-discipline/SKILL.md) · [WordPress code review](https://github.com/matthummel-pa/skills/blob/main/skills/wp-code-review/SKILL.md) · [content writing rules](https://github.com/matthummel-pa/skills/blob/main/skills/wp-content-writing-rules/SKILL.md)
 
 <a id="writing"></a>
 ## ✍️ Latest from the journal
