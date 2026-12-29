@@ -391,10 +391,10 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | just now |
-| **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 11h |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 16h |
-| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 24h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 1h |
+| **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 12h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 17h |
+| **[ai-dev-standards-playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook)** — Rules, skills, slash commands and a deploy kit that teach Claude Code how to build Word… | Shell · ★0 | 25h |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -403,17 +403,17 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #590](https://github.com/matthummel-pa/matthummel-theme/pull/590) — feat(home): wider hero and no "On this page" bar (3.89.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
-| | 🔀 [Opened PR #589](https://github.com/matthummel-pa/matthummel-theme/pull/589) — Show TOCguide 1.8.0 on the shop cards | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | ✅ [Merged PR #588](https://github.com/matthummel-pa/matthummel-theme/pull/588) — feat(home): new hero drawing, three blocks (3.88.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
-| | ✅ [Merged PR #57](https://github.com/matthummel-pa/tocguide/pull/57) — Release 1.8.0 | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 11h |
-| | ✅ [Merged PR #55](https://github.com/matthummel-pa/tocguide/pull/55) — Add border, marker, and reading time options | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 11h |
-| | ✅ [Merged PR #56](https://github.com/matthummel-pa/tocguide/pull/56) — Add new screenshots for the next release | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 11h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/7a30e26b16b386706325aee00ffa081c775fabcf) — Merge pull request #55 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 11h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/88b2011f6fb72a5e6662d7c73649066ac7c2e362) — Merge pull request #57 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 11h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/fec45618ac07b87c42a4a8484bfdc0b5b295dced) — Merge pull request #54 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 12h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/80e0bc7e956ff96bf2a514925bc150838fb18a5c) — Merge pull request #52 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 12h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/02482bdab607101c29be2cdfb01b18c0b5fd739f) — Merge pull request #53 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 12h |
+| | ✅ [Merged PR #590](https://github.com/matthummel-pa/matthummel-theme/pull/590) — feat(home): wider hero and no "On this page" bar (3.89.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🔀 [Opened PR #589](https://github.com/matthummel-pa/matthummel-theme/pull/589) — Show TOCguide 1.8.0 on the shop cards | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | ✅ [Merged PR #588](https://github.com/matthummel-pa/matthummel-theme/pull/588) — feat(home): new hero drawing, three blocks (3.88.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
+| | ✅ [Merged PR #57](https://github.com/matthummel-pa/tocguide/pull/57) — Release 1.8.0 | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 12h |
+| | ✅ [Merged PR #55](https://github.com/matthummel-pa/tocguide/pull/55) — Add border, marker, and reading time options | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 12h |
+| | ✅ [Merged PR #56](https://github.com/matthummel-pa/tocguide/pull/56) — Add new screenshots for the next release | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 12h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/7a30e26b16b386706325aee00ffa081c775fabcf) — Merge pull request #55 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 12h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/88b2011f6fb72a5e6662d7c73649066ac7c2e362) — Merge pull request #57 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 12h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/fec45618ac07b87c42a4a8484bfdc0b5b295dced) — Merge pull request #54 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 13h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/80e0bc7e956ff96bf2a514925bc150838fb18a5c) — Merge pull request #52 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 13h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/02482bdab607101c29be2cdfb01b18c0b5fd739f) — Merge pull request #53 from matthummel-pa/claude/project-thread… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 13h |
 <!--END_SECTION:activity-->
 
 </details>
