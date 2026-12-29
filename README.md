@@ -391,10 +391,10 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | just now |
-| **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 17m |
-| **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Owner and developer documentation for the Cobble & Candle WordPress theme: install, set… | Code · ★0 | 20m |
-| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 21m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 19m |
+| **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 1h |
+| **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Owner and developer documentation for the Cobble & Candle WordPress theme: install, set… | Code · ★0 | 1h |
+| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 1h |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -403,16 +403,16 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #589](https://github.com/matthummel-pa/matthummel-theme/pull/589) — Show TOCguide 1.8.0 on the shop cards | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | just now |
-| | 🔀 [Opened PR #592](https://github.com/matthummel-pa/matthummel-theme/pull/592) — feat: update TOCguide product page for 1.8.0 (3.90.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 10m |
-| | ✅ [Merged PR #59](https://github.com/matthummel-pa/tocguide/pull/59) — docs: use readable link names in guides | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 17m |
-| | ✅ [Merged PR #8](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/pull/8) — docs: use readable link names in guides | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 20m |
-| | ✅ [Merged PR #22](https://github.com/matthummel-pa/wp-walkridge/pull/22) — docs: use readable link names in guides | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 20m |
-| | ✅ [Merged PR #591](https://github.com/matthummel-pa/matthummel-theme/pull/591) — feat: calmer pages and synced product guides (3.90.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 43m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/commit/4134d6bb23c1747a0037cf45708dc516576f6e6d) — docs: remove seller and developer wording from buyer guides (#7) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 55m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/c87b3b02ffa36a07c666e0e7775638723afffddc) — docs: clean up buyer guides (#109) | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 55m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-walkridge/commit/1379af537aea32093c66d123699f07f5b6dd194e) — docs: clean up buyer guides (#21) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 55m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/a0aaa01dd88487d85ff70f4d1cb743cf49e207fe) — docs: remove seller and developer wording from buyer guides (#5… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 59m |
+| | ✅ [Merged PR #589](https://github.com/matthummel-pa/matthummel-theme/pull/589) — Show TOCguide 1.8.0 on the shop cards | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 52m |
+| | 🔀 [Opened PR #592](https://github.com/matthummel-pa/matthummel-theme/pull/592) — feat: update TOCguide product page for 1.8.0 (3.90.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #59](https://github.com/matthummel-pa/tocguide/pull/59) — docs: use readable link names in guides | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
+| | ✅ [Merged PR #8](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/pull/8) — docs: use readable link names in guides | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 1h |
+| | ✅ [Merged PR #22](https://github.com/matthummel-pa/wp-walkridge/pull/22) — docs: use readable link names in guides | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 1h |
+| | ✅ [Merged PR #591](https://github.com/matthummel-pa/matthummel-theme/pull/591) — feat: calmer pages and synced product guides (3.90.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/commit/4134d6bb23c1747a0037cf45708dc516576f6e6d) — docs: remove seller and developer wording from buyer guides (#7) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/c87b3b02ffa36a07c666e0e7775638723afffddc) — docs: clean up buyer guides (#109) | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-walkridge/commit/1379af537aea32093c66d123699f07f5b6dd194e) — docs: clean up buyer guides (#21) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/tocguide/commit/a0aaa01dd88487d85ff70f4d1cb743cf49e207fe) — docs: remove seller and developer wording from buyer guides (#5… | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 1h |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/0d4eccb1add0212e5e4b30e1b20b6e56df3e2849) — feat(home): wider hero and no "On this page" bar (3.89.0) (#590) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
 <!--END_SECTION:activity-->
 
