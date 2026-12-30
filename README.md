@@ -219,7 +219,7 @@ GPLv2 or later, with live demos and public source. Cobble & Candle and Acreline 
 
 [labs.matthummel.com](https://labs.matthummel.com/) is where I show what I'm building and how. It's built with Astro, rebuilt daily, and [the code is public](https://github.com/matthummel-pa/labs).
 
-<a href="https://labs.matthummel.com/"><img src="./assets/labs-preview.webp" width="880" alt="Labs dashboard showing free tool cards: Bot-Reality Auditor, Contrast and Readability Checker, and Blade to Block Playground" /></a>
+<a href="https://labs.matthummel.com/"><img src="./assets/labs-preview.webp?v=2026-12-30" width="880" alt="Labs home page. Headline: Built in the open. Matt Hummel, a web and software developer in Gettysburg, PA, on what he is building and how." /></a>
 
 | On Labs | What you get |
 | --- | --- |
