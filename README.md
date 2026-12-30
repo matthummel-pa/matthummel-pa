@@ -391,10 +391,10 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 8h |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 22h |
-| **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 27h |
-| **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Owner and developer documentation for the Cobble & Candle WordPress theme: install, set… | Code · ★0 | 27h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 9h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 23h |
+| **[tocguide](https://github.com/matthummel-pa/tocguide)** — Lightweight, server-rendered Table of Contents block for Gutenberg. TOCguide builds an … | PHP · ★2 | 28h |
+| **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Owner and developer documentation for the Cobble & Candle WordPress theme: install, set… | Code · ★0 | 28h |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -403,17 +403,17 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #595](https://github.com/matthummel-pa/matthummel-theme/pull/595) — fix(design): headline underline, Eastern Time clock, section nu… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 8h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6155b27d8d7251ff01fd337f0212062e76f955c7) — fix(design): headline underline, Eastern Time clock, section nu… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 8h |
-| | ✅ [Merged PR #594](https://github.com/matthummel-pa/matthummel-theme/pull/594) — feat(design): Swiss scale pass for design A (3.92.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 18h |
-| | ✅ [Merged PR #592](https://github.com/matthummel-pa/matthummel-theme/pull/592) — feat: update TOCguide product page for 1.8.0 (3.90.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19h |
-| | ✅ [Merged PR #593](https://github.com/matthummel-pa/matthummel-theme/pull/593) — feat(design): design A, quiet with one loud accent | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 24h |
-| | ✅ [Merged PR #589](https://github.com/matthummel-pa/matthummel-theme/pull/589) — Show TOCguide 1.8.0 on the shop cards | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 26h |
-| | ✅ [Merged PR #59](https://github.com/matthummel-pa/tocguide/pull/59) — docs: use readable link names in guides | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 27h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/commit/c57d921e11fa2af86263b819eb59f36cbe5ab965) — docs: use readable link names in guides (#8) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 27h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-walkridge/commit/40405249c65ab538c769d4d3a615377ad372c1ea) — docs: use readable link names in guides (#22) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 27h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3a2027ab020db690f795c5205a03af2dcda07397) — feat: calmer pages and synced product guides (3.90.0) (#591) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/commit/4134d6bb23c1747a0037cf45708dc516576f6e6d) — docs: remove seller and developer wording from buyer guides (#7) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 27h |
+| | ✅ [Merged PR #595](https://github.com/matthummel-pa/matthummel-theme/pull/595) — fix(design): headline underline, Eastern Time clock, section nu… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 9h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6155b27d8d7251ff01fd337f0212062e76f955c7) — fix(design): headline underline, Eastern Time clock, section nu… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 9h |
+| | ✅ [Merged PR #594](https://github.com/matthummel-pa/matthummel-theme/pull/594) — feat(design): Swiss scale pass for design A (3.92.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 19h |
+| | ✅ [Merged PR #592](https://github.com/matthummel-pa/matthummel-theme/pull/592) — feat: update TOCguide product page for 1.8.0 (3.90.1) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 20h |
+| | ✅ [Merged PR #593](https://github.com/matthummel-pa/matthummel-theme/pull/593) — feat(design): design A, quiet with one loud accent | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 25h |
+| | ✅ [Merged PR #589](https://github.com/matthummel-pa/matthummel-theme/pull/589) — Show TOCguide 1.8.0 on the shop cards | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27h |
+| | ✅ [Merged PR #59](https://github.com/matthummel-pa/tocguide/pull/59) — docs: use readable link names in guides | [`tocguide`](https://github.com/matthummel-pa/tocguide) | 28h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/commit/c57d921e11fa2af86263b819eb59f36cbe5ab965) — docs: use readable link names in guides (#8) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 28h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-walkridge/commit/40405249c65ab538c769d4d3a615377ad372c1ea) — docs: use readable link names in guides (#22) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 28h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/3a2027ab020db690f795c5205a03af2dcda07397) — feat: calmer pages and synced product guides (3.90.0) (#591) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 28h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/commit/4134d6bb23c1747a0037cf45708dc516576f6e6d) — docs: remove seller and developer wording from buyer guides (#7) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 28h |
 <!--END_SECTION:activity-->
 
 </details>
