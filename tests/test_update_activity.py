@@ -49,7 +49,7 @@ class ContributionTests(unittest.TestCase):
     def test_heatmap_uses_navy_scale(self) -> None:
         weeks = [[{"date": "2026-09-22", "count": 4, "level": 4}] + [{"date": "", "count": 0, "level": 0}] * 6]
         svg = self.mod.heatmap_svg(weeks, total=4, year_total=1214)
-        self.assertIn("#0d2e57", svg)
+        self.assertIn("#0a192f", svg)
         self.assertIn("newest week left", svg)
         self.assertGreaterEqual(int(re.search(r'width="(\d+)"', svg).group(1)), 420)
 
@@ -99,8 +99,8 @@ class ReadmeContractTests(unittest.TestCase):
     def test_demo_subdomains(self) -> None:
         self.assertIn("https://acreline.matthummel.com/", self.text)
         self.assertIn("https://walkridge.matthummel.com/", self.text)
-        self.assertIn("https://matthummel.com/projects/acreline/", self.text)
-        self.assertIn("https://matthummel.com/projects/walkridge/", self.text)
+        self.assertIn("https://matthummel.com/themes/acreline/", self.text)
+        self.assertIn("https://matthummel.com/themes/walkridge/", self.text)
 
     def test_activity_markers(self) -> None:
         for marker in (
@@ -200,7 +200,7 @@ class EndToEndUpdateTests(unittest.TestCase):
             self.assertIn("wp-acreline", readme)
             self.assertIn("activity-heatmap.svg", readme)
             self.assertTrue(heatmap.exists())
-            self.assertIn("#0d2e57", heatmap.read_text(encoding="utf-8"))
+            self.assertIn("#0a192f", heatmap.read_text(encoding="utf-8"))
             self.assertIsNone(
                 __import__("re").search(r"https?://[^\s)]*hummelwp", readme),
                 "Live links must not use hummelwp",

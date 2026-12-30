@@ -1,5 +1,6 @@
 {
   "cobbleandcandle": {
+    "url": "https://matthummel.com/wordpress/restaurants/cobble-candle/",
     "image": "./assets/projects/cobbleandcandle.webp",
     "image_alt": "Cobble & Candle demo home page: candlelit hero with table reservation buttons",
     "lead": "WordPress block theme for restaurants, taverns and inns. The free edition runs your menus. Pro adds the rest, including hours and bookings.",
@@ -13,6 +14,7 @@
     ]
   },
   "tocguide": {
+    "url": "https://matthummel.com/plugins/tocguide/",
     "image": "./assets/projects/tocguide.webp",
     "image_alt": "TOCguide site: free table of contents plugin for WordPress, version 1.8.0",
     "lead": "Free WordPress plugin that builds a linked table of contents from your headings. Turn on the Reading Guide for section previews and read time.",
@@ -30,6 +32,7 @@
     ]
   },
   "walkridge": {
+    "url": "https://matthummel.com/themes/walkridge/",
     "image": "./assets/projects/walkridge.webp",
     "image_alt": "Walkridge demo home page: battlefield tours hero with booking buttons",
     "lead": "WordPress theme for licensed-guide tour shops. Visitors browse tours, meet the guides and book through WooCommerce.",
@@ -42,6 +45,7 @@
     ]
   },
   "acreline": {
+    "url": "https://matthummel.com/themes/acreline/",
     "image": "./assets/projects/acreline.webp",
     "image_alt": "Acreline demo home page: house photo with listing filters",
     "lead": "WordPress theme for solo agents and small teams. Listings, agent bios and showing requests, with a setup wizard and no page builder.",

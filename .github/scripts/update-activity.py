@@ -25,7 +25,7 @@ HEATMAP = ROOT / "assets" / "activity-heatmap.svg"
 MAX_LINES = int(os.environ.get("ACTIVITY_MAX_LINES", "12"))
 CAL_DAYS = int(os.environ.get("ACTIVITY_CAL_DAYS", "90"))
 
-NAVY = ["#eef3f9", "#dceaf8", "#93c5fd", "#4f8fd4", "#0d2e57"]
+NAVY = ["#eceef1", "#c2c8d0", "#8a95a5", "#475670", "#0a192f"]
 
 ACTIVITY_START = "<!--START_SECTION:activity-->"
 ACTIVITY_END = "<!--END_SECTION:activity-->"
@@ -206,24 +206,24 @@ def heatmap_svg(weeks: list[list[dict[str, Any]]], total: int, year_total: int) 
                 noun = "contribution" if count == 1 else "contributions"
                 title = f"{count} {noun} on {day['date']}"
             rects.append(
-                f'<rect x="{px}" y="{py}" width="{cell}" height="{cell}" rx="2" '
+                f'<rect x="{px}" y="{py}" width="{cell}" height="{cell}" '
                 f'fill="{color}"><title>{title}</title></rect>'
             )
     labels = "".join(
-        f'<text x="0" y="{label_h + i * (cell + gap) + 10}" fill="#64748b" '
+        f'<text x="0" y="{label_h + i * (cell + gap) + 10}" fill="#586372" '
         f'font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">'
         f"{weekday[i]}</text>"
         for i in (1, 3, 5)
     )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{total} contributions in the last {CAL_DAYS} days">
   <title>Last {CAL_DAYS} days of public GitHub work — {total} contributions</title>
-  <rect width="100%" height="100%" rx="8" fill="#f7f9fc"/>
-  <text x="8" y="13" fill="#0d2e57" font-size="11" font-family="Inter, IBM Plex Sans, system-ui, sans-serif" font-weight="600">Last {CAL_DAYS} days · newest week left · {total:,} here / {year_total:,} this year</text>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="8" y="13" fill="#0a192f" font-size="11" font-family="Inter, IBM Plex Sans, system-ui, sans-serif" font-weight="600">Last {CAL_DAYS} days · newest week left · {total:,} here / {year_total:,} this year</text>
   {labels}
   {''.join(rects)}
-  <text x="8" y="{height - 8}" fill="#64748b" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Less</text>
-  {''.join(f'<rect x="{40 + i * 15}" y="{height - 18}" width="11" height="11" rx="2" fill="{NAVY[i]}"/>' for i in range(5))}
-  <text x="{40 + 5 * 15 + 4}" y="{height - 8}" fill="#64748b" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">More</text>
+  <text x="8" y="{height - 8}" fill="#586372" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Less</text>
+  {''.join(f'<rect x="{40 + i * 15}" y="{height - 18}" width="11" height="11" fill="{NAVY[i]}"/>' for i in range(5))}
+  <text x="{40 + 5 * 15 + 4}" y="{height - 8}" fill="#586372" font-size="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">More</text>
 </svg>
 """
 
@@ -467,8 +467,8 @@ def render_heatmap_block(cal: dict[str, Any]) -> str:
         f'    <img src="./assets/activity-heatmap.svg" width="680" alt="{total} public contributions in the last {CAL_DAYS} days" />\n'
         f"  </a>\n"
         f"</p>\n\n"
-        f"<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from "
-        f"[matthummel.com/code](https://matthummel.com/code/). {total:,} contributions in {CAL_DAYS} days · "
+        f"<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. "
+        f"See it live on [matthummel.com/code](https://matthummel.com/code/). {total:,} contributions in {CAL_DAYS} days · "
         f"{int(cal.get('year_total') or 0):,} in the last year.</sub>"
     )
 
