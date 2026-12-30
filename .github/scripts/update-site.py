@@ -37,8 +37,7 @@ PROJECT_LIMIT = 4
 POST_LIMIT = 5
 
 MAX_GLYPH_BYTES = 20_000
-NAVY = "#0d2e57"
-BLUE = "#2c5a95"
+NAVY = "#0a192f"
 
 # Stack groups for the banner: the matthummel.com/code groups plus the Roots stack and automation tools
 # (label, simple-icons slug, brand hex). Bedrock, Sage, and Trellis share the Roots mark.
@@ -385,15 +384,6 @@ def fetch_icon_path(fetch: Fetcher, slug: str) -> str:
     return path if len(path) <= MAX_GLYPH_BYTES else ""
 
 
-def is_dark_hex(color: str) -> bool:
-    """True for brand colours too dark to read on the dark tile (they get the text colour instead)."""
-    try:
-        r, g, b = (int(color[i : i + 2], 16) for i in (0, 2, 4))
-    except (ValueError, IndexError):
-        return False
-    return (0.2126 * r + 0.7152 * g + 0.0722 * b) < 60
-
-
 def skills_svg(groups: list[tuple[str, list[tuple[str, str, str, str]]]]) -> str:
     """Two marquee rows of stack tiles. Rows scroll in opposite directions; stops under reduced motion.
 
@@ -407,14 +397,13 @@ def skills_svg(groups: list[tuple[str, list[tuple[str, str, str, str]]]]) -> str
             rows[i % 2].append((group, label, slug, color, path))
 
     def tile(x: int, y: int, label: str, color: str, path: str, group: str) -> str:
-        fill = f"#{color}" if not is_dark_hex(color) else "var(--ink)"
         icon = (
-            f'<g transform="translate({x + 14},{y + 14}) scale(1.15)"><path fill="{fill}" class="ico" d="{path}"/></g>'
+            f'<g transform="translate({x + 14},{y + 14}) scale(1.15)"><path class="ico" d="{path}"/></g>'
             if path
             else f'<text x="{x + 28}" y="{y + 36}" class="mono" text-anchor="middle">{esc(label[:2])}</text>'
         )
         return (
-            f'<g class="tile"><rect x="{x}" y="{y}" width="{tile_w}" height="{tile_h}" rx="12"/>'
+            f'<g class="tile"><rect x="{x}" y="{y}" width="{tile_w}" height="{tile_h}"/>'
             f"{icon}"
             f'<text x="{x + 50}" y="{y + 29}" class="label">{esc(label)}</text>'
             f'<text x="{x + 50}" y="{y + 46}" class="group">{esc(group)}</text></g>'
@@ -433,13 +422,13 @@ def skills_svg(groups: list[tuple[str, list[tuple[str, str, str, str]]]]) -> str
         )
     style = f"""
   <style>
-    :root {{ --bg: #ffffff; --tile: #f7f9fc; --line: #d7e0ea; --ink: #0f1c2e; --muted: #5b6b7f; }}
-    @media (prefers-color-scheme: dark) {{ :root {{ --bg: #0d1117; --tile: #161b22; --line: #30363d; --ink: #e6edf3; --muted: #8b949e; }} }}
+    :root {{ --bg: #ffffff; --tile: #ffffff; --line: #dadde0; --ink: {NAVY}; --muted: #586372; }}
+    .ico {{ fill: var(--ink); }}
     .bg {{ fill: var(--bg); }}
     .tile rect {{ fill: var(--tile); stroke: var(--line); stroke-width: 1; }}
     .label {{ font: 600 13px/1 -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: var(--ink); }}
     .group {{ font: 500 10px/1 -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; fill: var(--muted); letter-spacing: .04em; text-transform: uppercase; }}
-    .mono {{ font: 700 14px/1 ui-monospace, Menlo, monospace; fill: {BLUE}; }}
+    .mono {{ font: 700 14px/1 ui-monospace, Menlo, monospace; fill: var(--ink); }}
     .track {{ animation: slide var(--d) linear infinite; }}
     .track-1 {{ animation-direction: reverse; }}
     @keyframes slide {{ from {{ transform: translateX(0); }} to {{ transform: translateX(calc(-1 * var(--w))); }} }}
@@ -450,14 +439,14 @@ def skills_svg(groups: list[tuple[str, list[tuple[str, str, str, str]]]]) -> str
         '<defs>'
         '<linearGradient id="fl" x1="0" x2="1"><stop offset="0" stop-color="var(--bg)"/><stop offset="1" stop-color="var(--bg)" stop-opacity="0"/></linearGradient>'
         '<linearGradient id="fr" x1="0" x2="1"><stop offset="0" stop-color="var(--bg)" stop-opacity="0"/><stop offset="1" stop-color="var(--bg)"/></linearGradient>'
-        f'<clipPath id="clip"><rect x="0" y="0" width="{width}" height="{total_h}" rx="16"/></clipPath>'
+        f'<clipPath id="clip"><rect x="0" y="0" width="{width}" height="{total_h}"/></clipPath>'
         "</defs>"
     )
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{total_h}" viewBox="0 0 {width} {total_h}" role="img" '
         f'aria-label="Stack: {esc(", ".join(label for _g, items in groups for label, *_ in items))}">'
         f"{style}{defs}"
-        f'<rect class="bg" width="{width}" height="{total_h}" rx="16"/>'
+        f'<rect class="bg" width="{width}" height="{total_h}"/>'
         f'<g clip-path="url(#clip)">{"".join(out)}'
         f'<rect class="fade-l" x="0" y="0" width="60" height="{total_h}"/>'
         f'<rect class="fade-r" x="{width - 60}" y="0" width="60" height="{total_h}"/></g>'

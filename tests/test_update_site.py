@@ -151,12 +151,10 @@ class SkillsTests(unittest.TestCase):
         svg = self.mod.skills_svg(groups)
         self.assertIn("@keyframes slide", svg)
         self.assertIn("prefers-reduced-motion", svg)
-        self.assertIn("prefers-color-scheme: dark", svg)
+        self.assertNotIn("prefers-color-scheme", svg)  # light only, like the site
         self.assertEqual(svg.count('class="track track-'), 2)
-        self.assertIn('fill="#E34F26"', svg)
+        self.assertNotIn("#E34F26", svg)  # icons are navy, not brand colours
         self.assertIn(">CS<", svg)  # text fallback when no glyph
-        self.assertTrue(self.mod.is_dark_hex("181717"))
-        self.assertFalse(self.mod.is_dark_hex("F7DF1E"))
         self.assertTrue(svg.startswith("<svg"))
 
     def test_groups_cover_code_page_stack(self) -> None:

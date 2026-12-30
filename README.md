@@ -1,30 +1,28 @@
-<a href="https://matthummel.com/"><img src="./assets/ui/hero.svg?v=2026-12-28" width="900" alt="Web &amp; software developer in Gettysburg, PA. I’m Matt Hummel. I build custom WordPress sites, full-stack apps, and automated workflows for small businesses and agencies, then keep them running after launch." /></a>
+<a href="https://matthummel.com/"><img src="./assets/ui/hero.svg?v=2026-12-30" width="900" alt="Web &amp; software developer in Gettysburg, PA. I’m Matt Hummel. I build WordPress sites, web apps, and automations for small businesses and agencies, and I keep them running after launch." /></a>
 
-<a href="https://matthummel.com/hire/"><img src="./assets/ui/btn-hire.svg?v=2026-12-26" height="38" alt="Hire me" /></a>&nbsp;
-<a href="https://matthummel.com/contact/"><img src="./assets/ui/btn-note.svg?v=2026-12-26" height="38" alt="Write a note" /></a>&nbsp;
-<a href="https://matthummel.com/projects/"><img src="./assets/ui/btn-projects.svg?v=2026-12-26" height="38" alt="Projects" /></a>&nbsp;
-<a href="https://matthummel.com/code/"><img src="./assets/ui/btn-code.svg?v=2026-12-26" height="38" alt="Code and repos" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/matt-hummel-pa"><img src="./assets/ui/btn-linkedin.svg?v=2026-12-26" height="38" alt="LinkedIn" /></a>
+<a href="https://matthummel.com/hire/"><img src="./assets/ui/btn-hire.svg?v=2026-12-30" height="40" alt="Start a project" /></a>&nbsp;
+<a href="https://matthummel.com/projects/"><img src="./assets/ui/btn-projects.svg?v=2026-12-30" height="40" alt="See my work" /></a>&nbsp;
+<a href="https://matthummel.com/shop/"><img src="./assets/ui/btn-shop.svg?v=2026-12-30" height="40" alt="Shop themes and plugins" /></a>&nbsp;
+<a href="https://matthummel.com/code/"><img src="./assets/ui/btn-code.svg?v=2026-12-30" height="40" alt="Code and repos" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/matt-hummel-pa"><img src="./assets/ui/btn-linkedin.svg?v=2026-12-30" height="40" alt="LinkedIn" /></a>
 
-<p>
-  <a href="#new"><b>✨ New</b></a> &nbsp;·&nbsp; <a href="#projects">🚀 Projects</a> &nbsp;·&nbsp; <a href="#oss">🎨 Themes</a> &nbsp;·&nbsp; <a href="#lab">🧪 Labs</a> &nbsp;·&nbsp; <a href="#devs-kit">🧑‍💻 For devs</a> &nbsp;·&nbsp; <a href="#play">🎮 Play</a> &nbsp;·&nbsp; <a href="#writing">✍️ Journal</a> &nbsp;·&nbsp; <a href="#stack">🧰 Stack</a> &nbsp;·&nbsp; <a href="#activity">📈 Activity</a> &nbsp;·&nbsp; <a href="#hire">🤝 Hire</a>
-</p>
+[Free tools](#new) · [Projects](#projects) · [Themes](#oss) · [Labs](#lab) · [For developers](#devs-kit) · [Play](#play) · [Journal](#writing) · [Stack](#stack) · [Activity](#activity) · [How I work](#devs) · [Hire me](#hire)
 
-> **In short:** I build custom WordPress sites, full-stack apps, and automated workflows. I pick what fits the job, then keep it running. Open for freelance, contract, full-time and agency overflow. **[Hire me →](https://matthummel.com/hire/)**
+I pick what fits the job, then keep it running. Open for freelance, contract, full-time and agency overflow. **[Hire me →](https://matthummel.com/hire/)**
 
 <a id="build"></a>
-## 🛠️ What I build
+## 01 / What I build
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-theme.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-theme.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>WordPress themes</strong><br />
       Sage 11, Blade and core Gutenberg blocks. No page builder.<br /><br />
       <a href="#oss">See themes</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-plug.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-plug.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Plugins and integrations</strong><br />
       Small plugins that do one job. Bookings, SEO, newsletters.<br /><br />
       <a href="#plugins">See plugins</a>
@@ -32,13 +30,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-flow.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-flow.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Web apps and automation</strong><br />
       n8n workflows, REST integrations and Supabase-backed tools.<br /><br />
       <a href="#lab">See apps</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-check.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-check.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Handoff you own</strong><br />
       Domain, hosting, repo and database in your name.<br /><br />
       <a href="#devs">How I work</a>
@@ -47,20 +45,20 @@
 </table>
 
 <a id="new"></a>
-## ✨ New: free tools
+## 02 / Free tools
 
 Live now. No sign-up.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-search.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-search.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Bot-Reality Auditor</strong><br />
       See what AI crawlers really get from your site.<br /><br />
       <a href="https://bot-drift-auditor.netlify.app/">Try the auditor →</a> · <a href="https://github.com/matthummel-pa/bot-drift-auditor">View auditor repo</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-eye.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-eye.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Contrast and Readability Checker</strong><br />
       Find weak color contrast and hard-to-read copy.<br /><br />
       <a href="https://readability-contrast-sim.netlify.app/">Try the checker →</a> · <a href="https://github.com/matthummel-pa/readability-contrast-sim">View checker repo</a>
@@ -68,13 +66,13 @@ Live now. No sign-up.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-blocks.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-blocks.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Blade to Block Playground</strong><br />
       Page sections as Blade, core blocks and Tailwind HTML.<br /><br />
       <a href="https://blade-block-playground.netlify.app/">Try the playground →</a> · <a href="https://github.com/matthummel-pa/blade-block-playground">View playground repo</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-receipt.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-receipt.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Customer Friction Receipt</strong><br />
       Ten questions, then a ranked list of fixes.<br /><br />
       <a href="https://friction-receipt-audit.netlify.app/">Try the receipt →</a> · <a href="https://github.com/matthummel-pa/friction-receipt-audit">View receipt repo</a>
@@ -82,20 +80,20 @@ Live now. No sign-up.
   </tr>
 </table>
 
-### 🔜 Coming soon
+### Coming soon
 
 Products in the works. Not on sale yet.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-book.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-book.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Anti-Slop Skill Pack</strong><br />
       Clear rules for your AI coding assistant.<br /><br />
       <a href="https://anti-slop-skill-pack.netlify.app/">Preview the skill pack →</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-vault.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-vault.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Retainer Client Vault</strong><br />
       A self-hosted portal for monthly retainers.<br /><br />
       <a href="https://retainer-client-vault.netlify.app/">Preview the vault →</a>
@@ -103,13 +101,13 @@ Products in the works. Not on sale yet.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-check.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-check.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Handover &amp; Care Kit</strong><br />
       A maintenance log your client can read in WP Admin.<br /><br />
       <a href="https://handover-care-kit.netlify.app/">Preview the care kit →</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/ui/icon-flow.svg?v=2026-12-26" width="40" height="40" alt="" /><br />
+      <img src="./assets/ui/icon-flow.svg?v=2026-12-30" width="40" height="40" alt="" /><br />
       <strong>Proof-of-Work n8n Suite</strong><br />
       Three workflows that draft updates after the work.<br /><br />
       <a href="https://proof-of-work-n8n-suite.netlify.app/">Preview the n8n suite →</a>
@@ -118,19 +116,19 @@ Products in the works. Not on sale yet.
 </table>
 
 <a id="projects"></a>
-## 🚀 Latest projects
+## 03 / Latest projects
 
 Sample work built in public, not client sites. Listed from [matthummel.com/projects](https://matthummel.com/projects/).
 
 <!--START_SECTION:projects-->
 <table>
   <tr>
-    <td width="300" valign="top"><a href="https://matthummel.com/projects/cobbleandcandle/"><img src="./assets/projects/cobbleandcandle.webp" alt="Cobble &amp; Candle demo home page: candlelit hero with table reservation buttons" width="280" /></a></td>
+    <td width="300" valign="top"><a href="https://matthummel.com/wordpress/restaurants/cobble-candle/"><img src="./assets/projects/cobbleandcandle.webp" alt="Cobble &amp; Candle demo home page: candlelit hero with table reservation buttons" width="280" /></a></td>
     <td valign="top">
-      <strong><a href="https://matthummel.com/projects/cobbleandcandle/">Cobble &amp; Candle</a></strong><br />
+      <strong><a href="https://matthummel.com/wordpress/restaurants/cobble-candle/">Cobble &amp; Candle</a></strong><br />
       <sub>v1.12.0</sub><br />
       WordPress block theme for restaurants, taverns and inns. The free edition runs your menus. Pro adds the rest, including hours and bookings.<br />
-      <a href="https://matthummel.com/projects/cobbleandcandle/">Project page</a> · <a href="https://cobbleandcandle.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-cobbleandcandle">GitHub</a>
+      <a href="https://matthummel.com/wordpress/restaurants/cobble-candle/">Project page</a> · <a href="https://cobbleandcandle.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-cobbleandcandle">GitHub</a>
       <br /><br /><b>Recent changes · December 2026</b>
       <ul>
         <li>Added a free edition with the menu features.</li>
@@ -140,13 +138,13 @@ Sample work built in public, not client sites. Listed from [matthummel.com/proje
     </td>
   </tr>
   <tr>
-    <td width="300" valign="top"><a href="https://matthummel.com/projects/tocguide/"><img src="./assets/projects/tocguide.webp" alt="TOCguide site: free table of contents plugin for WordPress, version 1.8.0" width="280" /></a></td>
+    <td width="300" valign="top"><a href="https://matthummel.com/plugins/tocguide/"><img src="./assets/projects/tocguide.webp" alt="TOCguide site: free table of contents plugin for WordPress, version 1.8.0" width="280" /></a></td>
     <td valign="top">
-      <strong><a href="https://matthummel.com/projects/tocguide/">TOCguide</a></strong><br />
+      <strong><a href="https://matthummel.com/plugins/tocguide/">TOCguide</a></strong><br />
       <sub>WordPress plugin · The table of contents that reads with your… · v1.8.0</sub><br />
       Free WordPress plugin that builds a linked table of contents from your headings. Turn on the Reading Guide for section previews and read time.<br />
       <sub>Free &nbsp;·&nbsp; Server rendered &nbsp;·&nbsp; WordPress 6.6+</sub><br />
-      <a href="https://matthummel.com/projects/tocguide/">Project page</a> · <a href="https://matthummel-pa.github.io/tocguide/">Live demo</a> · <a href="https://github.com/matthummel-pa/tocguide">GitHub</a>
+      <a href="https://matthummel.com/plugins/tocguide/">Project page</a> · <a href="https://matthummel-pa.github.io/tocguide/">Live demo</a> · <a href="https://github.com/matthummel-pa/tocguide">GitHub</a>
       <br /><br /><b>Recent changes · December 2026</b>
       <ul>
         <li>Added a style editor with a live preview and contrast check.</li>
@@ -156,13 +154,13 @@ Sample work built in public, not client sites. Listed from [matthummel.com/proje
     </td>
   </tr>
   <tr>
-    <td width="300" valign="top"><a href="https://matthummel.com/projects/walkridge/"><img src="./assets/projects/walkridge.webp" alt="Walkridge demo home page: battlefield tours hero with booking buttons" width="280" /></a></td>
+    <td width="300" valign="top"><a href="https://matthummel.com/themes/walkridge/"><img src="./assets/projects/walkridge.webp" alt="Walkridge demo home page: battlefield tours hero with booking buttons" width="280" /></a></td>
     <td valign="top">
-      <strong><a href="https://matthummel.com/projects/walkridge/">WalkRidge</a></strong><br />
+      <strong><a href="https://matthummel.com/themes/walkridge/">WalkRidge</a></strong><br />
       <sub>WordPress theme · Tours · guides · WooCommerce · v1.7.2</sub><br />
       WordPress theme for licensed-guide tour shops. Visitors browse tours, meet the guides and book through WooCommerce.<br />
       <sub>10 Gutenberg blocks &nbsp;·&nbsp; WooCommerce tour shop &nbsp;·&nbsp; GPL theme pack</sub><br />
-      <a href="https://matthummel.com/projects/walkridge/">Project page</a> · <a href="https://walkridge.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-walkridge">GitHub</a>
+      <a href="https://matthummel.com/themes/walkridge/">Project page</a> · <a href="https://walkridge.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-walkridge">GitHub</a>
       <br /><br /><b>Recent changes · September 2026</b>
       <ul>
         <li>Did an accessibility and light-theme pass against WCAG 2.2.</li>
@@ -172,13 +170,13 @@ Sample work built in public, not client sites. Listed from [matthummel.com/proje
     </td>
   </tr>
   <tr>
-    <td width="300" valign="top"><a href="https://matthummel.com/projects/acreline/"><img src="./assets/projects/acreline.webp" alt="Acreline demo home page: house photo with listing filters" width="280" /></a></td>
+    <td width="300" valign="top"><a href="https://matthummel.com/themes/acreline/"><img src="./assets/projects/acreline.webp" alt="Acreline demo home page: house photo with listing filters" width="280" /></a></td>
     <td valign="top">
-      <strong><a href="https://matthummel.com/projects/acreline/">Acreline</a></strong><br />
+      <strong><a href="https://matthummel.com/themes/acreline/">Acreline</a></strong><br />
       <sub>WordPress theme · Homes · neighborhoods · local agents · v1.6.3</sub><br />
       WordPress theme for solo agents and small teams. Listings, agent bios and showing requests, with a setup wizard and no page builder.<br />
       <sub>32 Gutenberg blocks &nbsp;·&nbsp; Free and Pro editions</sub><br />
-      <a href="https://matthummel.com/projects/acreline/">Project page</a> · <a href="https://acreline.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-acreline">GitHub</a>
+      <a href="https://matthummel.com/themes/acreline/">Project page</a> · <a href="https://acreline.matthummel.com/">Live demo</a> · <a href="https://github.com/matthummel-pa/wp-acreline">GitHub</a>
       <br /><br /><b>Recent changes · December 2026</b>
       <ul>
         <li>Split into Free and Pro editions.</li>
@@ -193,17 +191,17 @@ Sample work built in public, not client sites. Listed from [matthummel.com/proje
 <p align="center"><a href="https://matthummel.com/projects/"><b>All projects →</b></a></p>
 
 <a id="oss"></a>
-## 🎨 Themes and open source
+## 04 / Themes and plugins
 
-GPLv2 or later, with live demos and public source. Shop: [matthummel.com/shop](https://matthummel.com/shop/).
+GPLv2 or later, with live demos and public source. Cobble & Candle and Acreline are [on sale now](https://matthummel.com/shop/), each with a free edition. TOCguide is free. WalkRidge is coming soon.
 
 ### WordPress themes
 
 | Theme | Who it is for | Try it |
 | --- | --- | --- |
-| **[Cobble & Candle](https://matthummel.com/wordpress/restaurants/cobble-candle/)**<br /><sub>Sage 11 · Gutenberg · Site Editor · Tailwind v4 · Vite</sub> | Restaurants, taverns, and inns. Live "open now" hours per location, diet-filtered menus, table and room bookings with iCal sync, events and galleries, all edited in the Site Editor. No page builder, no ACF. | [Demo](https://cobbleandcandle.matthummel.com/) · [Docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) · [Source](https://github.com/matthummel-pa/wp-cobbleandcandle) |
-| **[Acreline](https://matthummel.com/product/acreline/)**<br /><sub>Sage 11 · Gutenberg · Customizer · Tailwind v4</sub> | Real estate agents and small teams. Searchable listings, agent profiles, showing requests, and neighborhood guides, with a setup wizard and eight color styles. | [Demo](https://acreline.matthummel.com/) · [Docs](https://github.com/matthummel-pa/wp-acreline-docs) · [Source](https://github.com/matthummel-pa/wp-acreline) |
-| **[Walkridge](https://matthummel.com/projects/walkridge/)**<br /><sub>Sage 11 · WooCommerce · Gutenberg · PHP 8.3</sub> | Tour operators and licensed guides. Walking, bus, hike, and evening tours sold as WooCommerce products, with guide rosters, area pages, refund windows, and FAQs built from blocks. | [Demo](https://walkridge.matthummel.com/) · [Support](https://github.com/matthummel-pa/wp-walkridge/blob/main/SUPPORT.md) · [Source](https://github.com/matthummel-pa/wp-walkridge) |
+| **[Cobble & Candle](https://matthummel.com/wordpress/restaurants/cobble-candle/)**<br /><sub>Sage 11 · Gutenberg · Site Editor · Tailwind v4 · Vite</sub> | Restaurants, taverns, and inns. The free edition runs your menus. Pro adds live "open now" hours, table and room bookings with iCal sync, events and galleries. No page builder, no ACF. | [Demo](https://cobbleandcandle.matthummel.com/) · [Docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) · [Source](https://github.com/matthummel-pa/wp-cobbleandcandle) |
+| **[Acreline](https://matthummel.com/themes/acreline/)**<br /><sub>Sage 11 · Gutenberg · Customizer · Tailwind v4</sub> | Real estate agents and small teams. Searchable listings, agent profiles, showing requests, and neighborhood guides, with a setup wizard. The free edition has all 32 blocks. Pro adds more color styles, fonts and support tickets. | [Demo](https://acreline.matthummel.com/) · [Free download](https://github.com/matthummel-pa/wp-acreline/releases/download/theme-latest/acreline-free.zip) · [Docs](https://github.com/matthummel-pa/wp-acreline-docs) · [Source](https://github.com/matthummel-pa/wp-acreline) |
+| **[WalkRidge](https://matthummel.com/themes/walkridge/)**<br /><sub>Sage 11 · WooCommerce · Gutenberg · PHP 8.3</sub> | Coming soon. Tour operators and licensed guides. Walking, bus, hike, and evening tours sold as WooCommerce products, with guide rosters, area pages, refund windows, and FAQs built from blocks. | [Demo](https://walkridge.matthummel.com/) · [Support](https://github.com/matthummel-pa/wp-walkridge/blob/main/SUPPORT.md) · [Source](https://github.com/matthummel-pa/wp-walkridge) |
 | **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)**<br /><sub>Sage 11 · Blade · Tailwind v4 · Vite</sub> | The theme behind matthummel.com, including the live GitHub board and the social-share editor box. Not for sale; it is my own site. | [Live site](https://matthummel.com/) · [Source](https://github.com/matthummel-pa/matthummel-theme) |
 
 > Want one with your brand, menus, listings or tours? **[Hire me to adapt it →](https://matthummel.com/hire/)**
@@ -213,11 +211,11 @@ GPLv2 or later, with live demos and public source. Shop: [matthummel.com/shop](h
 
 | Plugin | What it is | Stack |
 | --- | --- | --- |
-| [TOCguide](https://github.com/matthummel-pa/tocguide) | Free table of contents block, server-rendered, with an optional Reading Guide. Nothing phones home. GPLv2+. [Demo](https://matthummel-pa.github.io/tocguide/) | PHP · Gutenberg |
-| [repofolio](https://github.com/matthummel-pa/repofolio) | Turn GitHub repos and site projects into a living portfolio for WordPress. | PHP · GitHub API · Gutenberg |
+| [TOCguide](https://github.com/matthummel-pa/tocguide) | Free table of contents block, server-rendered, with a style editor and an optional Reading Guide. Nothing phones home. GPLv2+. [WordPress.org](https://wordpress.org/plugins/tocguide/) · [Demo](https://matthummel-pa.github.io/tocguide/) | PHP · Gutenberg |
+| [Repofolio](https://github.com/matthummel-pa/repofolio) | Experimental. Turn GitHub repos and site projects into a living portfolio for WordPress. | PHP · GitHub API · Gutenberg |
 
 <a id="lab"></a>
-## 🧪 Labs: my public dev hub
+## 05 / Labs: my public dev hub
 
 [labs.matthummel.com](https://labs.matthummel.com/) is where I show what I'm building and how. It's built with Astro, rebuilt daily, and [the code is public](https://github.com/matthummel-pa/labs).
 
@@ -235,28 +233,39 @@ GPLv2 or later, with live demos and public source. Shop: [matthummel.com/shop](h
 
 | Project | What it is | Built with | Status |
 | --- | --- | --- | :---: |
-| [Hummel dev hub](https://labs.matthummel.com/) · [code](https://github.com/matthummel-pa/labs) | My public build dashboard | Astro · Netlify | 🟢 Live |
-| [AI dev standards playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook) | Claude Code rules, skills and deploy kit | Claude Code | 🟢 Public |
-| [Keepary](https://github.com/matthummel-pa/keepary) | Full-stack experiment built with Claude | React · Supabase | 🟢 Public |
-| [Tech book club page](https://github.com/matthummel-pa/tech-book-club-landing-page) | Frontend Mentor challenge | Vite · Bootstrap 5 | 🟢 Public |
-| [Resume](https://github.com/matthummel-pa/resume) | My resume as code | JavaScript | 🟢 Public |
-| [Branchborne Gem Quest](https://github.com/matthummel-pa/branchborne-gem-quest-game) | Match-3 game with a web dev learning twist | JavaScript · Canvas · Supabase | 🟢 Public |
-| [Repofolio](https://github.com/matthummel-pa/repofolio) | GitHub repos as a WordPress portfolio | PHP · Gutenberg | 🟡 Soon |
-| [Gettysburg tour map](https://github.com/matthummel-pa/gettysburg-tour-map) | Self-guided tour map | JavaScript · Maps | 🟡 Soon |
+| [Hummel dev hub](https://labs.matthummel.com/) · [code](https://github.com/matthummel-pa/labs) | My public build dashboard | Astro · Netlify | Live |
+| [AI dev standards playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook) | Claude Code rules, skills and deploy kit | Claude Code | Public |
+| [Claude Code skills](https://github.com/matthummel-pa/skills) | Five free skills you can copy one at a time | Claude Code | Public |
+| [Keepary](https://github.com/matthummel-pa/keepary) | Full-stack experiment built with Claude | React · Supabase | Public |
+| [Tech book club page](https://github.com/matthummel-pa/tech-book-club-landing-page) | Frontend Mentor challenge | Vite · Bootstrap 5 | Public |
+| [Resume](https://github.com/matthummel-pa/resume) | My resume as code | JavaScript | Public |
+| [Branchborne Gem Quest](https://github.com/matthummel-pa/branchborne-gem-quest-game) | Match-3 game with a web dev learning twist | JavaScript · Canvas · Supabase | Public |
+| [Repofolio](https://github.com/matthummel-pa/repofolio) | GitHub repos as a WordPress portfolio | PHP · Gutenberg | Soon |
+| [Gettysburg tour map](https://github.com/matthummel-pa/gettysburg-tour-map) | Self-guided tour map | JavaScript · Maps | Soon |
 
 </details>
 
 <a id="devs-kit"></a>
-## 🧑‍💻 For developers: take what's useful
+## 06 / For developers: take what's useful
 
-<img src="./assets/ui/terminal.svg?v=2026-12-28" width="880" alt="Terminal: whoami, matt, web and software developer. Builds WordPress sites, full-stack apps and automations. git clone the labs repo, then npm install and npm run dev." />
+<img src="./assets/ui/terminal.svg?v=2026-12-30" width="880" alt="Terminal: whoami, matt, web and software developer. Builds WordPress sites, web apps and automations. git clone the labs repo, then npm install and npm run dev." />
 
 | Grab this | Why you might want it |
 | --- | --- |
-| [Claude Code skills](https://github.com/matthummel-pa/skills) | Skills for WordPress and web work |
+| [Claude Code skills](https://github.com/matthummel-pa/skills) | Five skills for WordPress and web work, MIT licensed |
 | [AI dev standards playbook](https://github.com/matthummel-pa/ai-dev-standards-playbook) | Rules, slash commands and a deploy kit |
 | [Blade to Block Playground](https://blade-block-playground.netlify.app/) | Page sections as Blade, core blocks and Tailwind HTML |
 | [Labs source](https://github.com/matthummel-pa/labs) | An Astro dashboard with no server or database |
+
+**Skills to copy**
+
+| Skill | What it does |
+| --- | --- |
+| [seo-improvement](https://github.com/matthummel-pa/skills/blob/main/skills/seo-improvement/SKILL.md) | Audits a WordPress site's SEO from evidence, then fixes it in small stages |
+| [doc-references](https://github.com/matthummel-pa/skills/blob/main/skills/doc-references/SKILL.md) | Has Claude check the official docs before it writes code |
+| [token-discipline](https://github.com/matthummel-pa/skills/blob/main/skills/token-discipline/SKILL.md) | Spends fewer credits per coding session |
+| [wp-code-review](https://github.com/matthummel-pa/skills/blob/main/skills/wp-code-review/SKILL.md) | Reviews a branch, diff or PR against the WordPress handbook |
+| [wp-content-writing-rules](https://github.com/matthummel-pa/skills/blob/main/skills/wp-content-writing-rules/SKILL.md) | Keyword research, structure and copy editing for posts and pages |
 
 ### How this README updates itself
 
@@ -287,16 +296,16 @@ flowchart LR
 </details>
 
 <a id="play"></a>
-## 🎮 Take a break: Branchborne Gem Quest
+## 07 / Take a break: Branchborne Gem Quest
 
 My match-3 game with a web dev learning twist. Pick a class and work up from intern to senior developer. No install.
 
 <a href="https://matthummel-pa.github.io/matthummel-pa/"><img src="./assets/branchborne-gem-quest.jpg" width="880" alt="Play Branchborne Gem Quest: a gold-framed board of web technology gems" /></a>
 
-**[▶ Play in your browser](https://matthummel-pa.github.io/matthummel-pa/)**
+**[Play in your browser →](https://matthummel-pa.github.io/matthummel-pa/)**
 
 <a id="writing"></a>
-## ✍️ Latest from the journal
+## 08 / Latest from the journal
 
 <!--START_SECTION:posts-->
 <table>
@@ -351,11 +360,11 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <p align="center"><a href="https://matthummel.com/blog/"><b>All posts →</b></a> &nbsp;·&nbsp; <a href="https://matthummel.com/feed/">RSS</a> &nbsp;·&nbsp; <a href="https://dev.to/matthummeldev">DEV.to</a></p>
 
 <a id="stack"></a>
-## 🧰 Stack
+## 09 / Stack
 
 <p align="center">
   <a href="https://matthummel.com/code/#skills">
-    <img src="./assets/skills.svg?v=2026-10-26" width="880" alt="Animated banner of the stack: Roots (WordPress, Sage, Bedrock, Trellis, Gutenberg, WooCommerce), languages and UI (PHP, JavaScript, TypeScript, HTML, CSS, Tailwind CSS, Sass, React, Next.js, Vite), tooling (Composer, Node.js, Docker, Git, GitHub Actions, VS Code, Laravel), automation and apps (n8n, Supabase, Netlify)" />
+    <img src="./assets/skills.svg?v=2026-12-30" width="880" alt="Animated banner of the stack: Roots (WordPress, Sage, Bedrock, Trellis, Gutenberg, WooCommerce), languages and UI (PHP, JavaScript, TypeScript, HTML, CSS, Tailwind CSS, Sass, React, Next.js, Vite), tooling (Composer, Node.js, Docker, Git, GitHub Actions, VS Code, Laravel), automation and apps (n8n, Supabase, Netlify)" />
   </a>
 </p>
 
@@ -374,7 +383,7 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 </details>
 
 <a id="activity"></a>
-## 📈 Activity
+## 10 / Activity
 
 <!--START_SECTION:heatmap-->
 <p align="center">
@@ -383,7 +392,7 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, navy scale from [matthummel.com/code](https://matthummel.com/code/). 1,249 contributions in 90 days · 2,618 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,249 contributions in 90 days · 2,618 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -422,16 +431,16 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <summary><b>GitHub stats</b></summary>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=matthummel-pa&theme=default&hide_border=true&ring=2C5A95&fire=2C5A95&currStreakLabel=2C5A95&sideLabels=334155&dates=64748b" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=matthummel-pa&theme=default&hide_border=true&ring=0a192f&fire=0a192f&currStreakLabel=0a192f&sideLabels=0a192f&dates=0a192f" alt="GitHub streak" />
 </p>
 
 <table align="center">
   <tr>
     <td valign="top" width="50%">
-      <img src="https://github-readme-stats.shion.dev/api?username=matthummel-pa&show_icons=true&hide_border=true&title_color=2C5A95&icon_color=2C5A95&text_color=334155&include_all_commits=true" alt="Matt Hummel's GitHub stats" />
+      <img src="https://github-readme-stats.shion.dev/api?username=matthummel-pa&show_icons=true&hide_border=true&title_color=0a192f&icon_color=0a192f&text_color=0a192f&include_all_commits=true" alt="Matt Hummel's GitHub stats" />
     </td>
     <td valign="top" width="50%">
-      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=matthummel-pa&layout=compact&hide_border=true&title_color=2C5A95&text_color=334155&langs_count=8" alt="Top languages" />
+      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=matthummel-pa&layout=compact&hide_border=true&title_color=0a192f&text_color=0a192f&langs_count=8" alt="Top languages" />
     </td>
   </tr>
 </table>
@@ -439,18 +448,18 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 </details>
 
 <a id="devs"></a>
-## 🤝 How I work
+## 11 / How I work
 
 | | |
 | --- | --- |
-| 🧱 **Build** | Bedrock, Sage 11, Trellis, Blade, Tailwind v4, Vite, PHP 8.3. Core Gutenberg. |
-| ♿ **Accessibility** | Keyboard paths, contrast, semantic HTML. |
-| 🔑 **Handoff** | You own the domain, hosting, repo and database. |
-| 🤖 **AI** | Claude Code scaffolds. I read, click and test every line that ships. |
-| 🏢 **Agency mode** | Silent sub is fine. You keep the client. |
-| 🕓 **Hours** | Eastern Time. Async first, afternoons for pairing. |
+| **Build** | Bedrock, Sage 11, Trellis, Blade, Tailwind v4, Vite, PHP 8.3. Core Gutenberg. |
+| **Accessibility** | Keyboard paths, contrast, semantic HTML. |
+| **Handoff** | You own the domain, hosting, repo and database. |
+| **AI** | Claude Code scaffolds. I read, click and test every line that ships. |
+| **Agency mode** | Silent sub is fine. You keep the client. |
+| **Hours** | Eastern Time. Async first, afternoons for pairing. |
 
-Seventeen years of in-house web work, from higher-ed marketing sites to internal web apps. Now websites, web apps, and automation.
+15+ years of web work, from a college website to internal web apps. Now websites, web apps, and automation.
 
 <details>
   <summary><strong>How to drop me into a repo</strong></summary>
@@ -471,14 +480,14 @@ Seventeen years of in-house web work, from higher-ed marketing sites to internal
 ```json
 {
   "name": "matt-hummel",
-  "version": "17.0.0",
+  "version": "15.0.0",
   "private": false,
   "description": "Web & software developer · websites, apps, automation · open for work",
   "homepage": "https://matthummel.com",
   "main": "Websites · Apps · Automation",
   "scripts": {
     "dev": "code . && coffee --watch",
-    "build": "ship accessible WordPress platforms",
+    "build": "ship accessible sites and apps",
     "test": "a11y + Core Web Vitals + 'can the shop edit it?'",
     "deploy": "you own the keys"
   },
@@ -512,14 +521,14 @@ Seventeen years of in-house web work, from higher-ed marketing sites to internal
 </details>
 
 <a id="hire"></a>
-## 📬 Let's work together
+## 12 / Work with me
 
 Based in Gettysburg, PA. Remote anywhere. I usually reply within one business day.
 
-**[💼 Hire me](https://matthummel.com/hire/)** &nbsp;·&nbsp; **[✉️ Write a note](https://matthummel.com/contact/)** &nbsp;·&nbsp; **[🔗 LinkedIn](https://www.linkedin.com/in/matt-hummel-pa)**
+**[Hire me](https://matthummel.com/hire/)** &nbsp;·&nbsp; **[Write a note](https://matthummel.com/contact/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/matt-hummel-pa)**
 
 <a id="connect"></a>
 
-[Website](https://matthummel.com) · [Code](https://matthummel.com/code/) · [Labs](https://labs.matthummel.com/) · [DEV.to](https://dev.to/matthummeldev) · [Bluesky](https://bsky.app/profile/matthummel.com) · [Reddit](https://www.reddit.com/user/matt-hummel) · [RSS](https://matthummel.com/feed/)
+[Website](https://matthummel.com) · [Shop](https://matthummel.com/shop/) · [Code](https://matthummel.com/code/) · [Labs](https://labs.matthummel.com/) · [DEV.to](https://dev.to/matthummeldev) · [Bluesky](https://bsky.app/profile/matthummel.com) · [Reddit](https://www.reddit.com/user/matt-hummel) · [RSS](https://matthummel.com/feed/)
 
-<sub><img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%231650b8&right_color=%231d6fe0" alt="Profile views" /></sub>
+<sub><img src="https://visitor-badge.laobi.icu/badge?page_id=matthummel-pa.matthummel-pa&left_text=Profile%20views&left_color=%230a192f&right_color=%230a192f" alt="Profile views" /></sub>

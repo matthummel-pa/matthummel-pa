@@ -45,11 +45,14 @@ Run locally: `python3 .github/scripts/update-site.py` and `python3 -m unittest d
 - Keep section order: intro → what I build → new free tools and coming soon → latest projects →
   themes and open source → labs → for developers → play → journal → stack → activity → how I work → hire and connect.
 - Keep it scannable: short lines, two-column cards at most, long material inside `<details>`.
-- Header art stays light. Edit `.github/scripts/build-header.py`, then run it.
+- Brand: match matthummel.com (`design-quiet.md` in matthummel-theme). Navy `#0a192f` on white, square
+  corners, hairline rules, no gradients. Lime `#b6ff00` is for signals only, never text on white.
+- Section headings are numbered (`## 01 / What I build`), with no emoji. Renumber when a section moves.
+- Header art stays light. Edit `.github/scripts/build-header.py`, then run it (font setup is in its docstring).
 - Images in tables sit **left**, copy **right** (`<td width>` + `valign="top"`). GitHub strips
   CSS, so layout is tables and widths only.
 - Links go to matthummel.com pages first, GitHub second.
 
 ## Project cards
 
-`.github/scripts/project-notes.json` holds each card's screenshot, text, version and up to three recent changes, and wins over matthummel.com. Update it after a release, taking the changes from that repo's CHANGELOG.
+`.github/scripts/project-notes.json` holds each card's page URL, screenshot, text, version and up to three recent changes, and wins over matthummel.com. Update it after a release, taking the changes from that repo's CHANGELOG.
