@@ -388,11 +388,11 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1263 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1266 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,263 contributions in 90 days · 2,632 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,266 contributions in 90 days · 2,635 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -400,10 +400,10 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 13m |
-| **[blade-block-playground](https://github.com/matthummel-pa/blade-block-playground)** — Free Sage Blade and Gutenberg snippets: 8 page sections as Blade, core block markup and… | HTML · ★0 | 13m |
-| **[readability-contrast-sim](https://github.com/matthummel-pa/readability-contrast-sim)** — Free WCAG contrast checker and readability tool. Fix low-contrast colors and hard-to-re… | TypeScript · ★0 | 13m |
-| **[bot-drift-auditor](https://github.com/matthummel-pa/bot-drift-auditor)** — Free AI crawler checker: test robots.txt, llms.txt, agents.md, links and schema, then s… | TypeScript · ★0 | 13m |
+| **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Shell · ★0 | 1m |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 54m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 59m |
+| **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 1h |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -412,17 +412,17 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/friction-receipt-audit/pull/1) — feat: match the new matthummel.com design | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 13m |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/readability-contrast-sim/pull/1) — feat: match the new matthummel.com design | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 13m |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/blade-block-playground/pull/1) — feat: match the new matthummel.com design | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 13m |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/bot-drift-auditor/pull/1) — feat: match the new matthummel.com design | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 13m |
-| | ✅ [Merged PR #48](https://github.com/matthummel-pa/matthummel-pa/pull/48) — docs: show the new Labs design in the profile README | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 31m |
-| | ✅ [Merged PR #4](https://github.com/matthummel-pa/labs/pull/4) — feat: match the new matthummel.com design (1.2.0) | [`labs`](https://github.com/matthummel-pa/labs) | 35m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/c2498f2199df2bdd108751a280f444931df9e40b) — docs: match the profile to the new matthummel.com design (#47) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 59m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6155b27d8d7251ff01fd337f0212062e76f955c7) — fix(design): headline underline, Eastern Time clock, section nu… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 14h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/b72d3d3c1c911f5cb4ba0f1e90a10dee7d63ede5) — feat(design): Swiss scale pass for design A (3.92.0) (#594) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 24h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/83e913bd84e4cd9b949ae0bd59be01386f585228) — feat: update TOCguide product page for 1.8.0 (3.90.1) (#592) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 25h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/5a82a61c33befbd7d23ef111759ee9263348f6b2) — feat(design): design A, quiet with one loud accent (#593) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 30h |
+| | 🔀 [Opened PR #1](https://github.com/matthummel-pa/skills/pull/1) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | just now |
+| | ✅ [Merged PR #5](https://github.com/matthummel-pa/labs/pull/5) — feat: make Labs findable in search and AI (1.3.0) | [`labs`](https://github.com/matthummel-pa/labs) | 54m |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/friction-receipt-audit/pull/1) — feat: match the new matthummel.com design | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 1h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/readability-contrast-sim/pull/1) — feat: match the new matthummel.com design | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 1h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/blade-block-playground/pull/1) — feat: match the new matthummel.com design | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 1h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/bot-drift-auditor/pull/1) — feat: match the new matthummel.com design | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/a88875fd7b61b049c428ece0631f1b0fc0be272a) — docs: show the new Labs design in the profile README (#48) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/2ff2c81490d903cf691c5894db5c4dad6ae69532) — feat: match the new matthummel.com design (1.2.0) (#4) | [`labs`](https://github.com/matthummel-pa/labs) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/c2498f2199df2bdd108751a280f444931df9e40b) — docs: match the profile to the new matthummel.com design (#47) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 2h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/6155b27d8d7251ff01fd337f0212062e76f955c7) — fix(design): headline underline, Eastern Time clock, section nu… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 15h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/b72d3d3c1c911f5cb4ba0f1e90a10dee7d63ede5) — feat(design): Swiss scale pass for design A (3.92.0) (#594) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 25h |
 <!--END_SECTION:activity-->
 
 </details>
