@@ -400,10 +400,10 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Shell · ★0 | 9h |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 10h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 11h |
-| **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 11h |
+| **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Shell · ★0 | 10h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 11h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 12h |
+| **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 12h |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -412,17 +412,17 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/skills/pull/1) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | 9h |
-| | ✅ [Merged PR #5](https://github.com/matthummel-pa/labs/pull/5) — feat: make Labs findable in search and AI (1.3.0) | [`labs`](https://github.com/matthummel-pa/labs) | 10h |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/friction-receipt-audit/pull/1) — feat: match the new matthummel.com design | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 11h |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/readability-contrast-sim/pull/1) — feat: match the new matthummel.com design | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 11h |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/blade-block-playground/pull/1) — feat: match the new matthummel.com design | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 11h |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/bot-drift-auditor/pull/1) — feat: match the new matthummel.com design | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 11h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/skills/pull/1) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | 10h |
+| | ✅ [Merged PR #5](https://github.com/matthummel-pa/labs/pull/5) — feat: make Labs findable in search and AI (1.3.0) | [`labs`](https://github.com/matthummel-pa/labs) | 11h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/friction-receipt-audit/pull/1) — feat: match the new matthummel.com design | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 12h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/readability-contrast-sim/pull/1) — feat: match the new matthummel.com design | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 12h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/blade-block-playground/pull/1) — feat: match the new matthummel.com design | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 12h |
+| | ✅ [Merged PR #1](https://github.com/matthummel-pa/bot-drift-auditor/pull/1) — feat: match the new matthummel.com design | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 12h |
 | | 🚀 [Commit](https://github.com/matthummel-pa/skills/commit/95939ddea7720cb8952cf95575bf1e8ef2d30dd2) — docs: address review findings | [`skills`](https://github.com/matthummel-pa/skills) | 10h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/skills/commit/493e758f215b4bf28d0f34f5ff902dca9c94486b) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | 10h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/a88875fd7b61b049c428ece0631f1b0fc0be272a) — docs: show the new Labs design in the profile README (#48) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 11h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/2ff2c81490d903cf691c5894db5c4dad6ae69532) — feat: match the new matthummel.com design (1.2.0) (#4) | [`labs`](https://github.com/matthummel-pa/labs) | 11h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/c2498f2199df2bdd108751a280f444931df9e40b) — docs: match the profile to the new matthummel.com design (#47) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 12h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/skills/commit/493e758f215b4bf28d0f34f5ff902dca9c94486b) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | 11h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/a88875fd7b61b049c428ece0631f1b0fc0be272a) — docs: show the new Labs design in the profile README (#48) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 12h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/2ff2c81490d903cf691c5894db5c4dad6ae69532) — feat: match the new matthummel.com design (1.2.0) (#4) | [`labs`](https://github.com/matthummel-pa/labs) | 12h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/c2498f2199df2bdd108751a280f444931df9e40b) — docs: match the profile to the new matthummel.com design (#47) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 13h |
 <!--END_SECTION:activity-->
 
 </details>
