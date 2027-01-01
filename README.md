@@ -388,11 +388,11 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1117 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1121 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,117 contributions in 90 days · 2,638 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,121 contributions in 90 days · 2,642 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -400,10 +400,10 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 1h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 9h |
+| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — Walkridge is a WordPress theme for tour operators and licensed guides: walking, bus, hi… | PHP · ★2 | 7m |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 2h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 10h |
 | **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Shell · ★0 | 2d |
-| **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 2d |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -412,17 +412,17 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #596](https://github.com/matthummel-pa/matthummel-theme/pull/596) — fix(seo): one author entity in schema, named support guides | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
+| | 🔀 [Opened PR #25](https://github.com/matthummel-pa/wp-walkridge/pull/25) — Fix free bookings and overselling in Walkridge Bookings (1.1.0) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 5m |
+| | 🔀 [Opened PR #24](https://github.com/matthummel-pa/wp-walkridge/pull/24) — Make demo content opt-in so it can't replace existing pages | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 15m |
+| | ✅ [Merged PR #23](https://github.com/matthummel-pa/wp-walkridge/pull/23) — Sell Walkridge through Freemius as Free and Pro (1.8.0) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 28m |
+| | 🔀 [Opened PR #596](https://github.com/matthummel-pa/matthummel-theme/pull/596) — fix(seo): one author entity in schema, named support guides | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 4h |
 | | ✅ [Merged PR #1](https://github.com/matthummel-pa/skills/pull/1) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | 2d |
 | | ✅ [Merged PR #5](https://github.com/matthummel-pa/labs/pull/5) — feat: make Labs findable in search and AI (1.3.0) | [`labs`](https://github.com/matthummel-pa/labs) | 2d |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/friction-receipt-audit/pull/1) — feat: match the new matthummel.com design | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 2d |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/readability-contrast-sim/pull/1) — feat: match the new matthummel.com design | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 2d |
-| | ✅ [Merged PR #1](https://github.com/matthummel-pa/blade-block-playground/pull/1) — feat: match the new matthummel.com design | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/skills/commit/95939ddea7720cb8952cf95575bf1e8ef2d30dd2) — docs: address review findings | [`skills`](https://github.com/matthummel-pa/skills) | 2d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/skills/commit/493e758f215b4bf28d0f34f5ff902dca9c94486b) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | 2d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/bot-drift-auditor/commit/0a6f4527cc3b99e828049727c894fe309bcb083d) — feat: match the new matthummel.com design (#1) | [`bot-drift-auditor`](https://github.com/matthummel-pa/bot-drift-auditor) | 2d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/a88875fd7b61b049c428ece0631f1b0fc0be272a) — docs: show the new Labs design in the profile README (#48) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 2d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/2ff2c81490d903cf691c5894db5c4dad6ae69532) — feat: match the new matthummel.com design (1.2.0) (#4) | [`labs`](https://github.com/matthummel-pa/labs) | 2d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/friction-receipt-audit/commit/b5bd590a2aea548306101c3fc36fae29e04177c2) — feat: match the new matthummel.com design (#1) | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 2d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/blade-block-playground/commit/374822646459b2d6c865c25b2a65fbcca859dcd0) — feat: match the new matthummel.com design (#1) | [`blade-block-playground`](https://github.com/matthummel-pa/blade-block-playground) | 2d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/readability-contrast-sim/commit/b8b2dc895c70be9a45f9ae9dc8d5386773e2c199) — feat: match the new matthummel.com design (#1) | [`readability-contrast-sim`](https://github.com/matthummel-pa/readability-contrast-sim) | 2d |
 <!--END_SECTION:activity-->
 
 </details>
