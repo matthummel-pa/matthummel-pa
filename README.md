@@ -400,8 +400,8 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 6h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 7h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 41m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 8h |
 | **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Shell · ★0 | 2d |
 | **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 2d |
 <!--END_SECTION:pushed-->
@@ -412,7 +412,7 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #596](https://github.com/matthummel-pa/matthummel-theme/pull/596) — fix(seo): one author entity in schema, named support guides | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🔀 [Opened PR #596](https://github.com/matthummel-pa/matthummel-theme/pull/596) — fix(seo): one author entity in schema, named support guides | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
 | | ✅ [Merged PR #1](https://github.com/matthummel-pa/skills/pull/1) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | 2d |
 | | ✅ [Merged PR #5](https://github.com/matthummel-pa/labs/pull/5) — feat: make Labs findable in search and AI (1.3.0) | [`labs`](https://github.com/matthummel-pa/labs) | 2d |
 | | ✅ [Merged PR #1](https://github.com/matthummel-pa/friction-receipt-audit/pull/1) — feat: match the new matthummel.com design | [`friction-receipt-audit`](https://github.com/matthummel-pa/friction-receipt-audit) | 2d |
