@@ -400,8 +400,8 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 2h |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 3h |
+| **[labs](https://github.com/matthummel-pa/labs)** — Astro learning lab built with Claude Code. A public dev hub for matthummel.com showing … | Astro · ★0 | 3h |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 4h |
 | **[skills](https://github.com/matthummel-pa/skills)** — Claude Code skills for WordPress and web work | Shell · ★0 | 1d |
 | **[friction-receipt-audit](https://github.com/matthummel-pa/friction-receipt-audit)** — Free small business website audit: answer 10 questions and get a ranked list of fixes, … | TypeScript · ★0 | 1d |
 <!--END_SECTION:pushed-->
@@ -422,7 +422,7 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 | | 🚀 [Commit](https://github.com/matthummel-pa/skills/commit/493e758f215b4bf28d0f34f5ff902dca9c94486b) — docs: expand each skill and back up replaced copies | [`skills`](https://github.com/matthummel-pa/skills) | 1d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/a88875fd7b61b049c428ece0631f1b0fc0be272a) — docs: show the new Labs design in the profile README (#48) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 1d |
 | | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/2ff2c81490d903cf691c5894db5c4dad6ae69532) — feat: match the new matthummel.com design (1.2.0) (#4) | [`labs`](https://github.com/matthummel-pa/labs) | 1d |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/c2498f2199df2bdd108751a280f444931df9e40b) — docs: match the profile to the new matthummel.com design (#47) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 1d |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-pa/commit/c2498f2199df2bdd108751a280f444931df9e40b) — docs: match the profile to the new matthummel.com design (#47) | [`matthummel-pa`](https://github.com/matthummel-pa/matthummel-pa) | 2d |
 <!--END_SECTION:activity-->
 
 </details>
