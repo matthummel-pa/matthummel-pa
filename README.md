@@ -388,11 +388,11 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1142 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1156 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,142 contributions in 90 days · 2,663 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,156 contributions in 90 days · 2,677 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -400,10 +400,10 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[wp-cobbleandcandle-docs](https://github.com/matthummel-pa/wp-cobbleandcandle-docs)** — Owner and developer documentation for the Cobble & Candle WordPress theme: install, set… | Code · ★0 | just now |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 24m |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 35m |
-| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — WordPress theme for tour operators and licensed guides. Sell walking, bus, hike and eve… | PHP · ★2 | 36m |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 1m |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 4m |
+| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — WordPress theme for tour operators and licensed guides. Sell walking, bus, hike and eve… | PHP · ★2 | 13m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 34m |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -412,18 +412,17 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | 🔀 [Opened PR #9](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/pull/9) — docs: turn the guides into a marketing and support hub | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | just now |
-| | 🔀 [Opened PR #124](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/124) — fix: touch targets, small screens and menu search; tested on Wo… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 20m |
-| | 🔀 [Opened PR #110](https://github.com/matthummel-pa/wp-acreline/pull/110) — 1.6.4: fix the Media Library and Appearance menu, add a WordPre… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 35m |
-| | 🔀 [Opened PR #29](https://github.com/matthummel-pa/wp-walkridge/pull/29) — 1.9.1: layout and contrast fixes, tested on WordPress 7.2 | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 36m |
-| | 🔀 [Opened PR #598](https://github.com/matthummel-pa/matthummel-theme/pull/598) — fix(content): correct Cobble & Candle claims to match 1.12.0 | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 40m |
-| | ✅ [Merged PR #6](https://github.com/matthummel-pa/labs/pull/6) — feat: handover checklist, restaurant cost calculator and compar… | [`labs`](https://github.com/matthummel-pa/labs) | 42m |
-| | 🏷️ [Released](https://github.com/matthummel-pa/wp-walkridge/releases/tag/v1.9.0) — v1.9.0 | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 1h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/c322edd9f97e3320ebace2c51222b4da3399c64a) — feat: handover checklist, restaurant cost calculator and compar… | [`labs`](https://github.com/matthummel-pa/labs) | 42m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-walkridge/commit/91cb87cb728a1f42ed0ce0569c30bba26aceb9d1) — Rebuild Field Map as 2.0 (1.9.0) (#28) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 1h |
-| | 🏷️ [Released](https://github.com/matthummel-pa/wp-walkridge/releases/tag/v1.8.1) — v1.8.1 | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 6h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-walkridge/commit/9994cfe084f19f4f97926204f3251f6e6e1ab397) — Walkridge 1.8.1: security fix, package updates, safer booking r… | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 6h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-walkridge/commit/cd787de2a1495f33cfc4d1999dea0f3e4a4b1ecd) — Update docs for 1.8.0 and fix two Bookings seat bugs (#26) | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 7h |
+| | 🔀 [Opened PR #127](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/127) — Correct the minor items from the 1.14.0 review (1.14.1) | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | just now |
+| | ✅ [Merged PR #110](https://github.com/matthummel-pa/wp-acreline/pull/110) — 1.6.4: fix the Media Library and Appearance menu, add a WordPre… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 4m |
+| | ✅ [Merged PR #126](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/126) — Add Tonight's Menu, a printed sheet with today's dishes and hou… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 6m |
+| | ✅ [Merged PR #29](https://github.com/matthummel-pa/wp-walkridge/pull/29) — 1.9.1: layout and contrast fixes, tested on WordPress 7.2 | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 12m |
+| | ✅ [Merged PR #125](https://github.com/matthummel-pa/wp-cobbleandcandle/pull/125) — Add the Bill of Fare style, off by default (1.13.0) | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 28m |
+| | ✅ [Merged PR #598](https://github.com/matthummel-pa/matthummel-theme/pull/598) — fix(content): correct Cobble & Candle claims to match 1.12.0 | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 34m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-acreline/commit/33b0f4f7946db3fb62f8d99722dfd2708f97ed63) — 1.6.4: fix the Media Library and Appearance menu, add a WordPre… | [`wp-acreline`](https://github.com/matthummel-pa/wp-acreline) | 5m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/52c218521966d144c18b90ea7d3edbbb0c59ed23) — Add Tonight's Menu, a printed sheet with today's dishes and hou… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 6m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/968ed3c6df0b4fb7b463f6ea90a1eca273639b40) — fix: touch targets, small screens and menu search; tested on Wo… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 40m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle-docs/commit/c242b4d9c94f77728a7586da11732cb02672612c) — docs: turn the guides into a marketing and support hub (#9) | [`wp-cobbleandcandle-docs`](https://github.com/matthummel-pa/wp-cobbleandcandle-docs) | 54m |
+| | 🚀 [Commit](https://github.com/matthummel-pa/labs/commit/c322edd9f97e3320ebace2c51222b4da3399c64a) — feat: handover checklist, restaurant cost calculator and compar… | [`labs`](https://github.com/matthummel-pa/labs) | 1h |
 <!--END_SECTION:activity-->
 
 </details>
