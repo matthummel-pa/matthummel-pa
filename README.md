@@ -388,11 +388,11 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:heatmap-->
 <p align="center">
   <a href="https://matthummel.com/code/#gh-contributions">
-    <img src="./assets/activity-heatmap.svg" width="680" alt="1183 public contributions in the last 90 days" />
+    <img src="./assets/activity-heatmap.svg" width="680" alt="1184 public contributions in the last 90 days" />
   </a>
 </p>
 
-<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,183 contributions in 90 days · 2,704 in the last year.</sub>
+<sub>Custom calendar (not the GitHub default card). Newest week on the left, darker navy means more. See it live on [matthummel.com/code](https://matthummel.com/code/). 1,184 contributions in 90 days · 2,705 in the last year.</sub>
 <!--END_SECTION:heatmap-->
 
 ### Recently pushed
@@ -400,10 +400,10 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:pushed-->
 | Repo | Stack | Last push |
 | --- | --- | --- |
-| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 27m |
-| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 2h |
-| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 4h |
-| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — WordPress theme for tour operators and licensed guides. Sell walking, bus, hike and eve… | PHP · ★2 | 4h |
+| **[wp-walkridge](https://github.com/matthummel-pa/wp-walkridge)** — WordPress theme for tour operators and licensed guides. Sell walking, bus, hike and eve… | PHP · ★2 | 28m |
+| **[matthummel-theme](https://github.com/matthummel-pa/matthummel-theme)** — Sage 11 WordPress theme for matthummel.com — Blade, Tailwind v4, Vite. Portfolio and se… | PHP · ★3 | 1h |
+| **[wp-cobbleandcandle](https://github.com/matthummel-pa/wp-cobbleandcandle)** — Cobble & Candle is a WordPress block theme for restaurants, taverns, and inns: live "op… | PHP · ★0 | 3h |
+| **[wp-acreline](https://github.com/matthummel-pa/wp-acreline)** — Acreline is a WordPress theme for real estate agents and small teams: searchable listin… | PHP · ★0 | 5h |
 <!--END_SECTION:pushed-->
 
 <details>
@@ -412,18 +412,17 @@ My match-3 game with a web dev learning twist. Pick a class and work up from int
 <!--START_SECTION:activity-->
 | | Shipped | Repo | When |
 | --- | --- | --- | --- |
-| | ✅ [Merged PR #606](https://github.com/matthummel-pa/matthummel-theme/pull/606) — Cobble & Candle: fix card overlap, add free download, link to p… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
-| | ✅ [Merged PR #605](https://github.com/matthummel-pa/matthummel-theme/pull/605) — Remove the old Cobble & Candle landing template (3.100.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 50m |
-| | ✅ [Merged PR #601](https://github.com/matthummel-pa/matthummel-theme/pull/601) — Guides and sign-up forms as real blocks (3.99.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 53m |
-| | ✅ [Merged PR #604](https://github.com/matthummel-pa/matthummel-theme/pull/604) — Cobble & Candle sales page in the site design (3.98.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | ✅ [Merged PR #603](https://github.com/matthummel-pa/matthummel-theme/pull/603) — Cobble & Candle plans section in the site design (3.96.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | ✅ [Merged PR #600](https://github.com/matthummel-pa/matthummel-theme/pull/600) — Cobble & Candle plans page in the site design (3.95.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | 🏷️ [Released](https://github.com/matthummel-pa/wp-cobbleandcandle/releases/tag/v1.14.1) — v1.14.1 | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 3h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/b20d8ec6f792283c225328f96f3d29332203a39b) — Cobble & Candle: fix card overlap, add free download, link to p… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 27m |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a126080dd4d9dae639d1a1ce738f551c67c49ecb) — Add the Cobble & Candle sales page template in the site design … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/5932ea83bef1801c67a95271da2560e9cccacd4f) — Show the Cobble & Candle plans section in the site design (3.96… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/0b8b9b146d00e59f3424f1518d67092b3b4572d0) — chore(release): token-based Freemius activation check and the 1… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 2h |
-| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/1c7e0fc07d66115deb0beca557db06e34615b0f2) — Cobble & Candle: plans page links and product video (3.93.0) (#… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 3h |
+| | 🔀 [Opened PR #30](https://github.com/matthummel-pa/wp-walkridge/pull/30) — Tour details, tour pages and home pages for any kind of tour (1… | [`wp-walkridge`](https://github.com/matthummel-pa/wp-walkridge) | 26m |
+| | ✅ [Merged PR #606](https://github.com/matthummel-pa/matthummel-theme/pull/606) — Cobble & Candle: fix card overlap, add free download, link to p… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #605](https://github.com/matthummel-pa/matthummel-theme/pull/605) — Remove the old Cobble & Candle landing template (3.100.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #601](https://github.com/matthummel-pa/matthummel-theme/pull/601) — Guides and sign-up forms as real blocks (3.99.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | ✅ [Merged PR #604](https://github.com/matthummel-pa/matthummel-theme/pull/604) — Cobble & Candle sales page in the site design (3.98.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | ✅ [Merged PR #603](https://github.com/matthummel-pa/matthummel-theme/pull/603) — Cobble & Candle plans section in the site design (3.96.0) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/b20d8ec6f792283c225328f96f3d29332203a39b) — Cobble & Candle: fix card overlap, add free download, link to p… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 1h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/a126080dd4d9dae639d1a1ce738f551c67c49ecb) — Add the Cobble & Candle sales page template in the site design … | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/5932ea83bef1801c67a95271da2560e9cccacd4f) — Show the Cobble & Candle plans section in the site design (3.96… | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/matthummel-theme/commit/dca95c410ff071a213af4f350a5928469bd17f8e) — Cobble & Candle plans page in the site design (3.95.0) (#600) | [`matthummel-theme`](https://github.com/matthummel-pa/matthummel-theme) | 2h |
+| | 🚀 [Commit](https://github.com/matthummel-pa/wp-cobbleandcandle/commit/0b8b9b146d00e59f3424f1518d67092b3b4572d0) — chore(release): token-based Freemius activation check and the 1… | [`wp-cobbleandcandle`](https://github.com/matthummel-pa/wp-cobbleandcandle) | 3h |
 <!--END_SECTION:activity-->
 
 </details>
